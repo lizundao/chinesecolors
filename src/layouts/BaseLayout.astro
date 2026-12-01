@@ -1,0 +1,63 @@
+---
+interface Props {
+  title: string;
+  description: string;
+  bodyClass?: string;
+}
+const { title, description, bodyClass = '' } = Astro.props;
+---
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{title}</title>
+  <meta name="description" content={description}>
+  <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site).href}>
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Chinese Colors">
+  <meta property="og:title" content={title}>
+  <meta property="og:description" content={description}>
+  <meta property="og:url" content={new URL(Astro.url.pathname, Astro.site).href}>
+  <meta property="og:image" content={new URL('/logo.png', Astro.site).href}>
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content={title}>
+  <meta name="twitter:description" content={description}>
+  <link rel="icon" href="/logo.png" type="image/png">
+  <style is:global>
+    :root{--paper:#f5f2ea;--ink:#1c1c1c;--rouge:#cb1b45;--teal:#0d5661;--gold:#ffc408;--bg:#f5f2ea;--fg:#1c1c1c}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--bg);color:var(--fg);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased;transition:background .45s ease,color .45s ease}
+    .serif{font-family:Georgia,"Songti SC","SimSun",serif}
+    a{color:inherit;text-decoration:none}
+    button,input,select{font:inherit}
+    button{cursor:pointer}
+    .wrap{width:min(1180px,calc(100% - 40px));margin:0 auto}
+    /* 全屏动态底色：顶部透明融入页面；品牌用自动对比色，红字与印章加白色描边保证任意底色（含红底）可辨 */
+    .site-head{border-bottom:1px solid rgba(128,128,128,.25)}
+    .head-row{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;padding:18px 0 10px}
+    .brand{display:flex;align-items:center;gap:11px;font-size:20px;letter-spacing:.5px}
+    .brand img{width:32px;height:32px;flex:none;filter:drop-shadow(0 0 1.6px rgba(255,255,255,.95)) drop-shadow(0 0 1px rgba(255,255,255,.9))}
+    .brand .mark{color:var(--rouge);text-shadow:0 0 2px rgba(255,255,255,.95),0 0 2px rgba(255,255,255,.95)}
+    .tagline{font-size:13px;font-style:italic;opacity:.82}
+    footer{padding:24px 0 50px;border-top:1px solid rgba(128,128,128,.25);font-size:12px;opacity:.6;margin-top:40px}
+    @media(max-width:640px){.hero h1{font-size:30px}.tagline{font-size:12px}}
+  </style>
+</head>
+<body class={bodyClass}>
+  <div class="wrap">
+    <header class="site-head">
+      <div class="head-row">
+        <a href="/" class="brand serif"><img src="/logo.png" alt="中國顏色 seal">Chinese <span class="mark">Colors</span></a>
+        <div class="tagline serif">The poetry of color, in 320 shades</div>
+      </div>
+    </header>
+    <slot />
+    <footer>
+      <div>Chinesecolors.org — a small, calm place for traditional Chinese colors. No tracking, no accounts.</div>
+    </footer>
+  </div>
+</body>
+</html>

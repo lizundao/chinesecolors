@@ -1,0 +1,8002 @@
+[
+ {
+  "name": "粉鳳仙",
+  "name_s": "粉凤仙",
+  "name_t": "粉鳳仙",
+  "pinyin": "fěn fèng xiān",
+  "pinyin_plain": "fen feng xian",
+  "hex": "#EAC0CE",
+  "rgb": [
+   234,
+   192,
+   206
+  ],
+  "cmyk": [
+   0,
+   18,
+   12,
+   8
+  ],
+  "luma": 202,
+  "pinyin_compact": "fenfengxian",
+  "pinyin_tone": "fěnfèngxiān",
+  "name_en": "Balsam Pink",
+  "gloss_en": "The soft pink dye pressed from balsam flower petals.",
+  "category": "pink"
+ },
+ {
+  "name": "浅粉",
+  "name_s": "浅粉",
+  "name_t": "淺粉",
+  "pinyin": "qiǎn fěn",
+  "pinyin_plain": "qian fen",
+  "hex": "#E5B8C3",
+  "rgb": [
+   229,
+   184,
+   195
+  ],
+  "cmyk": [
+   0,
+   20,
+   15,
+   10
+  ],
+  "luma": 194,
+  "pinyin_compact": "qianfen",
+  "pinyin_tone": "qiǎnfěn",
+  "name_en": "Light Pink",
+  "gloss_en": "A gentle, pale pink like the first blush of dawn.",
+  "category": "pink"
+ },
+ {
+  "name": "淡粉",
+  "name_s": "淡粉",
+  "name_t": "淡粉",
+  "pinyin": "dàn fěn",
+  "pinyin_plain": "dan fen",
+  "hex": "#E8AFC5",
+  "rgb": [
+   232,
+   175,
+   197
+  ],
+  "cmyk": [
+   0,
+   25,
+   15,
+   9
+  ],
+  "luma": 189,
+  "pinyin_compact": "danfen",
+  "pinyin_tone": "dànfěn",
+  "name_en": "Pale Pink",
+  "gloss_en": "A delicate pink, faint as a brush of peach blossom.",
+  "category": "pink"
+ },
+ {
+  "name": "紫薇花",
+  "name_s": "紫薇花",
+  "name_t": "紫薇花",
+  "pinyin": "zǐ wéi huā",
+  "pinyin_plain": "zi wei hua",
+  "hex": "#EEA5D1",
+  "rgb": [
+   238,
+   165,
+   209
+  ],
+  "cmyk": [
+   0,
+   31,
+   12,
+   7
+  ],
+  "luma": 184,
+  "pinyin_compact": "ziweihua",
+  "pinyin_tone": "zǐwéihuā",
+  "name_en": "Crape Myrtle Pink",
+  "gloss_en": "The vivid pink of crape myrtle blooms in high summer.",
+  "category": "pink"
+ },
+ {
+  "name": "暗粉",
+  "name_s": "暗粉",
+  "name_t": "暗粉",
+  "pinyin": "àn fěn",
+  "pinyin_plain": "an fen",
+  "hex": "#E18DAC",
+  "rgb": [
+   225,
+   141,
+   172
+  ],
+  "cmyk": [
+   0,
+   37,
+   24,
+   12
+  ],
+  "luma": 161,
+  "pinyin_compact": "anfen",
+  "pinyin_tone": "ànfěn",
+  "name_en": "Deep Pink",
+  "gloss_en": "A muted rose pink with a shadowed, dusky edge.",
+  "category": "pink"
+ },
+ {
+  "name": "荷花紅",
+  "name_s": "荷花红",
+  "name_t": "荷花紅",
+  "pinyin": "hé huā hóng",
+  "pinyin_plain": "he hua hong",
+  "hex": "#EB7FAF",
+  "rgb": [
+   235,
+   127,
+   175
+  ],
+  "cmyk": [
+   0,
+   46,
+   26,
+   8
+  ],
+  "luma": 153,
+  "pinyin_compact": "hehuahong",
+  "pinyin_tone": "héhuāhóng",
+  "name_en": "Lotus Red",
+  "gloss_en": "The vivid pink-red of a lotus flower at midday.",
+  "category": "pink"
+ },
+ {
+  "name": "紫水晶",
+  "name_s": "紫水晶",
+  "name_t": "紫水晶",
+  "pinyin": "zǐ shǔi jīng",
+  "pinyin_plain": "zi shui jing",
+  "hex": "#C3A6CB",
+  "rgb": [
+   195,
+   166,
+   203
+  ],
+  "cmyk": [
+   4,
+   18,
+   0,
+   20
+  ],
+  "luma": 175,
+  "pinyin_compact": "zishuijing",
+  "pinyin_tone": "zǐshǔijīng",
+  "name_en": "Amethyst",
+  "gloss_en": "The translucent violet of a purple crystal.",
+  "category": "purple"
+ },
+ {
+  "name": "浅石英紫",
+  "name_s": "浅石英紫",
+  "name_t": "淺石英紫",
+  "pinyin": "qiǎn shí yīng zǐ",
+  "pinyin_plain": "qian shi ying zi",
+  "hex": "#AB96C5",
+  "rgb": [
+   171,
+   150,
+   197
+  ],
+  "cmyk": [
+   13,
+   24,
+   0,
+   23
+  ],
+  "luma": 158,
+  "pinyin_compact": "qianshiyingzi",
+  "pinyin_tone": "qiǎnshíyīngzǐ",
+  "name_en": "Light Quartz Violet",
+  "gloss_en": "A soft lavender drawn from pale quartz.",
+  "category": "purple"
+ },
+ {
+  "name": "浅鳳仙紫",
+  "name_s": "浅凤仙紫",
+  "name_t": "淺鳳仙紫",
+  "pinyin": "qiǎn fèng xiān zǐ",
+  "pinyin_plain": "qian feng xian zi",
+  "hex": "#D294D3",
+  "rgb": [
+   210,
+   148,
+   211
+  ],
+  "cmyk": [
+   0,
+   30,
+   0,
+   17
+  ],
+  "luma": 166,
+  "pinyin_compact": "qianfengxianzi",
+  "pinyin_tone": "qiǎnfèngxiānzǐ",
+  "name_en": "Light Balsam Violet",
+  "gloss_en": "The light violet of balsam petals steeped in dye.",
+  "category": "purple"
+ },
+ {
+  "name": "木槿紫",
+  "name_s": "木槿紫",
+  "name_t": "木槿紫",
+  "pinyin": "mù jǐn zǐ",
+  "pinyin_plain": "mu jin zi",
+  "hex": "#A381BA",
+  "rgb": [
+   163,
+   129,
+   186
+  ],
+  "cmyk": [
+   12,
+   31,
+   0,
+   27
+  ],
+  "luma": 140,
+  "pinyin_compact": "mujinzi",
+  "pinyin_tone": "mùjǐnzǐ",
+  "name_en": "Hibiscus Violet",
+  "gloss_en": "The soft purple of a hibiscus flower at dusk.",
+  "category": "purple"
+ },
+ {
+  "name": "長春花色",
+  "name_s": "长春花色",
+  "name_t": "長春花色",
+  "pinyin": "cháng chūn huā sè",
+  "pinyin_plain": "chang chun hua se",
+  "hex": "#DE7AB1",
+  "rgb": [
+   222,
+   122,
+   177
+  ],
+  "cmyk": [
+   0,
+   45,
+   20,
+   13
+  ],
+  "luma": 147,
+  "pinyin_compact": "changchunhuase",
+  "pinyin_tone": "chángchūnhuāsè",
+  "name_en": "Vinca Pink",
+  "gloss_en": "The bright pink-violet of the Madagascar periwinkle.",
+  "category": "pink"
+ },
+ {
+  "name": "洋葱紫",
+  "name_s": "洋葱紫",
+  "name_t": "洋蔥紫",
+  "pinyin": "yáng cōng zǐ",
+  "pinyin_plain": "yang cong zi",
+  "hex": "#9C6680",
+  "rgb": [
+   156,
+   102,
+   128
+  ],
+  "cmyk": [
+   0,
+   35,
+   18,
+   39
+  ],
+  "luma": 115,
+  "pinyin_compact": "yangcongzi",
+  "pinyin_tone": "yángcōngzǐ",
+  "name_en": "Onion Violet",
+  "gloss_en": "The dusty mauve of an onion's outer skin.",
+  "category": "purple"
+ },
+ {
+  "name": "紫羅藍",
+  "name_s": "紫罗蓝",
+  "name_t": "紫羅藍",
+  "pinyin": "zǐ luó lán",
+  "pinyin_plain": "zi luo lan",
+  "hex": "#732E7E",
+  "rgb": [
+   115,
+   46,
+   126
+  ],
+  "cmyk": [
+   9,
+   63,
+   0,
+   51
+  ],
+  "luma": 66,
+  "pinyin_compact": "ziluolan",
+  "pinyin_tone": "zǐluólán",
+  "name_en": "Violet Blue",
+  "gloss_en": "The deep blue-violet at the heart of a violet.",
+  "category": "purple"
+ },
+ {
+  "name": "龍胆紫",
+  "name_s": "龙胆紫",
+  "name_t": "龍膽紫",
+  "pinyin": "lóng dǎn zǐ",
+  "pinyin_plain": "long dan zi",
+  "hex": "#423171",
+  "rgb": [
+   66,
+   49,
+   113
+  ],
+  "cmyk": [
+   42,
+   57,
+   0,
+   56
+  ],
+  "luma": 57,
+  "pinyin_compact": "longdanzi",
+  "pinyin_tone": "lóngdǎnzǐ",
+  "name_en": "Gentian Violet",
+  "gloss_en": "The intense purple drawn from gentian root.",
+  "category": "purple"
+ },
+ {
+  "name": "雪紫",
+  "name_s": "雪紫",
+  "name_t": "雪紫",
+  "pinyin": "xuě zǐ",
+  "pinyin_plain": "xue zi",
+  "hex": "#79485A",
+  "rgb": [
+   121,
+   72,
+   90
+  ],
+  "cmyk": [
+   0,
+   40,
+   26,
+   53
+  ],
+  "luma": 84,
+  "pinyin_compact": "xuezi",
+  "pinyin_tone": "xuězǐ",
+  "name_en": "Snow Violet",
+  "gloss_en": "A violet touched with frost, cooled and muted.",
+  "category": "purple"
+ },
+ {
+  "name": "紅蓮灰",
+  "name_s": "红莲灰",
+  "name_t": "紅蓮灰",
+  "pinyin": "hóng lián hūi",
+  "pinyin_plain": "hong lian hui",
+  "hex": "#C76079",
+  "rgb": [
+   199,
+   96,
+   121
+  ],
+  "cmyk": [
+   0,
+   52,
+   39,
+   22
+  ],
+  "luma": 120,
+  "pinyin_compact": "honglianhui",
+  "pinyin_tone": "hóngliánhūi",
+  "name_en": "Red Lotus Gray",
+  "gloss_en": "A rose-gray like lotus petals left to fade.",
+  "category": "pink"
+ },
+ {
+  "name": "艶粉",
+  "name_s": "艳粉",
+  "name_t": "豔粉",
+  "pinyin": "yàn fěn",
+  "pinyin_plain": "yan fen",
+  "hex": "#D3547E",
+  "rgb": [
+   211,
+   84,
+   126
+  ],
+  "cmyk": [
+   0,
+   60,
+   40,
+   17
+  ],
+  "luma": 114,
+  "pinyin_compact": "yanfen",
+  "pinyin_tone": "yànfěn",
+  "name_en": "Vivid Pink",
+  "gloss_en": "A bold, saturated pink full of energy.",
+  "category": "pink"
+ },
+ {
+  "name": "紫粉",
+  "name_s": "紫粉",
+  "name_t": "紫粉",
+  "pinyin": "zǐ fěn",
+  "pinyin_plain": "zi fen",
+  "hex": "#A54358",
+  "rgb": [
+   165,
+   67,
+   88
+  ],
+  "cmyk": [
+   0,
+   59,
+   47,
+   35
+  ],
+  "luma": 89,
+  "pinyin_compact": "zifen",
+  "pinyin_tone": "zǐfěn",
+  "name_en": "Plum Pink",
+  "gloss_en": "A pink deepened toward purple, like plum skin.",
+  "category": "pink"
+ },
+ {
+  "name": "鶏冠花紅",
+  "name_s": "鶏冠花红",
+  "name_t": "鶏冠花紅",
+  "pinyin": "jī guān huā hóng",
+  "pinyin_plain": "ji guan hua hong",
+  "hex": "#A52664",
+  "rgb": [
+   165,
+   38,
+   100
+  ],
+  "cmyk": [
+   0,
+   77,
+   39,
+   35
+  ],
+  "luma": 69,
+  "pinyin_compact": "jiguanhuahong",
+  "pinyin_tone": "jīguānhuāhóng",
+  "name_en": "Cockscomb Red",
+  "gloss_en": "The deep crimson of a cockscomb flower.",
+  "category": "red"
+ },
+ {
+  "name": "青蓮紫",
+  "name_s": "青莲紫",
+  "name_t": "青蓮紫",
+  "pinyin": "qīng lián zǐ",
+  "pinyin_plain": "qing lian zi",
+  "hex": "#95509F",
+  "rgb": [
+   149,
+   80,
+   159
+  ],
+  "cmyk": [
+   6,
+   50,
+   0,
+   38
+  ],
+  "luma": 100,
+  "pinyin_compact": "qinglianzi",
+  "pinyin_tone": "qīngliánzǐ",
+  "name_en": "Lotus Violet",
+  "gloss_en": "The blue-tinged purple of a lotus bloom.",
+  "category": "purple"
+ },
+ {
+  "name": "牽牛紫",
+  "name_s": "牵牛紫",
+  "name_t": "牽牛紫",
+  "pinyin": "qiān níu zǐ",
+  "pinyin_plain": "qian niu zi",
+  "hex": "#A22076",
+  "rgb": [
+   162,
+   32,
+   118
+  ],
+  "cmyk": [
+   0,
+   80,
+   27,
+   36
+  ],
+  "luma": 66,
+  "pinyin_compact": "qianniuzi",
+  "pinyin_tone": "qiānníuzǐ",
+  "name_en": "Morning Glory Violet",
+  "gloss_en": "The rich purple of a morning glory trumpet.",
+  "category": "purple"
+ },
+ {
+  "name": "品紅",
+  "name_s": "品红",
+  "name_t": "品紅",
+  "pinyin": "pǐn hóng",
+  "pinyin_plain": "pin hong",
+  "hex": "#A71368",
+  "rgb": [
+   167,
+   19,
+   104
+  ],
+  "cmyk": [
+   0,
+   89,
+   38,
+   35
+  ],
+  "luma": 57,
+  "pinyin_compact": "pinhong",
+  "pinyin_tone": "pǐnhóng",
+  "name_en": "Magenta",
+  "gloss_en": "A vivid reddish-purple, bright as fuchsia dye.",
+  "category": "red"
+ },
+ {
+  "name": "蘇木色",
+  "name_s": "苏木色",
+  "name_t": "蘇木色",
+  "pinyin": "sū mù sè",
+  "pinyin_plain": "su mu se",
+  "hex": "#AE506B",
+  "rgb": [
+   174,
+   80,
+   107
+  ],
+  "cmyk": [
+   0,
+   54,
+   39,
+   32
+  ],
+  "luma": 102,
+  "pinyin_compact": "sumuse",
+  "pinyin_tone": "sūmùsè",
+  "name_en": "Sappanwood",
+  "gloss_en": "The warm reddish dye made from sappanwood.",
+  "category": "red"
+ },
+ {
+  "name": "玫瑰紅",
+  "name_s": "玫瑰红",
+  "name_t": "玫瑰紅",
+  "pinyin": "méi gūi hóng",
+  "pinyin_plain": "mei gui hong",
+  "hex": "#973444",
+  "rgb": [
+   151,
+   52,
+   68
+  ],
+  "cmyk": [
+   0,
+   66,
+   55,
+   41
+  ],
+  "luma": 74,
+  "pinyin_compact": "meiguihong",
+  "pinyin_tone": "méigūihóng",
+  "name_en": "Rose Red",
+  "gloss_en": "The deep, velvety red of an old garden rose.",
+  "category": "red"
+ },
+ {
+  "name": "玫瑰灰",
+  "name_s": "玫瑰灰",
+  "name_t": "玫瑰灰",
+  "pinyin": "méi gūi hūi",
+  "pinyin_plain": "mei gui hui",
+  "hex": "#793D56",
+  "rgb": [
+   121,
+   61,
+   86
+  ],
+  "cmyk": [
+   0,
+   50,
+   29,
+   53
+  ],
+  "luma": 76,
+  "pinyin_compact": "meiguihui",
+  "pinyin_tone": "méigūihūi",
+  "name_en": "Rose Gray",
+  "gloss_en": "A dried-rose gray, softened and subdued.",
+  "category": "purple"
+ },
+ {
+  "name": "臙脂",
+  "name_s": "臙脂",
+  "name_t": "臙脂",
+  "pinyin": "yān zhī",
+  "pinyin_plain": "yan zhi",
+  "hex": "#952E3A",
+  "rgb": [
+   149,
+   46,
+   58
+  ],
+  "cmyk": [
+   0,
+   69,
+   61,
+   42
+  ],
+  "luma": 69,
+  "pinyin_compact": "yanzhi",
+  "pinyin_tone": "yānzhī",
+  "name_en": "Rouge",
+  "gloss_en": "The deep red pigment once pressed from safflower.",
+  "category": "red"
+ },
+ {
+  "name": "辰沙",
+  "name_s": "辰沙",
+  "name_t": "辰沙",
+  "pinyin": "chén shā",
+  "pinyin_plain": "chen sha",
+  "hex": "#AF5E53",
+  "rgb": [
+   175,
+   94,
+   83
+  ],
+  "cmyk": [
+   0,
+   46,
+   53,
+   31
+  ],
+  "luma": 110,
+  "pinyin_compact": "chensha",
+  "pinyin_tone": "chénshā",
+  "name_en": "Cinnabar Sand",
+  "gloss_en": "A warm, brick-red shade of ground cinnabar.",
+  "category": "red"
+ },
+ {
+  "name": "磚紅",
+  "name_s": "砖红",
+  "name_t": "磚紅",
+  "pinyin": "zhuān hóng",
+  "pinyin_plain": "zhuan hong",
+  "hex": "#AA4D3D",
+  "rgb": [
+   170,
+   77,
+   61
+  ],
+  "cmyk": [
+   0,
+   55,
+   64,
+   33
+  ],
+  "luma": 96,
+  "pinyin_compact": "zhuanhong",
+  "pinyin_tone": "zhuānhóng",
+  "name_en": "Brick Red",
+  "gloss_en": "The earthy red of an old fired brick.",
+  "category": "red"
+ },
+ {
+  "name": "殷紅",
+  "name_s": "殷红",
+  "name_t": "殷紅",
+  "pinyin": "yīn hóng",
+  "pinyin_plain": "yin hong",
+  "hex": "#A4414F",
+  "rgb": [
+   164,
+   65,
+   79
+  ],
+  "cmyk": [
+   0,
+   60,
+   52,
+   36
+  ],
+  "luma": 87,
+  "pinyin_compact": "yinhong",
+  "pinyin_tone": "yīnhóng",
+  "name_en": "Dark Crimson",
+  "gloss_en": "A deep, somber crimson like congealed blood.",
+  "category": "red"
+ },
+ {
+  "name": "銀紅",
+  "name_s": "银红",
+  "name_t": "銀紅",
+  "pinyin": "yín hóng",
+  "pinyin_plain": "yin hong",
+  "hex": "#C56978",
+  "rgb": [
+   197,
+   105,
+   120
+  ],
+  "cmyk": [
+   0,
+   47,
+   39,
+   23
+  ],
+  "luma": 126,
+  "pinyin_compact": "yinhong",
+  "pinyin_tone": "yínhóng",
+  "name_en": "Silver Red",
+  "gloss_en": "A softened red with a cool, silvery cast.",
+  "category": "pink"
+ },
+ {
+  "name": "肉紅",
+  "name_s": "肉红",
+  "name_t": "肉紅",
+  "pinyin": "ròu hóng",
+  "pinyin_plain": "rou hong",
+  "hex": "#C17886",
+  "rgb": [
+   193,
+   120,
+   134
+  ],
+  "cmyk": [
+   0,
+   38,
+   31,
+   24
+  ],
+  "luma": 137,
+  "pinyin_compact": "rouhong",
+  "pinyin_tone": "ròuhóng",
+  "name_en": "Flesh Red",
+  "gloss_en": "A warm pink-red, the tone of healthy skin.",
+  "category": "pink"
+ },
+ {
+  "name": "妃紅",
+  "name_s": "妃红",
+  "name_t": "妃紅",
+  "pinyin": "fēi hóng",
+  "pinyin_plain": "fei hong",
+  "hex": "#C35655",
+  "rgb": [
+   195,
+   86,
+   85
+  ],
+  "cmyk": [
+   0,
+   56,
+   56,
+   24
+  ],
+  "luma": 109,
+  "pinyin_compact": "feihong",
+  "pinyin_tone": "fēihóng",
+  "name_en": "Palace Red",
+  "gloss_en": "A soft, elegant red once worn by court ladies.",
+  "category": "red"
+ },
+ {
+  "name": "猩紅",
+  "name_s": "猩红",
+  "name_t": "猩紅",
+  "pinyin": "xīng hóng",
+  "pinyin_plain": "xing hong",
+  "hex": "#C43739",
+  "rgb": [
+   196,
+   55,
+   57
+  ],
+  "cmyk": [
+   0,
+   72,
+   71,
+   23
+  ],
+  "luma": 85,
+  "pinyin_compact": "xinghong",
+  "pinyin_tone": "xīnghóng",
+  "name_en": "Scarlet",
+  "gloss_en": "A brilliant, pure scarlet red.",
+  "category": "red"
+ },
+ {
+  "name": "血紅",
+  "name_s": "血红",
+  "name_t": "血紅",
+  "pinyin": "xiě hóng",
+  "pinyin_plain": "xie hong",
+  "hex": "#A03E28",
+  "rgb": [
+   160,
+   62,
+   40
+  ],
+  "cmyk": [
+   0,
+   61,
+   75,
+   37
+  ],
+  "luma": 81,
+  "pinyin_compact": "xiehong",
+  "pinyin_tone": "xiěhóng",
+  "name_en": "Blood Red",
+  "gloss_en": "The dark, weighty red of fresh blood.",
+  "category": "red"
+ },
+ {
+  "name": "月季紅",
+  "name_s": "月季红",
+  "name_t": "月季紅",
+  "pinyin": "yuè jì hóng",
+  "pinyin_plain": "yue ji hong",
+  "hex": "#BB1C33",
+  "rgb": [
+   187,
+   28,
+   51
+  ],
+  "cmyk": [
+   0,
+   85,
+   73,
+   27
+  ],
+  "luma": 63,
+  "pinyin_compact": "yuejihong",
+  "pinyin_tone": "yuèjìhóng",
+  "name_en": "China Rose Red",
+  "gloss_en": "The clear red of a blooming China rose.",
+  "category": "red"
+ },
+ {
+  "name": "茉莉花紅",
+  "name_s": "茉莉花红",
+  "name_t": "茉莉花紅",
+  "pinyin": "mò lì huā hóng",
+  "pinyin_plain": "mo li hua hong",
+  "hex": "#B31F45",
+  "rgb": [
+   179,
+   31,
+   69
+  ],
+  "cmyk": [
+   0,
+   83,
+   61,
+   30
+  ],
+  "luma": 65,
+  "pinyin_compact": "molihuahong",
+  "pinyin_tone": "mòlìhuāhóng",
+  "name_en": "Jasmine Red",
+  "gloss_en": "A deep pink-red from the jasmine-dye tradition.",
+  "category": "red"
+ },
+ {
+  "name": "烏羅松紅",
+  "name_s": "乌罗松红",
+  "name_t": "烏羅松紅",
+  "pinyin": "wū luó sōng hóng",
+  "pinyin_plain": "wu luo song hong",
+  "hex": "#C5283D",
+  "rgb": [
+   197,
+   40,
+   61
+  ],
+  "cmyk": [
+   0,
+   80,
+   69,
+   23
+  ],
+  "luma": 75,
+  "pinyin_compact": "wuluosonghong",
+  "pinyin_tone": "wūluósōnghóng",
+  "name_en": "Ulosong Red",
+  "gloss_en": "A classic deep red named after an old dye.",
+  "category": "red"
+ },
+ {
+  "name": "銀星海棠",
+  "name_s": "银星海棠",
+  "name_t": "銀星海棠",
+  "pinyin": "yín xīng hǎi táng",
+  "pinyin_plain": "yin xing hai tang",
+  "hex": "#D13559",
+  "rgb": [
+   209,
+   53,
+   89
+  ],
+  "cmyk": [
+   0,
+   75,
+   57,
+   18
+  ],
+  "luma": 89,
+  "pinyin_compact": "yinxinghaitang",
+  "pinyin_tone": "yínxīnghǎitáng",
+  "name_en": "Silver-Star Begonia",
+  "gloss_en": "The bright rose-red of a begonia bloom.",
+  "category": "red"
+ },
+ {
+  "name": "象牙紅",
+  "name_s": "象牙红",
+  "name_t": "象牙紅",
+  "pinyin": "xiàng yá hóng",
+  "pinyin_plain": "xiang ya hong",
+  "hex": "#BC343C",
+  "rgb": [
+   188,
+   52,
+   60
+  ],
+  "cmyk": [
+   0,
+   72,
+   68,
+   26
+  ],
+  "luma": 81,
+  "pinyin_compact": "xiangyahong",
+  "pinyin_tone": "xiàngyáhóng",
+  "name_en": "Ivory Red",
+  "gloss_en": "A mellow red with a creamy, warm undertone.",
+  "category": "red"
+ },
+ {
+  "name": "曙紅",
+  "name_s": "曙红",
+  "name_t": "曙紅",
+  "pinyin": "shù hóng",
+  "pinyin_plain": "shu hong",
+  "hex": "#935458",
+  "rgb": [
+   147,
+   84,
+   88
+  ],
+  "cmyk": [
+   0,
+   43,
+   40,
+   42
+  ],
+  "luma": 98,
+  "pinyin_compact": "shuhong",
+  "pinyin_tone": "shùhóng",
+  "name_en": "Dawn Red",
+  "gloss_en": "A reddish tone like the first light of dawn.",
+  "category": "red"
+ },
+ {
+  "name": "牡丹紅",
+  "name_s": "牡丹红",
+  "name_t": "牡丹紅",
+  "pinyin": "mǔ dān hóng",
+  "pinyin_plain": "mu dan hong",
+  "hex": "#B80233",
+  "rgb": [
+   184,
+   2,
+   51
+  ],
+  "cmyk": [
+   0,
+   99,
+   72,
+   28
+  ],
+  "luma": 44,
+  "pinyin_compact": "mudanhong",
+  "pinyin_tone": "mǔdānhóng",
+  "name_en": "Peony Red",
+  "gloss_en": "The lush, saturated red of a fully opened peony.",
+  "category": "red"
+ },
+ {
+  "name": "艶紅",
+  "name_s": "艳红",
+  "name_t": "豔紅",
+  "pinyin": "yàn hóng",
+  "pinyin_plain": "yan hong",
+  "hex": "#CC3536",
+  "rgb": [
+   204,
+   53,
+   54
+  ],
+  "cmyk": [
+   0,
+   74,
+   74,
+   20
+  ],
+  "luma": 85,
+  "pinyin_compact": "yanhong",
+  "pinyin_tone": "yànhóng",
+  "name_en": "Brilliant Red",
+  "gloss_en": "A clear, vivid red, warm and unshadowed.",
+  "category": "red"
+ },
+ {
+  "name": "蕉紅色",
+  "name_s": "蕉红色",
+  "name_t": "蕉紅色",
+  "pinyin": "jiāo hóng sè",
+  "pinyin_plain": "jiao hong se",
+  "hex": "#CF292F",
+  "rgb": [
+   207,
+   41,
+   47
+  ],
+  "cmyk": [
+   0,
+   80,
+   77,
+   19
+  ],
+  "luma": 77,
+  "pinyin_compact": "jiaohongse",
+  "pinyin_tone": "jiāohóngsè",
+  "name_en": "Banana Red",
+  "gloss_en": "The warm red of a ripening banana's outer skin.",
+  "category": "red"
+ },
+ {
+  "name": "銀朱",
+  "name_s": "银朱",
+  "name_t": "銀硃",
+  "pinyin": "yín zhū",
+  "pinyin_plain": "yin zhu",
+  "hex": "#D15D5E",
+  "rgb": [
+   209,
+   93,
+   94
+  ],
+  "cmyk": [
+   0,
+   56,
+   55,
+   18
+  ],
+  "luma": 118,
+  "pinyin_compact": "yinzhu",
+  "pinyin_tone": "yínzhū",
+  "name_en": "Vermilion",
+  "gloss_en": "A bright vermilion from the mercury sulfide pigment.",
+  "category": "red"
+ },
+ {
+  "name": "硃砂",
+  "name_s": "朱砂",
+  "name_t": "硃砂",
+  "pinyin": "zhū shā",
+  "pinyin_plain": "zhu sha",
+  "hex": "#B84B48",
+  "rgb": [
+   184,
+   75,
+   72
+  ],
+  "cmyk": [
+   0,
+   59,
+   61,
+   28
+  ],
+  "luma": 98,
+  "pinyin_compact": "zhusha",
+  "pinyin_tone": "zhūshā",
+  "name_en": "Cinnabar",
+  "gloss_en": "The classic seal-red ground from cinnabar stone.",
+  "category": "red"
+ },
+ {
+  "name": "二硃",
+  "name_s": "二朱",
+  "name_t": "二朱",
+  "pinyin": "èr zhū",
+  "pinyin_plain": "er zhu",
+  "hex": "#C6574B",
+  "rgb": [
+   198,
+   87,
+   75
+  ],
+  "cmyk": [
+   0,
+   56,
+   62,
+   22
+  ],
+  "luma": 110,
+  "pinyin_compact": "erzhu",
+  "pinyin_tone": "èrzhū",
+  "name_en": "Second Vermilion",
+  "gloss_en": "A lighter vermilion, the second grade of the pigment.",
+  "category": "red"
+ },
+ {
+  "name": "硃膘",
+  "name_s": "朱膘",
+  "name_t": "朱膘",
+  "pinyin": "zhū piǎo",
+  "pinyin_plain": "zhu piao",
+  "hex": "#E35C3E",
+  "rgb": [
+   227,
+   92,
+   62
+  ],
+  "cmyk": [
+   0,
+   59,
+   73,
+   11
+  ],
+  "luma": 119,
+  "pinyin_compact": "zhupiao",
+  "pinyin_tone": "zhūpiǎo",
+  "name_en": "Vermilion Paste",
+  "gloss_en": "The warm orange-red sediment of ground cinnabar.",
+  "category": "red"
+ },
+ {
+  "name": "章丹",
+  "name_s": "章丹",
+  "name_t": "章丹",
+  "pinyin": "zhāng dān",
+  "pinyin_plain": "zhang dan",
+  "hex": "#EB652D",
+  "rgb": [
+   235,
+   101,
+   45
+  ],
+  "cmyk": [
+   0,
+   57,
+   81,
+   8
+  ],
+  "luma": 125,
+  "pinyin_compact": "zhangdan",
+  "pinyin_tone": "zhāngdān",
+  "name_en": "Cinnabar Orange",
+  "gloss_en": "A vivid orange-red from refined cinnabar.",
+  "category": "orange"
+ },
+ {
+  "name": "蕃茄紅",
+  "name_s": "蕃茄红",
+  "name_t": "蕃茄紅",
+  "pinyin": "fán qié hóng",
+  "pinyin_plain": "fan qie hong",
+  "hex": "#C4473D",
+  "rgb": [
+   196,
+   71,
+   61
+  ],
+  "cmyk": [
+   0,
+   64,
+   69,
+   23
+  ],
+  "luma": 97,
+  "pinyin_compact": "fanqiehong",
+  "pinyin_tone": "fánqiéhóng",
+  "name_en": "Tomato Red",
+  "gloss_en": "The ripe, warm red of a tomato.",
+  "category": "red"
+ },
+ {
+  "name": "榴花紅",
+  "name_s": "榴花红",
+  "name_t": "榴花紅",
+  "pinyin": "líu huā hóng",
+  "pinyin_plain": "liu hua hong",
+  "hex": "#D54B44",
+  "rgb": [
+   213,
+   75,
+   68
+  ],
+  "cmyk": [
+   0,
+   65,
+   68,
+   16
+  ],
+  "luma": 104,
+  "pinyin_compact": "liuhuahong",
+  "pinyin_tone": "líuhuāhóng",
+  "name_en": "Pomegranate Red",
+  "gloss_en": "The vivid red of pomegranate blossoms.",
+  "category": "red"
+ },
+ {
+  "name": "柿子色",
+  "name_s": "柿子色",
+  "name_t": "柿子色",
+  "pinyin": "shì zǐ sè",
+  "pinyin_plain": "shi zi se",
+  "hex": "#ED7A3D",
+  "rgb": [
+   237,
+   122,
+   61
+  ],
+  "cmyk": [
+   0,
+   49,
+   74,
+   7
+  ],
+  "luma": 142,
+  "pinyin_compact": "shizise",
+  "pinyin_tone": "shìzǐsè",
+  "name_en": "Persimmon",
+  "gloss_en": "The warm orange of a ripe persimmon.",
+  "category": "orange"
+ },
+ {
+  "name": "桔紅",
+  "name_s": "桔红",
+  "name_t": "桔紅",
+  "pinyin": "jié hóng",
+  "pinyin_plain": "jie hong",
+  "hex": "#E7693F",
+  "rgb": [
+   231,
+   105,
+   63
+  ],
+  "cmyk": [
+   0,
+   55,
+   73,
+   9
+  ],
+  "luma": 129,
+  "pinyin_compact": "jiehong",
+  "pinyin_tone": "jiéhóng",
+  "name_en": "Tangerine Red",
+  "gloss_en": "A bright red-orange like tangerine peel.",
+  "category": "orange"
+ },
+ {
+  "name": "桔黄",
+  "name_s": "桔黄",
+  "name_t": "桔黃",
+  "pinyin": "jié huáng",
+  "pinyin_plain": "jie huang",
+  "hex": "#E8853B",
+  "rgb": [
+   232,
+   133,
+   59
+  ],
+  "cmyk": [
+   0,
+   43,
+   75,
+   9
+  ],
+  "luma": 149,
+  "pinyin_compact": "jiehuang",
+  "pinyin_tone": "jiéhuáng",
+  "name_en": "Tangerine",
+  "gloss_en": "The clear orange-yellow of a tangerine.",
+  "category": "orange"
+ },
+ {
+  "name": "紅扇貝色",
+  "name_s": "红扇贝色",
+  "name_t": "紅扇貝色",
+  "pinyin": "hóng shàn bèi sè",
+  "pinyin_plain": "hong shan bei se",
+  "hex": "#E9745A",
+  "rgb": [
+   233,
+   116,
+   90
+  ],
+  "cmyk": [
+   0,
+   50,
+   61,
+   9
+  ],
+  "luma": 139,
+  "pinyin_compact": "hongshanbeise",
+  "pinyin_tone": "hóngshànbèisè",
+  "name_en": "Red Scallop",
+  "gloss_en": "The coral-red of a scallop shell.",
+  "category": "orange"
+ },
+ {
+  "name": "粉橙色",
+  "name_s": "粉橙色",
+  "name_t": "粉橙色",
+  "pinyin": "fěn chéng sè",
+  "pinyin_plain": "fen cheng se",
+  "hex": "#F89155",
+  "rgb": [
+   248,
+   145,
+   85
+  ],
+  "cmyk": [
+   0,
+   42,
+   66,
+   3
+  ],
+  "luma": 163,
+  "pinyin_compact": "fenchengse",
+  "pinyin_tone": "fěnchéngsè",
+  "name_en": "Powder Orange",
+  "gloss_en": "A soft, chalky orange, gentle and light.",
+  "category": "orange"
+ },
+ {
+  "name": "金紅",
+  "name_s": "金红",
+  "name_t": "金紅",
+  "pinyin": "jīn hóng",
+  "pinyin_plain": "jin hong",
+  "hex": "#F07544",
+  "rgb": [
+   240,
+   117,
+   68
+  ],
+  "cmyk": [
+   0,
+   51,
+   72,
+   6
+  ],
+  "luma": 140,
+  "pinyin_compact": "jinhong",
+  "pinyin_tone": "jīnhóng",
+  "name_en": "Golden Red",
+  "gloss_en": "A red glowing with a golden warmth.",
+  "category": "orange"
+ },
+ {
+  "name": "雄精",
+  "name_s": "雄精",
+  "name_t": "雄精",
+  "pinyin": "xióng jīng",
+  "pinyin_plain": "xiong jing",
+  "hex": "#E47542",
+  "rgb": [
+   228,
+   117,
+   66
+  ],
+  "cmyk": [
+   0,
+   49,
+   71,
+   11
+  ],
+  "luma": 137,
+  "pinyin_compact": "xiongjing",
+  "pinyin_tone": "xióngjīng",
+  "name_en": "Orpiment Orange",
+  "gloss_en": "The warm orange-yellow of the mineral orpiment.",
+  "category": "orange"
+ },
+ {
+  "name": "金黄",
+  "name_s": "金黄",
+  "name_t": "金黃",
+  "pinyin": "jīn huáng",
+  "pinyin_plain": "jin huang",
+  "hex": "#C77A3A",
+  "rgb": [
+   199,
+   122,
+   58
+  ],
+  "cmyk": [
+   0,
+   39,
+   71,
+   22
+  ],
+  "luma": 134,
+  "pinyin_compact": "jinhuang",
+  "pinyin_tone": "jīnhuáng",
+  "name_en": "Golden Yellow",
+  "gloss_en": "A rich, deep gold like old gilding.",
+  "category": "yellow"
+ },
+ {
+  "name": "雄黄",
+  "name_s": "雄黄",
+  "name_t": "雄黃",
+  "pinyin": "xióng huáng",
+  "pinyin_plain": "xiong huang",
+  "hex": "#D0853D",
+  "rgb": [
+   208,
+   133,
+   61
+  ],
+  "cmyk": [
+   0,
+   36,
+   71,
+   18
+  ],
+  "luma": 144,
+  "pinyin_compact": "xionghuang",
+  "pinyin_tone": "xiónghuáng",
+  "name_en": "Orpiment",
+  "gloss_en": "The warm yellow of a mineral once used as pigment.",
+  "category": "yellow"
+ },
+ {
+  "name": "蝦黄",
+  "name_s": "虾黄",
+  "name_t": "蝦黃",
+  "pinyin": "xiā huáng",
+  "pinyin_plain": "xia huang",
+  "hex": "#E1A14D",
+  "rgb": [
+   225,
+   161,
+   77
+  ],
+  "cmyk": [
+   0,
+   28,
+   66,
+   12
+  ],
+  "luma": 169,
+  "pinyin_compact": "xiahuang",
+  "pinyin_tone": "xiāhuáng",
+  "name_en": "Shrimp Yellow",
+  "gloss_en": "The warm golden hue of cooked shrimp.",
+  "category": "yellow"
+ },
+ {
+  "name": "艶黄",
+  "name_s": "艳黄",
+  "name_t": "豔黃",
+  "pinyin": "yàn huáng",
+  "pinyin_plain": "yan huang",
+  "hex": "#E1A105",
+  "rgb": [
+   225,
+   161,
+   5
+  ],
+  "cmyk": [
+   0,
+   28,
+   98,
+   12
+  ],
+  "luma": 163,
+  "pinyin_compact": "yanhuang",
+  "pinyin_tone": "yànhuáng",
+  "name_en": "Vivid Yellow",
+  "gloss_en": "A bold, saturated yellow.",
+  "category": "yellow"
+ },
+ {
+  "name": "鵝黄",
+  "name_s": "鹅黄",
+  "name_t": "鵝黃",
+  "pinyin": "é huáng",
+  "pinyin_plain": "e huang",
+  "hex": "#F5A31F",
+  "rgb": [
+   245,
+   163,
+   31
+  ],
+  "cmyk": [
+   0,
+   33,
+   87,
+   4
+  ],
+  "luma": 171,
+  "pinyin_compact": "ehuang",
+  "pinyin_tone": "éhuáng",
+  "name_en": "Goose Yellow",
+  "gloss_en": "The soft golden yellow of a newborn gosling's down.",
+  "category": "yellow"
+ },
+ {
+  "name": "十様錦",
+  "name_s": "十様锦",
+  "name_t": "十様錦",
+  "pinyin": "shí yàng jǐn",
+  "pinyin_plain": "shi yang jin",
+  "hex": "#FCB1AA",
+  "rgb": [
+   252,
+   177,
+   170
+  ],
+  "cmyk": [
+   0,
+   30,
+   33,
+   1
+  ],
+  "luma": 192,
+  "pinyin_compact": "shiyangjin",
+  "pinyin_tone": "shíyàngjǐn",
+  "name_en": "Ten-Pattern Brocade",
+  "gloss_en": "A warm pink from the many-hued brocade dye tradition.",
+  "category": "pink"
+ },
+ {
+  "name": "鳳仙粉",
+  "name_s": "凤仙粉",
+  "name_t": "鳳仙粉",
+  "pinyin": "fèng xiān fěn",
+  "pinyin_plain": "feng xian fen",
+  "hex": "#F4A9AA",
+  "rgb": [
+   244,
+   169,
+   170
+  ],
+  "cmyk": [
+   0,
+   31,
+   30,
+   4
+  ],
+  "luma": 185,
+  "pinyin_compact": "fengxianfen",
+  "pinyin_tone": "fèngxiānfěn",
+  "name_en": "Balsam Blush",
+  "gloss_en": "A soft blush-pink pressed from balsam petals.",
+  "category": "pink"
+ },
+ {
+  "name": "肉粉",
+  "name_s": "肉粉",
+  "name_t": "肉粉",
+  "pinyin": "ròu fěn",
+  "pinyin_plain": "rou fen",
+  "hex": "#F1C7BE",
+  "rgb": [
+   241,
+   199,
+   190
+  ],
+  "cmyk": [
+   0,
+   17,
+   21,
+   5
+  ],
+  "luma": 207,
+  "pinyin_compact": "roufen",
+  "pinyin_tone": "ròufěn",
+  "name_en": "Flesh Pink",
+  "gloss_en": "A warm, pale pink like skin flushed with warmth.",
+  "category": "pink"
+ },
+ {
+  "name": "肉黄",
+  "name_s": "肉黄",
+  "name_t": "肉黃",
+  "pinyin": "ròu huáng",
+  "pinyin_plain": "rou huang",
+  "hex": "#F0B69D",
+  "rgb": [
+   240,
+   182,
+   157
+  ],
+  "cmyk": [
+   0,
+   24,
+   35,
+   6
+  ],
+  "luma": 193,
+  "pinyin_compact": "rouhuang",
+  "pinyin_tone": "ròuhuáng",
+  "name_en": "Flesh Yellow",
+  "gloss_en": "A warm peach-yellow, soft and close to skin.",
+  "category": "orange"
+ },
+ {
+  "name": "釉紅",
+  "name_s": "釉红",
+  "name_t": "釉紅",
+  "pinyin": "yòu hóng",
+  "pinyin_plain": "you hong",
+  "hex": "#B65B46",
+  "rgb": [
+   182,
+   91,
+   70
+  ],
+  "cmyk": [
+   0,
+   50,
+   62,
+   29
+  ],
+  "luma": 109,
+  "pinyin_compact": "youhong",
+  "pinyin_tone": "yòuhóng",
+  "name_en": "Glaze Red",
+  "gloss_en": "The warm red of a ceramic glaze fired in the kiln.",
+  "category": "red"
+ },
+ {
+  "name": "紅灰蓮",
+  "name_s": "红灰莲",
+  "name_t": "紅灰蓮",
+  "pinyin": "hóng hūi lián",
+  "pinyin_plain": "hong hui lian",
+  "hex": "#BB848C",
+  "rgb": [
+   187,
+   132,
+   140
+  ],
+  "cmyk": [
+   0,
+   29,
+   25,
+   27
+  ],
+  "luma": 144,
+  "pinyin_compact": "honghuilian",
+  "pinyin_tone": "hónghūilián",
+  "name_en": "Red Gray Lotus",
+  "gloss_en": "A dusty rose-gray like faded lotus petals.",
+  "category": "pink"
+ },
+ {
+  "name": "蛤蜊粉",
+  "name_s": "蛤蜊粉",
+  "name_t": "蛤蜊粉",
+  "pinyin": "há lí fěn",
+  "pinyin_plain": "ha li fen",
+  "hex": "#DA9583",
+  "rgb": [
+   218,
+   149,
+   131
+  ],
+  "cmyk": [
+   0,
+   32,
+   40,
+   15
+  ],
+  "luma": 162,
+  "pinyin_compact": "halifen",
+  "pinyin_tone": "hálífěn",
+  "name_en": "Clam Pink",
+  "gloss_en": "The warm pink of a clam shell's inner side.",
+  "category": "pink"
+ },
+ {
+  "name": "銹紅",
+  "name_s": "锈红",
+  "name_t": "鏽紅",
+  "pinyin": "xìu hóng",
+  "pinyin_plain": "xiu hong",
+  "hex": "#4D1919",
+  "rgb": [
+   77,
+   25,
+   25
+  ],
+  "cmyk": [
+   0,
+   68,
+   68,
+   70
+  ],
+  "luma": 36,
+  "pinyin_compact": "xiuhong",
+  "pinyin_tone": "xìuhóng",
+  "name_en": "Rust Red",
+  "gloss_en": "The dark red-brown of oxidized iron.",
+  "category": "red"
+ },
+ {
+  "name": "土紅",
+  "name_s": "土红",
+  "name_t": "土紅",
+  "pinyin": "tǔ hóng",
+  "pinyin_plain": "tu hong",
+  "hex": "#A95352",
+  "rgb": [
+   169,
+   83,
+   82
+  ],
+  "cmyk": [
+   0,
+   51,
+   51,
+   34
+  ],
+  "luma": 101,
+  "pinyin_compact": "tuhong",
+  "pinyin_tone": "tǔhóng",
+  "name_en": "Earth Red",
+  "gloss_en": "A muted red from natural earth pigment.",
+  "category": "red"
+ },
+ {
+  "name": "瑪瑙色",
+  "name_s": "玛瑙色",
+  "name_t": "瑪瑙色",
+  "pinyin": "mǎ nǎo sè",
+  "pinyin_plain": "ma nao se",
+  "hex": "#C06B49",
+  "rgb": [
+   192,
+   107,
+   73
+  ],
+  "cmyk": [
+   0,
+   44,
+   62,
+   25
+  ],
+  "luma": 123,
+  "pinyin_compact": "manaose",
+  "pinyin_tone": "mǎnǎosè",
+  "name_en": "Agate",
+  "gloss_en": "The warm reddish-brown bands of an agate stone.",
+  "category": "brown"
+ },
+ {
+  "name": "赭石色",
+  "name_s": "赭石色",
+  "name_t": "赭石色",
+  "pinyin": "zhě shí sè",
+  "pinyin_plain": "zhe shi se",
+  "hex": "#C37E5F",
+  "rgb": [
+   195,
+   126,
+   95
+  ],
+  "cmyk": [
+   0,
+   35,
+   51,
+   24
+  ],
+  "luma": 138,
+  "pinyin_compact": "zheshise",
+  "pinyin_tone": "zhěshísè",
+  "name_en": "Ocher",
+  "gloss_en": "The earthy red-brown of natural ocher earth.",
+  "category": "brown"
+ },
+ {
+  "name": "赭紅",
+  "name_s": "赭红",
+  "name_t": "赭紅",
+  "pinyin": "zhě hóng",
+  "pinyin_plain": "zhe hong",
+  "hex": "#B56F58",
+  "rgb": [
+   181,
+   111,
+   88
+  ],
+  "cmyk": [
+   0,
+   39,
+   51,
+   29
+  ],
+  "luma": 124,
+  "pinyin_compact": "zhehong",
+  "pinyin_tone": "zhěhóng",
+  "name_en": "Ocher Red",
+  "gloss_en": "A red-brown earth tone, warm and grounded.",
+  "category": "brown"
+ },
+ {
+  "name": "紅狐色",
+  "name_s": "红狐色",
+  "name_t": "紅狐色",
+  "pinyin": "hóng hú sè",
+  "pinyin_plain": "hong hu se",
+  "hex": "#C18453",
+  "rgb": [
+   193,
+   132,
+   83
+  ],
+  "cmyk": [
+   0,
+   32,
+   57,
+   24
+  ],
+  "luma": 141,
+  "pinyin_compact": "honghuse",
+  "pinyin_tone": "hónghúsè",
+  "name_en": "Red Fox",
+  "gloss_en": "The warm reddish coat of a red fox.",
+  "category": "brown"
+ },
+ {
+  "name": "黄棕色",
+  "name_s": "黄棕色",
+  "name_t": "黃棕色",
+  "pinyin": "huáng zōng sè",
+  "pinyin_plain": "huang zong se",
+  "hex": "#A5855E",
+  "rgb": [
+   165,
+   133,
+   94
+  ],
+  "cmyk": [
+   0,
+   19,
+   43,
+   35
+  ],
+  "luma": 137,
+  "pinyin_compact": "huangzongse",
+  "pinyin_tone": "huángzōngsè",
+  "name_en": "Yellow Brown",
+  "gloss_en": "A balanced yellow-brown, earthy and calm.",
+  "category": "brown"
+ },
+ {
+  "name": "棕茶",
+  "name_s": "棕茶",
+  "name_t": "棕茶",
+  "pinyin": "zōng chá",
+  "pinyin_plain": "zong cha",
+  "hex": "#B8844F",
+  "rgb": [
+   184,
+   132,
+   79
+  ],
+  "cmyk": [
+   0,
+   28,
+   57,
+   28
+  ],
+  "luma": 139,
+  "pinyin_compact": "zongcha",
+  "pinyin_tone": "zōngchá",
+  "name_en": "Brown Tea",
+  "gloss_en": "The warm amber-brown of brewed tea.",
+  "category": "brown"
+ },
+ {
+  "name": "中駝",
+  "name_s": "中驼",
+  "name_t": "中駝",
+  "pinyin": "zhōng tuó",
+  "pinyin_plain": "zhong tuo",
+  "hex": "#9B7E62",
+  "rgb": [
+   155,
+   126,
+   98
+  ],
+  "cmyk": [
+   0,
+   19,
+   37,
+   39
+  ],
+  "luma": 130,
+  "pinyin_compact": "zhongtuo",
+  "pinyin_tone": "zhōngtuó",
+  "name_en": "Medium Camel",
+  "gloss_en": "The muted tan of camel hair.",
+  "category": "brown"
+ },
+ {
+  "name": "土黄",
+  "name_s": "土黄",
+  "name_t": "土黃",
+  "pinyin": "tǔ huáng",
+  "pinyin_plain": "tu huang",
+  "hex": "#CE9335",
+  "rgb": [
+   206,
+   147,
+   53
+  ],
+  "cmyk": [
+   0,
+   29,
+   74,
+   19
+  ],
+  "luma": 153,
+  "pinyin_compact": "tuhuang",
+  "pinyin_tone": "tǔhuáng",
+  "name_en": "Earth Yellow",
+  "gloss_en": "A warm yellow from natural earth pigment.",
+  "category": "yellow"
+ },
+ {
+  "name": "樹皮色",
+  "name_s": "树皮色",
+  "name_t": "樹皮色",
+  "pinyin": "shù pí sè",
+  "pinyin_plain": "shu pi se",
+  "hex": "#B37349",
+  "rgb": [
+   179,
+   115,
+   73
+  ],
+  "cmyk": [
+   0,
+   36,
+   59,
+   30
+  ],
+  "luma": 126,
+  "pinyin_compact": "shupise",
+  "pinyin_tone": "shùpísè",
+  "name_en": "Bark",
+  "gloss_en": "The reddish brown of tree bark.",
+  "category": "brown"
+ },
+ {
+  "name": "桂皮色",
+  "name_s": "桂皮色",
+  "name_t": "桂皮色",
+  "pinyin": "gùi pí sè",
+  "pinyin_plain": "gui pi se",
+  "hex": "#BB855D",
+  "rgb": [
+   187,
+   133,
+   93
+  ],
+  "cmyk": [
+   0,
+   29,
+   50,
+   27
+  ],
+  "luma": 142,
+  "pinyin_compact": "guipise",
+  "pinyin_tone": "gùipísè",
+  "name_en": "Cinnamon Bark",
+  "gloss_en": "The warm brown of cinnamon bark.",
+  "category": "brown"
+ },
+ {
+  "name": "土布色",
+  "name_s": "土布色",
+  "name_t": "土布色",
+  "pinyin": "tǔ bù sè",
+  "pinyin_plain": "tu bu se",
+  "hex": "#E3B587",
+  "rgb": [
+   227,
+   181,
+   135
+  ],
+  "cmyk": [
+   0,
+   20,
+   41,
+   11
+  ],
+  "luma": 187,
+  "pinyin_compact": "tubuse",
+  "pinyin_tone": "tǔbùsè",
+  "name_en": "Homespun",
+  "gloss_en": "The warm beige of undyed, handwoven cloth.",
+  "category": "brown"
+ },
+ {
+  "name": "黄琉璃",
+  "name_s": "黄琉璃",
+  "name_t": "黃琉璃",
+  "pinyin": "huáng líu lí",
+  "pinyin_plain": "huang liu li",
+  "hex": "#E2AF45",
+  "rgb": [
+   226,
+   175,
+   69
+  ],
+  "cmyk": [
+   0,
+   23,
+   69,
+   11
+  ],
+  "luma": 178,
+  "pinyin_compact": "huangliuli",
+  "pinyin_tone": "huánglíulí",
+  "name_en": "Yellow Glaze",
+  "gloss_en": "The luminous yellow of a glazed roof tile.",
+  "category": "yellow"
+ },
+ {
+  "name": "琉璃色",
+  "name_s": "琉璃色",
+  "name_t": "琉璃色",
+  "pinyin": "líu lí sè",
+  "pinyin_plain": "liu li se",
+  "hex": "#C48D39",
+  "rgb": [
+   196,
+   141,
+   57
+  ],
+  "cmyk": [
+   0,
+   28,
+   71,
+   23
+  ],
+  "luma": 147,
+  "pinyin_compact": "liulise",
+  "pinyin_tone": "líulísè",
+  "name_en": "Glaze Yellow",
+  "gloss_en": "The rich amber of traditional glazed ceramic.",
+  "category": "yellow"
+ },
+ {
+  "name": "檀香色",
+  "name_s": "檀香色",
+  "name_t": "檀香色",
+  "pinyin": "tán xiāng sè",
+  "pinyin_plain": "tan xiang se",
+  "hex": "#DC943B",
+  "rgb": [
+   220,
+   148,
+   59
+  ],
+  "cmyk": [
+   0,
+   33,
+   73,
+   14
+  ],
+  "luma": 157,
+  "pinyin_compact": "tanxiangse",
+  "pinyin_tone": "tánxiāngsè",
+  "name_en": "Sandalwood",
+  "gloss_en": "The warm golden brown of sandalwood.",
+  "category": "brown"
+ },
+ {
+  "name": "蒼黄",
+  "name_s": "苍黄",
+  "name_t": "蒼黃",
+  "pinyin": "cāng huáng",
+  "pinyin_plain": "cang huang",
+  "hex": "#C65306",
+  "rgb": [
+   198,
+   83,
+   6
+  ],
+  "cmyk": [
+   0,
+   58,
+   97,
+   22
+  ],
+  "luma": 102,
+  "pinyin_compact": "canghuang",
+  "pinyin_tone": "cānghuáng",
+  "name_en": "Autumn Ocher",
+  "gloss_en": "An intense orange-ochre, like leaves turning in autumn.",
+  "category": "orange"
+ },
+ {
+  "name": "米紅",
+  "name_s": "米红",
+  "name_t": "米紅",
+  "pinyin": "mǐ hóng",
+  "pinyin_plain": "mi hong",
+  "hex": "#E1BDA2",
+  "rgb": [
+   225,
+   189,
+   162
+  ],
+  "cmyk": [
+   0,
+   16,
+   28,
+   12
+  ],
+  "luma": 195,
+  "pinyin_compact": "mihong",
+  "pinyin_tone": "mǐhóng",
+  "name_en": "Rice Red",
+  "gloss_en": "A soft, warm beige-red like polished rice.",
+  "category": "brown"
+ },
+ {
+  "name": "瑪瑙粉",
+  "name_s": "玛瑙粉",
+  "name_t": "瑪瑙粉",
+  "pinyin": "mǎ nǎo fěn",
+  "pinyin_plain": "ma nao fen",
+  "hex": "#D79B75",
+  "rgb": [
+   215,
+   155,
+   117
+  ],
+  "cmyk": [
+   0,
+   28,
+   46,
+   16
+  ],
+  "luma": 165,
+  "pinyin_compact": "manaofen",
+  "pinyin_tone": "mǎnǎofěn",
+  "name_en": "Agate Pink",
+  "gloss_en": "The soft rosy-brown of an agate stone.",
+  "category": "brown"
+ },
+ {
+  "name": "向日黄",
+  "name_s": "向日黄",
+  "name_t": "向日黃",
+  "pinyin": "xiàng rì huáng",
+  "pinyin_plain": "xiang ri huang",
+  "hex": "#F4B974",
+  "rgb": [
+   244,
+   185,
+   116
+  ],
+  "cmyk": [
+   0,
+   24,
+   52,
+   4
+  ],
+  "luma": 193,
+  "pinyin_compact": "xiangrihuang",
+  "pinyin_tone": "xiàngrìhuáng",
+  "name_en": "Sunflower Yellow",
+  "gloss_en": "The warm golden yellow of a sunflower.",
+  "category": "yellow"
+ },
+ {
+  "name": "浅黄棕",
+  "name_s": "浅黄棕",
+  "name_t": "淺黃棕",
+  "pinyin": "qiǎn huáng zōng",
+  "pinyin_plain": "qian huang zong",
+  "hex": "#DEA87A",
+  "rgb": [
+   222,
+   168,
+   122
+  ],
+  "cmyk": [
+   0,
+   24,
+   45,
+   13
+  ],
+  "luma": 176,
+  "pinyin_compact": "qianhuangzong",
+  "pinyin_tone": "qiǎnhuángzōng",
+  "name_en": "Light Yellow Brown",
+  "gloss_en": "A light, warm tan with a golden cast.",
+  "category": "brown"
+ },
+ {
+  "name": "南瓜黄",
+  "name_s": "南瓜黄",
+  "name_t": "南瓜黃",
+  "pinyin": "nán guā huáng",
+  "pinyin_plain": "nan gua huang",
+  "hex": "#F1B67F",
+  "rgb": [
+   241,
+   182,
+   127
+  ],
+  "cmyk": [
+   0,
+   24,
+   47,
+   5
+  ],
+  "luma": 191,
+  "pinyin_compact": "nanguahuang",
+  "pinyin_tone": "nánguāhuáng",
+  "name_en": "Pumpkin Yellow",
+  "gloss_en": "The warm orange-yellow of pumpkin flesh.",
+  "category": "orange"
+ },
+ {
+  "name": "駱駝色",
+  "name_s": "骆驼色",
+  "name_t": "駱駝色",
+  "pinyin": "luò tuó sè",
+  "pinyin_plain": "luo tuo se",
+  "hex": "#D8AD85",
+  "rgb": [
+   216,
+   173,
+   133
+  ],
+  "cmyk": [
+   0,
+   20,
+   38,
+   15
+  ],
+  "luma": 179,
+  "pinyin_compact": "luotuose",
+  "pinyin_tone": "luòtuósè",
+  "name_en": "Camel",
+  "gloss_en": "The soft tan of a camel's coat.",
+  "category": "brown"
+ },
+ {
+  "name": "芦黄",
+  "name_s": "芦黄",
+  "name_t": "蘆黃",
+  "pinyin": "lú huáng",
+  "pinyin_plain": "lu huang",
+  "hex": "#E2C2A4",
+  "rgb": [
+   226,
+   194,
+   164
+  ],
+  "cmyk": [
+   0,
+   14,
+   27,
+   11
+  ],
+  "luma": 199,
+  "pinyin_compact": "luhuang",
+  "pinyin_tone": "lúhuáng",
+  "name_en": "Reed Yellow",
+  "gloss_en": "The pale straw yellow of dried reeds.",
+  "category": "brown"
+ },
+ {
+  "name": "浅桔黄",
+  "name_s": "浅桔黄",
+  "name_t": "淺桔黃",
+  "pinyin": "qiǎn jié huáng",
+  "pinyin_plain": "qian jie huang",
+  "hex": "#DA9558",
+  "rgb": [
+   218,
+   149,
+   88
+  ],
+  "cmyk": [
+   0,
+   32,
+   60,
+   15
+  ],
+  "luma": 159,
+  "pinyin_compact": "qianjiehuang",
+  "pinyin_tone": "qiǎnjiéhuáng",
+  "name_en": "Light Tangerine",
+  "gloss_en": "A softened tangerine, warm but subdued.",
+  "category": "orange"
+ },
+ {
+  "name": "鹿皮色",
+  "name_s": "鹿皮色",
+  "name_t": "鹿皮色",
+  "pinyin": "lù pí sè",
+  "pinyin_plain": "lu pi se",
+  "hex": "#E7BB7C",
+  "rgb": [
+   231,
+   187,
+   124
+  ],
+  "cmyk": [
+   0,
+   19,
+   46,
+   9
+  ],
+  "luma": 192,
+  "pinyin_compact": "lupise",
+  "pinyin_tone": "lùpísè",
+  "name_en": "Deerskin",
+  "gloss_en": "The warm tan of soft deerskin leather.",
+  "category": "brown"
+ },
+ {
+  "name": "鹿皮棕",
+  "name_s": "鹿皮棕",
+  "name_t": "鹿皮棕",
+  "pinyin": "lù pí zōng",
+  "pinyin_plain": "lu pi zong",
+  "hex": "#BB9755",
+  "rgb": [
+   187,
+   151,
+   85
+  ],
+  "cmyk": [
+   0,
+   19,
+   55,
+   27
+  ],
+  "luma": 154,
+  "pinyin_compact": "lupizong",
+  "pinyin_tone": "lùpízōng",
+  "name_en": "Deerskin Brown",
+  "gloss_en": "A deeper tan-brown like aged deerskin.",
+  "category": "brown"
+ },
+ {
+  "name": "真絲綢色",
+  "name_s": "真丝绸色",
+  "name_t": "真絲綢色",
+  "pinyin": "zhēn sī chóu sè",
+  "pinyin_plain": "zhen si chou se",
+  "hex": "#F4D7B4",
+  "rgb": [
+   244,
+   215,
+   180
+  ],
+  "cmyk": [
+   0,
+   12,
+   26,
+   4
+  ],
+  "luma": 219,
+  "pinyin_compact": "zhensichouse",
+  "pinyin_tone": "zhēnsīchóusè",
+  "name_en": "Raw Silk",
+  "gloss_en": "The creamy, lustrous beige of raw silk.",
+  "category": "brown"
+ },
+ {
+  "name": "富春紡色",
+  "name_s": "富春纺色",
+  "name_t": "富春紡色",
+  "pinyin": "fù chūn fǎng sè",
+  "pinyin_plain": "fu chun fang se",
+  "hex": "#F0D6AC",
+  "rgb": [
+   240,
+   214,
+   172
+  ],
+  "cmyk": [
+   0,
+   11,
+   28,
+   6
+  ],
+  "luma": 216,
+  "pinyin_compact": "fuchunfangse",
+  "pinyin_tone": "fùchūnfǎngsè",
+  "name_en": "Fuchun Silk",
+  "gloss_en": "The warm cream of a finely woven silk.",
+  "category": "brown"
+ },
+ {
+  "name": "乳白色",
+  "name_s": "乳白色",
+  "name_t": "乳白色",
+  "pinyin": "rǔ bái sè",
+  "pinyin_plain": "ru bai se",
+  "hex": "#EEE1CA",
+  "rgb": [
+   238,
+   225,
+   202
+  ],
+  "cmyk": [
+   0,
+   5,
+   15,
+   7
+  ],
+  "luma": 226,
+  "pinyin_compact": "rubaise",
+  "pinyin_tone": "rǔbáisè",
+  "name_en": "Milky White",
+  "gloss_en": "A soft, warm white like fresh milk.",
+  "category": "white"
+ },
+ {
+  "name": "乳黄色",
+  "name_s": "乳黄色",
+  "name_t": "乳黃色",
+  "pinyin": "rǔ huáng sè",
+  "pinyin_plain": "ru huang se",
+  "hex": "#EFE0B9",
+  "rgb": [
+   239,
+   224,
+   185
+  ],
+  "cmyk": [
+   0,
+   6,
+   23,
+   6
+  ],
+  "luma": 224,
+  "pinyin_compact": "ruhuangse",
+  "pinyin_tone": "rǔhuángsè",
+  "name_en": "Milky Yellow",
+  "gloss_en": "A pale, creamy yellow with a warm glow.",
+  "category": "yellow"
+ },
+ {
+  "name": "甘石粉",
+  "name_s": "甘石粉",
+  "name_t": "甘石粉",
+  "pinyin": "gān shí fěn",
+  "pinyin_plain": "gan shi fen",
+  "hex": "#EADCD6",
+  "rgb": [
+   234,
+   220,
+   214
+  ],
+  "cmyk": [
+   0,
+   6,
+   9,
+   8
+  ],
+  "luma": 223,
+  "pinyin_compact": "ganshifen",
+  "pinyin_tone": "gānshífěn",
+  "name_en": "Calamine Pink",
+  "gloss_en": "The soft pink-white of calamine powder.",
+  "category": "white"
+ },
+ {
+  "name": "浅血牙",
+  "name_s": "浅血牙",
+  "name_t": "淺血牙",
+  "pinyin": "qiǎn xiě yá",
+  "pinyin_plain": "qian xie ya",
+  "hex": "#EACDD1",
+  "rgb": [
+   234,
+   205,
+   209
+  ],
+  "cmyk": [
+   0,
+   12,
+   11,
+   8
+  ],
+  "luma": 211,
+  "pinyin_compact": "qianxieya",
+  "pinyin_tone": "qiǎnxiěyá",
+  "name_en": "Light Rosy Ivory",
+  "gloss_en": "A pale rosy ivory, warm and delicate.",
+  "category": "pink"
+ },
+ {
+  "name": "浅棕灰",
+  "name_s": "浅棕灰",
+  "name_t": "淺棕灰",
+  "pinyin": "qiǎn zōng hūi",
+  "pinyin_plain": "qian zong hui",
+  "hex": "#E1DBCD",
+  "rgb": [
+   225,
+   219,
+   205
+  ],
+  "cmyk": [
+   0,
+   3,
+   9,
+   12
+  ],
+  "luma": 219,
+  "pinyin_compact": "qianzonghui",
+  "pinyin_tone": "qiǎnzōnghūi",
+  "name_en": "Light Brown Gray",
+  "gloss_en": "A soft, warm gray with a brown undertone.",
+  "category": "gray"
+ },
+ {
+  "name": "粉棕",
+  "name_s": "粉棕",
+  "name_t": "粉棕",
+  "pinyin": "fěn zōng",
+  "pinyin_plain": "fen zong",
+  "hex": "#DAC5B3",
+  "rgb": [
+   218,
+   197,
+   179
+  ],
+  "cmyk": [
+   0,
+   10,
+   18,
+   15
+  ],
+  "luma": 200,
+  "pinyin_compact": "fenzong",
+  "pinyin_tone": "fěnzōng",
+  "name_en": "Powder Brown",
+  "gloss_en": "A soft, dusty brown with a pink warmth.",
+  "category": "brown"
+ },
+ {
+  "name": "浅肉粉",
+  "name_s": "浅肉粉",
+  "name_t": "淺肉粉",
+  "pinyin": "qiǎn ròu fěn",
+  "pinyin_plain": "qian rou fen",
+  "hex": "#EEDECC",
+  "rgb": [
+   238,
+   222,
+   204
+  ],
+  "cmyk": [
+   0,
+   7,
+   14,
+   7
+  ],
+  "luma": 224,
+  "pinyin_compact": "qianroufen",
+  "pinyin_tone": "qiǎnròufěn",
+  "name_en": "Light Flesh Pink",
+  "gloss_en": "A very pale, warm pink close to ivory.",
+  "category": "pink"
+ },
+ {
+  "name": "浅駝色",
+  "name_s": "浅驼色",
+  "name_t": "淺駝色",
+  "pinyin": "qiǎn tuó sè",
+  "pinyin_plain": "qian tuo se",
+  "hex": "#C9AE8C",
+  "rgb": [
+   201,
+   174,
+   140
+  ],
+  "cmyk": [
+   0,
+   13,
+   30,
+   21
+  ],
+  "luma": 177,
+  "pinyin_compact": "qiantuose",
+  "pinyin_tone": "qiǎntuósè",
+  "name_en": "Light Camel",
+  "gloss_en": "A light, sandy tan.",
+  "category": "brown"
+ },
+ {
+  "name": "浅棕茶",
+  "name_s": "浅棕茶",
+  "name_t": "淺棕茶",
+  "pinyin": "qiǎn zōng chá",
+  "pinyin_plain": "qian zong cha",
+  "hex": "#B0A085",
+  "rgb": [
+   176,
+   160,
+   133
+  ],
+  "cmyk": [
+   0,
+   9,
+   24,
+   31
+  ],
+  "luma": 161,
+  "pinyin_compact": "qianzongcha",
+  "pinyin_tone": "qiǎnzōngchá",
+  "name_en": "Light Brown Tea",
+  "gloss_en": "A subdued tea-brown, pale and warm.",
+  "category": "brown"
+ },
+ {
+  "name": "肉棕灰",
+  "name_s": "肉棕灰",
+  "name_t": "肉棕灰",
+  "pinyin": "ròu zōng hūi",
+  "pinyin_plain": "rou zong hui",
+  "hex": "#B89A83",
+  "rgb": [
+   184,
+   154,
+   131
+  ],
+  "cmyk": [
+   0,
+   16,
+   29,
+   28
+  ],
+  "luma": 159,
+  "pinyin_compact": "rouzonghui",
+  "pinyin_tone": "ròuzōnghūi",
+  "name_en": "Flesh Brown Gray",
+  "gloss_en": "A warm gray-brown with a fleshy tone.",
+  "category": "brown"
+ },
+ {
+  "name": "肉棕",
+  "name_s": "肉棕",
+  "name_t": "肉棕",
+  "pinyin": "ròu zōng",
+  "pinyin_plain": "rou zong",
+  "hex": "#D2AE8C",
+  "rgb": [
+   210,
+   174,
+   140
+  ],
+  "cmyk": [
+   0,
+   17,
+   33,
+   18
+  ],
+  "luma": 179,
+  "pinyin_compact": "rouzong",
+  "pinyin_tone": "ròuzōng",
+  "name_en": "Flesh Brown",
+  "gloss_en": "A warm, soft tan-brown.",
+  "category": "brown"
+ },
+ {
+  "name": "珈琲棕",
+  "name_s": "珈琲棕",
+  "name_t": "珈琲棕",
+  "pinyin": "jiā bèi zōng",
+  "pinyin_plain": "jia bei zong",
+  "hex": "#896C50",
+  "rgb": [
+   137,
+   108,
+   80
+  ],
+  "cmyk": [
+   0,
+   21,
+   42,
+   46
+  ],
+  "luma": 112,
+  "pinyin_compact": "jiabeizong",
+  "pinyin_tone": "jiābèizōng",
+  "name_en": "Coffee Brown",
+  "gloss_en": "The deep brown of roasted coffee.",
+  "category": "brown"
+ },
+ {
+  "name": "黄鴨色",
+  "name_s": "黄鸭色",
+  "name_t": "黃鴨色",
+  "pinyin": "huáng yā sè",
+  "pinyin_plain": "huang ya se",
+  "hex": "#9B603F",
+  "rgb": [
+   155,
+   96,
+   63
+  ],
+  "cmyk": [
+   0,
+   38,
+   59,
+   39
+  ],
+  "luma": 106,
+  "pinyin_compact": "huangyase",
+  "pinyin_tone": "huángyāsè",
+  "name_en": "Yellow Duck",
+  "gloss_en": "The warm brown of a duck's feathers.",
+  "category": "brown"
+ },
+ {
+  "name": "煙色",
+  "name_s": "烟色",
+  "name_t": "煙色",
+  "pinyin": "yān sè",
+  "pinyin_plain": "yan se",
+  "hex": "#6E4D40",
+  "rgb": [
+   110,
+   77,
+   64
+  ],
+  "cmyk": [
+   0,
+   30,
+   42,
+   57
+  ],
+  "luma": 83,
+  "pinyin_compact": "yanse",
+  "pinyin_tone": "yānsè",
+  "name_en": "Smoke",
+  "gloss_en": "The muted brown-gray of woodsmoke.",
+  "category": "brown"
+ },
+ {
+  "name": "朱古力色",
+  "name_s": "朱古力色",
+  "name_t": "朱古力色",
+  "pinyin": "zhū gǔ lì sè",
+  "pinyin_plain": "zhu gu li se",
+  "hex": "#84624E",
+  "rgb": [
+   132,
+   98,
+   78
+  ],
+  "cmyk": [
+   0,
+   26,
+   41,
+   48
+  ],
+  "luma": 104,
+  "pinyin_compact": "zhugulise",
+  "pinyin_tone": "zhūgǔlìsè",
+  "name_en": "Chocolate",
+  "gloss_en": "The rich brown of dark chocolate.",
+  "category": "brown"
+ },
+ {
+  "name": "棗紅",
+  "name_s": "枣红",
+  "name_t": "棗紅",
+  "pinyin": "zǎo hóng",
+  "pinyin_plain": "zao hong",
+  "hex": "#89303F",
+  "rgb": [
+   137,
+   48,
+   63
+  ],
+  "cmyk": [
+   0,
+   65,
+   54,
+   46
+  ],
+  "luma": 68,
+  "pinyin_compact": "zaohong",
+  "pinyin_tone": "zǎohóng",
+  "name_en": "Jujube Red",
+  "gloss_en": "The deep red-brown of a dried jujube.",
+  "category": "red"
+ },
+ {
+  "name": "葡萄灰",
+  "name_s": "葡萄灰",
+  "name_t": "葡萄灰",
+  "pinyin": "pú táo hūi",
+  "pinyin_plain": "pu tao hui",
+  "hex": "#6D4D56",
+  "rgb": [
+   109,
+   77,
+   86
+  ],
+  "cmyk": [
+   0,
+   29,
+   21,
+   57
+  ],
+  "luma": 84,
+  "pinyin_compact": "putaohui",
+  "pinyin_tone": "pútáohūi",
+  "name_en": "Grape Gray",
+  "gloss_en": "A muted purple-gray like shadowed grapes.",
+  "category": "purple"
+ },
+ {
+  "name": "紫絳色",
+  "name_s": "紫绛色",
+  "name_t": "紫絳色",
+  "pinyin": "zǐ jiàng sè",
+  "pinyin_plain": "zi jiang se",
+  "hex": "#722E41",
+  "rgb": [
+   114,
+   46,
+   65
+  ],
+  "cmyk": [
+   0,
+   60,
+   43,
+   55
+  ],
+  "luma": 62,
+  "pinyin_compact": "zijiangse",
+  "pinyin_tone": "zǐjiàngsè",
+  "name_en": "Purple Crimson",
+  "gloss_en": "A deep crimson edging into purple.",
+  "category": "red"
+ },
+ {
+  "name": "紫銅色",
+  "name_s": "紫铜色",
+  "name_t": "紫銅色",
+  "pinyin": "zǐ tóng sè",
+  "pinyin_plain": "zi tong se",
+  "hex": "#723D45",
+  "rgb": [
+   114,
+   61,
+   69
+  ],
+  "cmyk": [
+   0,
+   46,
+   39,
+   55
+  ],
+  "luma": 73,
+  "pinyin_compact": "zitongse",
+  "pinyin_tone": "zǐtóngsè",
+  "name_en": "Purple Copper",
+  "gloss_en": "The dark reddish tone of aged copper.",
+  "category": "brown"
+ },
+ {
+  "name": "棗紫",
+  "name_s": "枣紫",
+  "name_t": "棗紫",
+  "pinyin": "zǎo zǐ",
+  "pinyin_plain": "zao zi",
+  "hex": "#69282B",
+  "rgb": [
+   105,
+   40,
+   43
+  ],
+  "cmyk": [
+   0,
+   62,
+   59,
+   59
+  ],
+  "luma": 54,
+  "pinyin_compact": "zaozi",
+  "pinyin_tone": "zǎozǐ",
+  "name_en": "Jujube Purple",
+  "gloss_en": "The deep, dark purple of a dried jujube.",
+  "category": "purple"
+ },
+ {
+  "name": "黒紫",
+  "name_s": "黒紫",
+  "name_t": "黒紫",
+  "pinyin": "hēi zǐ",
+  "pinyin_plain": "hei zi",
+  "hex": "#50262B",
+  "rgb": [
+   80,
+   38,
+   43
+  ],
+  "cmyk": [
+   0,
+   52,
+   46,
+   69
+  ],
+  "luma": 47,
+  "pinyin_compact": "heizi",
+  "pinyin_tone": "hēizǐ",
+  "name_en": "Black Purple",
+  "gloss_en": "A near-black purple, deep and heavy.",
+  "category": "purple"
+ },
+ {
+  "name": "棕紅",
+  "name_s": "棕红",
+  "name_t": "棕紅",
+  "pinyin": "zōng hóng",
+  "pinyin_plain": "zong hong",
+  "hex": "#7C4B40",
+  "rgb": [
+   124,
+   75,
+   64
+  ],
+  "cmyk": [
+   0,
+   40,
+   48,
+   51
+  ],
+  "luma": 85,
+  "pinyin_compact": "zonghong",
+  "pinyin_tone": "zōnghóng",
+  "name_en": "Brown Red",
+  "gloss_en": "A dark red with an earthy brown base.",
+  "category": "brown"
+ },
+ {
+  "name": "深釉紅",
+  "name_s": "深釉红",
+  "name_t": "深釉紅",
+  "pinyin": "shēn yòu hóng",
+  "pinyin_plain": "shen you hong",
+  "hex": "#773D38",
+  "rgb": [
+   119,
+   61,
+   56
+  ],
+  "cmyk": [
+   0,
+   49,
+   53,
+   53
+  ],
+  "luma": 73,
+  "pinyin_compact": "shenyouhong",
+  "pinyin_tone": "shēnyòuhóng",
+  "name_en": "Deep Glaze Red",
+  "gloss_en": "A darker red drawn from the kiln's glaze.",
+  "category": "red"
+ },
+ {
+  "name": "紫扇貝色",
+  "name_s": "紫扇贝色",
+  "name_t": "紫扇貝色",
+  "pinyin": "zǐ shàn bèi sè",
+  "pinyin_plain": "zi shan bei se",
+  "hex": "#875A72",
+  "rgb": [
+   135,
+   90,
+   114
+  ],
+  "cmyk": [
+   0,
+   33,
+   16,
+   47
+  ],
+  "luma": 101,
+  "pinyin_compact": "zishanbeise",
+  "pinyin_tone": "zǐshànbèisè",
+  "name_en": "Purple Scallop",
+  "gloss_en": "The muted purple of a scallop shell.",
+  "category": "purple"
+ },
+ {
+  "name": "深煙紅",
+  "name_s": "深烟红",
+  "name_t": "深煙紅",
+  "pinyin": "shēn yān hóng",
+  "pinyin_plain": "shen yan hong",
+  "hex": "#643441",
+  "rgb": [
+   100,
+   52,
+   65
+  ],
+  "cmyk": [
+   0,
+   48,
+   35,
+   61
+  ],
+  "luma": 63,
+  "pinyin_compact": "shenyanhong",
+  "pinyin_tone": "shēnyānhóng",
+  "name_en": "Deep Smoke Red",
+  "gloss_en": "A dark red muted by smoke.",
+  "category": "red"
+ },
+ {
+  "name": "珈琲色",
+  "name_s": "珈琲色",
+  "name_t": "珈琲色",
+  "pinyin": "jiā bèi sè",
+  "pinyin_plain": "jia bei se",
+  "hex": "#7B5650",
+  "rgb": [
+   123,
+   86,
+   80
+  ],
+  "cmyk": [
+   0,
+   30,
+   35,
+   52
+  ],
+  "luma": 93,
+  "pinyin_compact": "jiabeise",
+  "pinyin_tone": "jiābèisè",
+  "name_en": "Coffee",
+  "gloss_en": "The warm brown of a brewed cup of coffee.",
+  "category": "brown"
+ },
+ {
+  "name": "豆棕",
+  "name_s": "豆棕",
+  "name_t": "豆棕",
+  "pinyin": "dòu zōng",
+  "pinyin_plain": "dou zong",
+  "hex": "#795253",
+  "rgb": [
+   121,
+   82,
+   83
+  ],
+  "cmyk": [
+   0,
+   32,
+   31,
+   53
+  ],
+  "luma": 90,
+  "pinyin_compact": "douzong",
+  "pinyin_tone": "dòuzōng",
+  "name_en": "Bean Brown",
+  "gloss_en": "The reddish brown of a dried bean.",
+  "category": "brown"
+ },
+ {
+  "name": "羅漢果色",
+  "name_s": "罗汉果色",
+  "name_t": "羅漢果色",
+  "pinyin": "luó hàn guǒ sè",
+  "pinyin_plain": "luo han guo se",
+  "hex": "#7B563F",
+  "rgb": [
+   123,
+   86,
+   63
+  ],
+  "cmyk": [
+   0,
+   30,
+   49,
+   52
+  ],
+  "luma": 92,
+  "pinyin_compact": "luohanguose",
+  "pinyin_tone": "luóhànguǒsè",
+  "name_en": "Monk Fruit",
+  "gloss_en": "The warm brown of a dried monk fruit.",
+  "category": "brown"
+ },
+ {
+  "name": "深栗色",
+  "name_s": "深栗色",
+  "name_t": "深栗色",
+  "pinyin": "shēn lì sè",
+  "pinyin_plain": "shen li se",
+  "hex": "#6F5750",
+  "rgb": [
+   111,
+   87,
+   80
+  ],
+  "cmyk": [
+   0,
+   22,
+   28,
+   56
+  ],
+  "luma": 92,
+  "pinyin_compact": "shenlise",
+  "pinyin_tone": "shēnlìsè",
+  "name_en": "Deep Chestnut",
+  "gloss_en": "The dark brown of a chestnut shell.",
+  "category": "brown"
+ },
+ {
+  "name": "醤色",
+  "name_s": "醤色",
+  "name_t": "醤色",
+  "pinyin": "jiàng sè",
+  "pinyin_plain": "jiang se",
+  "hex": "#725338",
+  "rgb": [
+   114,
+   83,
+   56
+  ],
+  "cmyk": [
+   0,
+   27,
+   51,
+   55
+  ],
+  "luma": 88,
+  "pinyin_compact": "jiangse",
+  "pinyin_tone": "jiàngsè",
+  "name_en": "Soy Sauce",
+  "gloss_en": "The deep brown of aged soy sauce.",
+  "category": "brown"
+ },
+ {
+  "name": "深褐色",
+  "name_s": "深褐色",
+  "name_t": "深褐色",
+  "pinyin": "shēn hé sè",
+  "pinyin_plain": "shen he se",
+  "hex": "#55473B",
+  "rgb": [
+   85,
+   71,
+   59
+  ],
+  "cmyk": [
+   0,
+   16,
+   31,
+   67
+  ],
+  "luma": 73,
+  "pinyin_compact": "shenhese",
+  "pinyin_tone": "shēnhésè",
+  "name_en": "Deep Brown",
+  "gloss_en": "A dark, neutral brown.",
+  "category": "brown"
+ },
+ {
+  "name": "絳紫",
+  "name_s": "绛紫",
+  "name_t": "絳紫",
+  "pinyin": "jiàng zǐ",
+  "pinyin_plain": "jiang zi",
+  "hex": "#704D4E",
+  "rgb": [
+   112,
+   77,
+   78
+  ],
+  "cmyk": [
+   0,
+   31,
+   30,
+   56
+  ],
+  "luma": 85,
+  "pinyin_compact": "jiangzi",
+  "pinyin_tone": "jiàngzǐ",
+  "name_en": "Crimson Purple",
+  "gloss_en": "A deep red-purple, solemn and rich.",
+  "category": "purple"
+ },
+ {
+  "name": "深煙",
+  "name_s": "深烟",
+  "name_t": "深煙",
+  "pinyin": "shēn yān",
+  "pinyin_plain": "shen yan",
+  "hex": "#5A4C4C",
+  "rgb": [
+   90,
+   76,
+   76
+  ],
+  "cmyk": [
+   0,
+   16,
+   16,
+   65
+  ],
+  "luma": 79,
+  "pinyin_compact": "shenyan",
+  "pinyin_tone": "shēnyān",
+  "name_en": "Deep Smoke",
+  "gloss_en": "A dark, neutral smoke gray.",
+  "category": "gray"
+ },
+ {
+  "name": "茄皮紫",
+  "name_s": "茄皮紫",
+  "name_t": "茄皮紫",
+  "pinyin": "qié pí zǐ",
+  "pinyin_plain": "qie pi zi",
+  "hex": "#674950",
+  "rgb": [
+   103,
+   73,
+   80
+  ],
+  "cmyk": [
+   0,
+   29,
+   22,
+   60
+  ],
+  "luma": 80,
+  "pinyin_compact": "qiepizi",
+  "pinyin_tone": "qiépízǐ",
+  "name_en": "Eggplant Purple",
+  "gloss_en": "The dark purple of an eggplant's skin.",
+  "category": "purple"
+ },
+ {
+  "name": "煙栗色",
+  "name_s": "烟栗色",
+  "name_t": "煙栗色",
+  "pinyin": "yān lì sè",
+  "pinyin_plain": "yan li se",
+  "hex": "#544847",
+  "rgb": [
+   84,
+   72,
+   71
+  ],
+  "cmyk": [
+   0,
+   14,
+   15,
+   67
+  ],
+  "luma": 74,
+  "pinyin_compact": "yanlise",
+  "pinyin_tone": "yānlìsè",
+  "name_en": "Smoked Chestnut",
+  "gloss_en": "A dark brown-gray like smoked chestnuts.",
+  "category": "brown"
+ },
+ {
+  "name": "将校呢",
+  "name_s": "将校呢",
+  "name_t": "將校呢",
+  "pinyin": "jiāng xiào ní",
+  "pinyin_plain": "jiang xiao ni",
+  "hex": "#241D00",
+  "rgb": [
+   36,
+   29,
+   0
+  ],
+  "cmyk": [
+   0,
+   19,
+   100,
+   86
+  ],
+  "luma": 28,
+  "pinyin_compact": "jiangxiaoni",
+  "pinyin_tone": "jiāngxiàoní",
+  "name_en": "Officer's Wool",
+  "gloss_en": "A near-black olive from military uniform wool.",
+  "category": "black"
+ },
+ {
+  "name": "将校呢（一）",
+  "name_s": "将校呢（一）",
+  "name_t": "將校呢（一）",
+  "pinyin": "jiāng xiào ní",
+  "pinyin_plain": "jiang xiao ni",
+  "hex": "#6D614A",
+  "rgb": [
+   109,
+   97,
+   74
+  ],
+  "cmyk": [
+   0,
+   11,
+   32,
+   57
+  ],
+  "luma": 98,
+  "pinyin_compact": "jiangxiaoni",
+  "pinyin_tone": "jiāngxiàoní",
+  "name_en": "Officer's Wool Light",
+  "gloss_en": "A lighter khaki from military wool.",
+  "category": "brown"
+ },
+ {
+  "name": "中棕灰",
+  "name_s": "中棕灰",
+  "name_t": "中棕灰",
+  "pinyin": "zhōng zōng hūi",
+  "pinyin_plain": "zhong zong hui",
+  "hex": "#A9987C",
+  "rgb": [
+   169,
+   152,
+   124
+  ],
+  "cmyk": [
+   0,
+   10,
+   27,
+   34
+  ],
+  "luma": 154,
+  "pinyin_compact": "zhongzonghui",
+  "pinyin_tone": "zhōngzōnghūi",
+  "name_en": "Medium Brown Gray",
+  "gloss_en": "A balanced brown-gray, warm and neutral.",
+  "category": "gray"
+ },
+ {
+  "name": "姜黄",
+  "name_s": "姜黄",
+  "name_t": "薑黃",
+  "pinyin": "jiāng huáng",
+  "pinyin_plain": "jiang huang",
+  "hex": "#B49436",
+  "rgb": [
+   180,
+   148,
+   54
+  ],
+  "cmyk": [
+   0,
+   18,
+   70,
+   29
+  ],
+  "luma": 148,
+  "pinyin_compact": "jianghuang",
+  "pinyin_tone": "jiānghuáng",
+  "name_en": "Turmeric",
+  "gloss_en": "The warm yellow of the turmeric spice.",
+  "category": "yellow"
+ },
+ {
+  "name": "新芽色",
+  "name_s": "新芽色",
+  "name_t": "新芽色",
+  "pinyin": "xīn yá sè",
+  "pinyin_plain": "xin ya se",
+  "hex": "#B4A761",
+  "rgb": [
+   180,
+   167,
+   97
+  ],
+  "cmyk": [
+   0,
+   7,
+   46,
+   29
+  ],
+  "luma": 165,
+  "pinyin_compact": "xinyase",
+  "pinyin_tone": "xīnyásè",
+  "name_en": "New Sprout",
+  "gloss_en": "The pale yellow-green of a fresh sprout.",
+  "category": "green"
+ },
+ {
+  "name": "卡其黄",
+  "name_s": "卡其黄",
+  "name_t": "卡其黃",
+  "pinyin": "qiǎ qí huáng",
+  "pinyin_plain": "qia qi huang",
+  "hex": "#D5B884",
+  "rgb": [
+   213,
+   184,
+   132
+  ],
+  "cmyk": [
+   0,
+   14,
+   38,
+   16
+  ],
+  "luma": 186,
+  "pinyin_compact": "qiaqihuang",
+  "pinyin_tone": "qiǎqíhuáng",
+  "name_en": "Khaki Yellow",
+  "gloss_en": "The sandy yellow-brown of khaki cloth.",
+  "category": "brown"
+ },
+ {
+  "name": "石黄",
+  "name_s": "石黄",
+  "name_t": "石黃",
+  "pinyin": "shí huáng",
+  "pinyin_plain": "shi huang",
+  "hex": "#F2C04D",
+  "rgb": [
+   242,
+   192,
+   77
+  ],
+  "cmyk": [
+   0,
+   21,
+   68,
+   5
+  ],
+  "luma": 194,
+  "pinyin_compact": "shihuang",
+  "pinyin_tone": "shíhuáng",
+  "name_en": "Orpiment Yellow",
+  "gloss_en": "The bright yellow of the mineral pigment.",
+  "category": "yellow"
+ },
+ {
+  "name": "乳棕",
+  "name_s": "乳棕",
+  "name_t": "乳棕",
+  "pinyin": "rǔ zōng",
+  "pinyin_plain": "ru zong",
+  "hex": "#C9B481",
+  "rgb": [
+   201,
+   180,
+   129
+  ],
+  "cmyk": [
+   0,
+   10,
+   36,
+   21
+  ],
+  "luma": 181,
+  "pinyin_compact": "ruzong",
+  "pinyin_tone": "rǔzōng",
+  "name_en": "Milky Brown",
+  "gloss_en": "A soft, creamy tan.",
+  "category": "brown"
+ },
+ {
+  "name": "乳灰",
+  "name_s": "乳灰",
+  "name_t": "乳灰",
+  "pinyin": "rǔ hūi",
+  "pinyin_plain": "ru hui",
+  "hex": "#C5BBA3",
+  "rgb": [
+   197,
+   187,
+   163
+  ],
+  "cmyk": [
+   0,
+   5,
+   17,
+   23
+  ],
+  "luma": 187,
+  "pinyin_compact": "ruhui",
+  "pinyin_tone": "rǔhūi",
+  "name_en": "Milky Gray",
+  "gloss_en": "A warm, pale gray with a creamy tone.",
+  "category": "gray"
+ },
+ {
+  "name": "蝋黄",
+  "name_s": "蝋黄",
+  "name_t": "蝋黃",
+  "pinyin": "là huáng",
+  "pinyin_plain": "la huang",
+  "hex": "#EBE1BD",
+  "rgb": [
+   235,
+   225,
+   189
+  ],
+  "cmyk": [
+   0,
+   4,
+   20,
+   8
+  ],
+  "luma": 225,
+  "pinyin_compact": "lahuang",
+  "pinyin_tone": "làhuáng",
+  "name_en": "Wax Yellow",
+  "gloss_en": "The pale creamy yellow of beeswax.",
+  "category": "yellow"
+ },
+ {
+  "name": "深銀灰",
+  "name_s": "深银灰",
+  "name_t": "深銀灰",
+  "pinyin": "shēn yín hūi",
+  "pinyin_plain": "shen yin hui",
+  "hex": "#B2AE9B",
+  "rgb": [
+   178,
+   174,
+   155
+  ],
+  "cmyk": [
+   0,
+   2,
+   13,
+   30
+  ],
+  "luma": 173,
+  "pinyin_compact": "shenyinhui",
+  "pinyin_tone": "shēnyínhūi",
+  "name_en": "Deep Silver Gray",
+  "gloss_en": "A mid gray with a silvery, warm cast.",
+  "category": "gray"
+ },
+ {
+  "name": "米灰",
+  "name_s": "米灰",
+  "name_t": "米灰",
+  "pinyin": "mǐ hūi",
+  "pinyin_plain": "mi hui",
+  "hex": "#C5BFAD",
+  "rgb": [
+   197,
+   191,
+   173
+  ],
+  "cmyk": [
+   0,
+   3,
+   12,
+   23
+  ],
+  "luma": 191,
+  "pinyin_compact": "mihui",
+  "pinyin_tone": "mǐhūi",
+  "name_en": "Rice Gray",
+  "gloss_en": "A soft, warm gray like polished rice.",
+  "category": "gray"
+ },
+ {
+  "name": "牙黄",
+  "name_s": "牙黄",
+  "name_t": "牙黃",
+  "pinyin": "yá huáng",
+  "pinyin_plain": "ya huang",
+  "hex": "#EBE1B2",
+  "rgb": [
+   235,
+   225,
+   178
+  ],
+  "cmyk": [
+   0,
+   4,
+   24,
+   8
+  ],
+  "luma": 224,
+  "pinyin_compact": "yahuang",
+  "pinyin_tone": "yáhuáng",
+  "name_en": "Ivory Yellow",
+  "gloss_en": "The pale warm yellow of old ivory.",
+  "category": "yellow"
+ },
+ {
+  "name": "枝黄",
+  "name_s": "枝黄",
+  "name_t": "枝黃",
+  "pinyin": "zhī huáng",
+  "pinyin_plain": "zhi huang",
+  "hex": "#DBC7A6",
+  "rgb": [
+   219,
+   199,
+   166
+  ],
+  "cmyk": [
+   0,
+   9,
+   24,
+   14
+  ],
+  "luma": 201,
+  "pinyin_compact": "zhihuang",
+  "pinyin_tone": "zhīhuáng",
+  "name_en": "Branch Yellow",
+  "gloss_en": "The pale yellow of a sunlit branch.",
+  "category": "yellow"
+ },
+ {
+  "name": "丹東石",
+  "name_s": "丹东石",
+  "name_t": "丹東石",
+  "pinyin": "dān dōng shí",
+  "pinyin_plain": "dan dong shi",
+  "hex": "#D7C16B",
+  "rgb": [
+   215,
+   193,
+   107
+  ],
+  "cmyk": [
+   0,
+   10,
+   50,
+   16
+  ],
+  "luma": 191,
+  "pinyin_compact": "dandongshi",
+  "pinyin_tone": "dāndōngshí",
+  "name_en": "Dandong Stone",
+  "gloss_en": "A warm golden stone tone from Dandong.",
+  "category": "yellow"
+ },
+ {
+  "name": "黄金色",
+  "name_s": "黄金色",
+  "name_t": "黃金色",
+  "pinyin": "huáng jīn sè",
+  "pinyin_plain": "huang jin se",
+  "hex": "#CCCC66",
+  "rgb": [
+   204,
+   204,
+   102
+  ],
+  "cmyk": [
+   0,
+   0,
+   50,
+   20
+  ],
+  "luma": 197,
+  "pinyin_compact": "huangjinse",
+  "pinyin_tone": "huángjīnsè",
+  "name_en": "Soft Gold",
+  "gloss_en": "A muted, soft gold.",
+  "category": "yellow"
+ },
+ {
+  "name": "藤黄",
+  "name_s": "藤黄",
+  "name_t": "藤黃",
+  "pinyin": "téng huáng",
+  "pinyin_plain": "teng huang",
+  "hex": "#F2DE76",
+  "rgb": [
+   242,
+   222,
+   118
+  ],
+  "cmyk": [
+   0,
+   8,
+   51,
+   5
+  ],
+  "luma": 219,
+  "pinyin_compact": "tenghuang",
+  "pinyin_tone": "ténghuáng",
+  "name_en": "Gamboge",
+  "gloss_en": "The vivid yellow of the gamboge resin pigment.",
+  "category": "yellow"
+ },
+ {
+  "name": "蛋黄",
+  "name_s": "蛋黄",
+  "name_t": "蛋黃",
+  "pinyin": "dàn huáng",
+  "pinyin_plain": "dan huang",
+  "hex": "#E7B55B",
+  "rgb": [
+   231,
+   181,
+   91
+  ],
+  "cmyk": [
+   0,
+   22,
+   61,
+   9
+  ],
+  "luma": 185,
+  "pinyin_compact": "danhuang",
+  "pinyin_tone": "dànhuáng",
+  "name_en": "Egg Yolk",
+  "gloss_en": "The rich golden yellow of an egg yolk.",
+  "category": "yellow"
+ },
+ {
+  "name": "槐黄",
+  "name_s": "槐黄",
+  "name_t": "槐黃",
+  "pinyin": "huái huáng",
+  "pinyin_plain": "huai huang",
+  "hex": "#EFE452",
+  "rgb": [
+   239,
+   228,
+   82
+  ],
+  "cmyk": [
+   0,
+   5,
+   66,
+   6
+  ],
+  "luma": 220,
+  "pinyin_compact": "huaihuang",
+  "pinyin_tone": "huáihuáng",
+  "name_en": "Huai Yellow",
+  "gloss_en": "The bright yellow from the huai tree's flowers.",
+  "category": "yellow"
+ },
+ {
+  "name": "明黄",
+  "name_s": "明黄",
+  "name_t": "明黃",
+  "pinyin": "míng huáng",
+  "pinyin_plain": "ming huang",
+  "hex": "#F0C649",
+  "rgb": [
+   240,
+   198,
+   73
+  ],
+  "cmyk": [
+   0,
+   17,
+   70,
+   6
+  ],
+  "luma": 198,
+  "pinyin_compact": "minghuang",
+  "pinyin_tone": "mínghuáng",
+  "name_en": "Bright Yellow",
+  "gloss_en": "A clear, luminous imperial yellow.",
+  "category": "yellow"
+ },
+ {
+  "name": "絲瓜花黄",
+  "name_s": "丝瓜花黄",
+  "name_t": "絲瓜花黃",
+  "pinyin": "sī guā huā huáng",
+  "pinyin_plain": "si gua hua huang",
+  "hex": "#F7D550",
+  "rgb": [
+   247,
+   213,
+   80
+  ],
+  "cmyk": [
+   0,
+   14,
+   68,
+   3
+  ],
+  "luma": 211,
+  "pinyin_compact": "siguahuahuang",
+  "pinyin_tone": "sīguāhuāhuáng",
+  "name_en": "Loofah Flower Yellow",
+  "gloss_en": "The vivid yellow of a loofah blossom.",
+  "category": "yellow"
+ },
+ {
+  "name": "嫩姜黄",
+  "name_s": "嫩姜黄",
+  "name_t": "嫩薑黃",
+  "pinyin": "nèn jiāng huáng",
+  "pinyin_plain": "nen jiang huang",
+  "hex": "#E2BD3B",
+  "rgb": [
+   226,
+   189,
+   59
+  ],
+  "cmyk": [
+   0,
+   16,
+   74,
+   11
+  ],
+  "luma": 187,
+  "pinyin_compact": "nenjianghuang",
+  "pinyin_tone": "nènjiānghuáng",
+  "name_en": "Tender Turmeric",
+  "gloss_en": "A lighter, fresher turmeric yellow.",
+  "category": "yellow"
+ },
+ {
+  "name": "甘草黄",
+  "name_s": "甘草黄",
+  "name_t": "甘草黃",
+  "pinyin": "gān cǎo huáng",
+  "pinyin_plain": "gan cao huang",
+  "hex": "#E4CF8E",
+  "rgb": [
+   228,
+   207,
+   142
+  ],
+  "cmyk": [
+   0,
+   9,
+   38,
+   11
+  ],
+  "luma": 207,
+  "pinyin_compact": "gancaohuang",
+  "pinyin_tone": "gāncǎohuáng",
+  "name_en": "Licorice Yellow",
+  "gloss_en": "The pale yellow of licorice root.",
+  "category": "yellow"
+ },
+ {
+  "name": "小鶏黄",
+  "name_s": "小鶏黄",
+  "name_t": "小鶏黃",
+  "pinyin": "xiǎo jī huáng",
+  "pinyin_plain": "xiao ji huang",
+  "hex": "#E3D289",
+  "rgb": [
+   227,
+   210,
+   137
+  ],
+  "cmyk": [
+   0,
+   7,
+   40,
+   11
+  ],
+  "luma": 208,
+  "pinyin_compact": "xiaojihuang",
+  "pinyin_tone": "xiǎojīhuáng",
+  "name_en": "Chick Yellow",
+  "gloss_en": "The soft yellow of a baby chick.",
+  "category": "yellow"
+ },
+ {
+  "name": "芽灰",
+  "name_s": "芽灰",
+  "name_t": "芽灰",
+  "pinyin": "yá hūi",
+  "pinyin_plain": "ya hui",
+  "hex": "#CCC3AA",
+  "rgb": [
+   204,
+   195,
+   170
+  ],
+  "cmyk": [
+   0,
+   4,
+   17,
+   20
+  ],
+  "luma": 195,
+  "pinyin_compact": "yahui",
+  "pinyin_tone": "yáhūi",
+  "name_en": "Sprout Gray",
+  "gloss_en": "A pale gray with a hint of green.",
+  "category": "gray"
+ },
+ {
+  "name": "檸檬黄",
+  "name_s": "柠檬黄",
+  "name_t": "檸檬黃",
+  "pinyin": "níng méng huáng",
+  "pinyin_plain": "ning meng huang",
+  "hex": "#E9DB39",
+  "rgb": [
+   233,
+   219,
+   57
+  ],
+  "cmyk": [
+   0,
+   6,
+   76,
+   9
+  ],
+  "luma": 210,
+  "pinyin_compact": "ningmenghuang",
+  "pinyin_tone": "níngménghuáng",
+  "name_en": "Lemon Yellow",
+  "gloss_en": "The bright yellow of a lemon peel.",
+  "category": "yellow"
+ },
+ {
+  "name": "楊桃色",
+  "name_s": "杨桃色",
+  "name_t": "楊桃色",
+  "pinyin": "yáng táo sè",
+  "pinyin_plain": "yang tao se",
+  "hex": "#D4D570",
+  "rgb": [
+   212,
+   213,
+   112
+  ],
+  "cmyk": [
+   0,
+   0,
+   47,
+   16
+  ],
+  "luma": 205,
+  "pinyin_compact": "yangtaose",
+  "pinyin_tone": "yángtáosè",
+  "name_en": "Star Fruit",
+  "gloss_en": "The pale yellow-green of a star fruit.",
+  "category": "yellow"
+ },
+ {
+  "name": "淡黄",
+  "name_s": "淡黄",
+  "name_t": "淡黃",
+  "pinyin": "dàn huáng",
+  "pinyin_plain": "dan huang",
+  "hex": "#EAE3B3",
+  "rgb": [
+   234,
+   227,
+   179
+  ],
+  "cmyk": [
+   0,
+   3,
+   24,
+   8
+  ],
+  "luma": 225,
+  "pinyin_compact": "danhuang",
+  "pinyin_tone": "dànhuáng",
+  "name_en": "Light Yellow",
+  "gloss_en": "A soft, pale yellow, gentle and clear.",
+  "category": "yellow"
+ },
+ {
+  "name": "淡米色",
+  "name_s": "淡米色",
+  "name_t": "淡米色",
+  "pinyin": "dàn mǐ sè",
+  "pinyin_plain": "dan mi se",
+  "hex": "#E9E6C5",
+  "rgb": [
+   233,
+   230,
+   197
+  ],
+  "cmyk": [
+   0,
+   1,
+   15,
+   9
+  ],
+  "luma": 228,
+  "pinyin_compact": "danmise",
+  "pinyin_tone": "dànmǐsè",
+  "name_en": "Light Beige",
+  "gloss_en": "A very pale, creamy beige.",
+  "category": "white"
+ },
+ {
+  "name": "胡粉",
+  "name_s": "胡粉",
+  "name_t": "胡粉",
+  "pinyin": "hú fěn",
+  "pinyin_plain": "hu fen",
+  "hex": "#EBE8DB",
+  "rgb": [
+   235,
+   232,
+   219
+  ],
+  "cmyk": [
+   0,
+   1,
+   7,
+   8
+  ],
+  "luma": 232,
+  "pinyin_compact": "hufen",
+  "pinyin_tone": "húfěn",
+  "name_en": "Shell White",
+  "gloss_en": "The soft white of a traditional shell-white pigment.",
+  "category": "white"
+ },
+ {
+  "name": "蛤粉",
+  "name_s": "蛤粉",
+  "name_t": "蛤粉",
+  "pinyin": "há fěn",
+  "pinyin_plain": "ha fen",
+  "hex": "#EDEADC",
+  "rgb": [
+   237,
+   234,
+   220
+  ],
+  "cmyk": [
+   0,
+   1,
+   7,
+   7
+  ],
+  "luma": 234,
+  "pinyin_compact": "hafen",
+  "pinyin_tone": "háfěn",
+  "name_en": "Clam Powder",
+  "gloss_en": "The warm white of ground clam shell pigment.",
+  "category": "white"
+ },
+ {
+  "name": "立徳粉",
+  "name_s": "立徳粉",
+  "name_t": "立徳粉",
+  "pinyin": "lì dé fěn",
+  "pinyin_plain": "li de fen",
+  "hex": "#EDEBE0",
+  "rgb": [
+   237,
+   235,
+   224
+  ],
+  "cmyk": [
+   0,
+   1,
+   5,
+   7
+  ],
+  "luma": 235,
+  "pinyin_compact": "lidefen",
+  "pinyin_tone": "lìdéfěn",
+  "name_en": "Lithopone",
+  "gloss_en": "The clean white of the lithopone pigment.",
+  "category": "white"
+ },
+ {
+  "name": "牙緑",
+  "name_s": "牙绿",
+  "name_t": "牙綠",
+  "pinyin": "yá lv̀",
+  "pinyin_plain": "ya lv",
+  "hex": "#D9E396",
+  "rgb": [
+   217,
+   227,
+   150
+  ],
+  "cmyk": [
+   4,
+   0,
+   34,
+   11
+  ],
+  "luma": 219,
+  "pinyin_compact": "yalv",
+  "pinyin_tone": "yálv̀",
+  "name_en": "Ivory Green",
+  "gloss_en": "A pale yellow-green like old ivory.",
+  "category": "green"
+ },
+ {
+  "name": "苦瓜緑",
+  "name_s": "苦瓜绿",
+  "name_t": "苦瓜綠",
+  "pinyin": "kǔ guā lv̀",
+  "pinyin_plain": "ku gua lv",
+  "hex": "#CDDB8F",
+  "rgb": [
+   205,
+   219,
+   143
+  ],
+  "cmyk": [
+   6,
+   0,
+   35,
+   14
+  ],
+  "luma": 211,
+  "pinyin_compact": "kugualv",
+  "pinyin_tone": "kǔguālv̀",
+  "name_en": "Bitter Melon Green",
+  "gloss_en": "The light green of a bitter melon.",
+  "category": "green"
+ },
+ {
+  "name": "草黄",
+  "name_s": "草黄",
+  "name_t": "草黃",
+  "pinyin": "cǎo huáng",
+  "pinyin_plain": "cao huang",
+  "hex": "#DBCE54",
+  "rgb": [
+   219,
+   206,
+   84
+  ],
+  "cmyk": [
+   0,
+   6,
+   62,
+   14
+  ],
+  "luma": 200,
+  "pinyin_compact": "caohuang",
+  "pinyin_tone": "cǎohuáng",
+  "name_en": "Grass Yellow",
+  "gloss_en": "The yellow of drying grass.",
+  "category": "yellow"
+ },
+ {
+  "name": "枯緑",
+  "name_s": "枯绿",
+  "name_t": "枯綠",
+  "pinyin": "kū lv̀",
+  "pinyin_plain": "ku lv",
+  "hex": "#B7B278",
+  "rgb": [
+   183,
+   178,
+   120
+  ],
+  "cmyk": [
+   0,
+   3,
+   34,
+   28
+  ],
+  "luma": 175,
+  "pinyin_compact": "kulv",
+  "pinyin_tone": "kūlv̀",
+  "name_en": "Withered Green",
+  "gloss_en": "A muted yellow-green of dried foliage.",
+  "category": "green"
+ },
+ {
+  "name": "嫩草緑",
+  "name_s": "嫩草绿",
+  "name_t": "嫩草綠",
+  "pinyin": "nèn cǎo lv̀",
+  "pinyin_plain": "nen cao lv",
+  "hex": "#7EA174",
+  "rgb": [
+   126,
+   161,
+   116
+  ],
+  "cmyk": [
+   22,
+   0,
+   28,
+   37
+  ],
+  "luma": 150,
+  "pinyin_compact": "nencaolv",
+  "pinyin_tone": "nèncǎolv̀",
+  "name_en": "Tender Grass Green",
+  "gloss_en": "The fresh green of new spring grass.",
+  "category": "green"
+ },
+ {
+  "name": "浅草緑",
+  "name_s": "浅草绿",
+  "name_t": "淺草綠",
+  "pinyin": "qiǎn cǎo lv̀",
+  "pinyin_plain": "qian cao lv",
+  "hex": "#ABCC89",
+  "rgb": [
+   171,
+   204,
+   137
+  ],
+  "cmyk": [
+   16,
+   0,
+   33,
+   20
+  ],
+  "luma": 192,
+  "pinyin_compact": "qiancaolv",
+  "pinyin_tone": "qiǎncǎolv̀",
+  "name_en": "Light Grass Green",
+  "gloss_en": "A soft, light green like young grass.",
+  "category": "green"
+ },
+ {
+  "name": "銅緑色",
+  "name_s": "铜绿色",
+  "name_t": "銅綠色",
+  "pinyin": "tóng lv̀ sè",
+  "pinyin_plain": "tong lv se",
+  "hex": "#A5B795",
+  "rgb": [
+   165,
+   183,
+   149
+  ],
+  "cmyk": [
+   10,
+   0,
+   19,
+   28
+  ],
+  "luma": 177,
+  "pinyin_compact": "tonglvse",
+  "pinyin_tone": "tónglv̀sè",
+  "name_en": "Copper Green",
+  "gloss_en": "The muted green of aged copper.",
+  "category": "green"
+ },
+ {
+  "name": "青豆色",
+  "name_s": "青豆色",
+  "name_t": "青豆色",
+  "pinyin": "qīng dòu sè",
+  "pinyin_plain": "qing dou se",
+  "hex": "#9BAE86",
+  "rgb": [
+   155,
+   174,
+   134
+  ],
+  "cmyk": [
+   11,
+   0,
+   23,
+   32
+  ],
+  "luma": 167,
+  "pinyin_compact": "qingdouse",
+  "pinyin_tone": "qīngdòusè",
+  "name_en": "Green Bean",
+  "gloss_en": "The soft green of a green bean.",
+  "category": "green"
+ },
+ {
+  "name": "黄緑",
+  "name_s": "黄绿",
+  "name_t": "黃綠",
+  "pinyin": "huáng lv̀",
+  "pinyin_plain": "huang lv",
+  "hex": "#94A657",
+  "rgb": [
+   148,
+   166,
+   87
+  ],
+  "cmyk": [
+   11,
+   0,
+   48,
+   35
+  ],
+  "luma": 156,
+  "pinyin_compact": "huanglv",
+  "pinyin_tone": "huánglv̀",
+  "name_en": "Yellow Green",
+  "gloss_en": "A balanced chartreuse between yellow and green.",
+  "category": "green"
+ },
+ {
+  "name": "深芽緑",
+  "name_s": "深芽绿",
+  "name_t": "深芽綠",
+  "pinyin": "shēn yá lv̀",
+  "pinyin_plain": "shen ya lv",
+  "hex": "#8C9636",
+  "rgb": [
+   140,
+   150,
+   54
+  ],
+  "cmyk": [
+   7,
+   0,
+   64,
+   41
+  ],
+  "luma": 141,
+  "pinyin_compact": "shenyalv",
+  "pinyin_tone": "shēnyálv̀",
+  "name_en": "Deep Sprout Green",
+  "gloss_en": "A deeper olive-green of growing sprouts.",
+  "category": "green"
+ },
+ {
+  "name": "葱緑",
+  "name_s": "葱绿",
+  "name_t": "蔥綠",
+  "pinyin": "cōng lv̀",
+  "pinyin_plain": "cong lv",
+  "hex": "#94C66B",
+  "rgb": [
+   148,
+   198,
+   107
+  ],
+  "cmyk": [
+   25,
+   0,
+   46,
+   22
+  ],
+  "luma": 181,
+  "pinyin_compact": "conglv",
+  "pinyin_tone": "cōnglv̀",
+  "name_en": "Scallion Green",
+  "gloss_en": "The fresh, bright green of a scallion.",
+  "category": "green"
+ },
+ {
+  "name": "夜緑色",
+  "name_s": "夜绿色",
+  "name_t": "夜綠色",
+  "pinyin": "yè lv̀ sè",
+  "pinyin_plain": "ye lv se",
+  "hex": "#5A715F",
+  "rgb": [
+   90,
+   113,
+   95
+  ],
+  "cmyk": [
+   20,
+   0,
+   16,
+   56
+  ],
+  "luma": 107,
+  "pinyin_compact": "yelvse",
+  "pinyin_tone": "yèlv̀sè",
+  "name_en": "Night Green",
+  "gloss_en": "A deep, quiet green like foliage at night.",
+  "category": "green"
+ },
+ {
+  "name": "軍緑",
+  "name_s": "军绿",
+  "name_t": "軍綠",
+  "pinyin": "jūn lv̀",
+  "pinyin_plain": "jun lv",
+  "hex": "#CAD4BA",
+  "rgb": [
+   202,
+   212,
+   186
+  ],
+  "cmyk": [
+   5,
+   0,
+   12,
+   17
+  ],
+  "luma": 208,
+  "pinyin_compact": "junlv",
+  "pinyin_tone": "jūnlv̀",
+  "name_en": "Military Green",
+  "gloss_en": "A pale, muted olive-green of a uniform.",
+  "category": "green"
+ },
+ {
+  "name": "蒼緑",
+  "name_s": "苍绿",
+  "name_t": "蒼綠",
+  "pinyin": "cāng lv̀",
+  "pinyin_plain": "cang lv",
+  "hex": "#4E5F45",
+  "rgb": [
+   78,
+   95,
+   69
+  ],
+  "cmyk": [
+   18,
+   0,
+   27,
+   63
+  ],
+  "luma": 90,
+  "pinyin_compact": "canglv",
+  "pinyin_tone": "cānglv̀",
+  "name_en": "Deep Green",
+  "gloss_en": "A deep, somber green.",
+  "category": "green"
+ },
+ {
+  "name": "橄欖緑",
+  "name_s": "橄榄绿",
+  "name_t": "橄欖綠",
+  "pinyin": "gǎn lǎn lv̀",
+  "pinyin_plain": "gan lan lv",
+  "hex": "#6A6834",
+  "rgb": [
+   106,
+   104,
+   52
+  ],
+  "cmyk": [
+   0,
+   2,
+   51,
+   58
+  ],
+  "luma": 101,
+  "pinyin_compact": "ganlanlv",
+  "pinyin_tone": "gǎnlǎnlv̀",
+  "name_en": "Olive Green",
+  "gloss_en": "The muted olive tone of an olive.",
+  "category": "green"
+ },
+ {
+  "name": "冬瓜緑",
+  "name_s": "冬瓜绿",
+  "name_t": "冬瓜綠",
+  "pinyin": "dōng guā lv̀",
+  "pinyin_plain": "dong gua lv",
+  "hex": "#519670",
+  "rgb": [
+   81,
+   150,
+   112
+  ],
+  "cmyk": [
+   46,
+   0,
+   25,
+   41
+  ],
+  "luma": 133,
+  "pinyin_compact": "donggualv",
+  "pinyin_tone": "dōngguālv̀",
+  "name_en": "Winter Melon Green",
+  "gloss_en": "The fresh green of a winter melon's skin.",
+  "category": "green"
+ },
+ {
+  "name": "荷茎緑",
+  "name_s": "荷茎绿",
+  "name_t": "荷莖綠",
+  "pinyin": "hé jīng lv̀",
+  "pinyin_plain": "he jing lv",
+  "hex": "#96BB8F",
+  "rgb": [
+   150,
+   187,
+   143
+  ],
+  "cmyk": [
+   20,
+   0,
+   24,
+   27
+  ],
+  "luma": 176,
+  "pinyin_compact": "hejinglv",
+  "pinyin_tone": "héjīnglv̀",
+  "name_en": "Lotus Stem Green",
+  "gloss_en": "The soft green of a lotus stem.",
+  "category": "green"
+ },
+ {
+  "name": "緑琉璃色",
+  "name_s": "绿琉璃色",
+  "name_t": "綠琉璃色",
+  "pinyin": "lv̀ líu lí sè",
+  "pinyin_plain": "lv liu li se",
+  "hex": "#4F7E57",
+  "rgb": [
+   79,
+   126,
+   87
+  ],
+  "cmyk": [
+   37,
+   0,
+   31,
+   51
+  ],
+  "luma": 113,
+  "pinyin_compact": "lvliulise",
+  "pinyin_tone": "lv̀líulísè",
+  "name_en": "Green Glaze",
+  "gloss_en": "The deep green of a glazed ceramic.",
+  "category": "green"
+ },
+ {
+  "name": "嫩葱緑",
+  "name_s": "嫩葱绿",
+  "name_t": "嫩蔥綠",
+  "pinyin": "nèn cōng lv̀",
+  "pinyin_plain": "nen cong lv",
+  "hex": "#93B469",
+  "rgb": [
+   147,
+   180,
+   105
+  ],
+  "cmyk": [
+   18,
+   0,
+   42,
+   29
+  ],
+  "luma": 168,
+  "pinyin_compact": "nenconglv",
+  "pinyin_tone": "nèncōnglv̀",
+  "name_en": "Tender Scallion Green",
+  "gloss_en": "A softer, younger scallion green.",
+  "category": "green"
+ },
+ {
+  "name": "鸚鵡緑",
+  "name_s": "鹦鹉绿",
+  "name_t": "鸚鵡綠",
+  "pinyin": "yīng wǔ lv̀",
+  "pinyin_plain": "ying wu lv",
+  "hex": "#008E59",
+  "rgb": [
+   0,
+   142,
+   89
+  ],
+  "cmyk": [
+   100,
+   0,
+   37,
+   44
+  ],
+  "luma": 108,
+  "pinyin_compact": "yingwulv",
+  "pinyin_tone": "yīngwǔlv̀",
+  "name_en": "Parrot Green",
+  "gloss_en": "The vivid green of a parrot's feathers.",
+  "category": "green"
+ },
+ {
+  "name": "翠緑",
+  "name_s": "翠绿",
+  "name_t": "翠綠",
+  "pinyin": "cùi lv̀",
+  "pinyin_plain": "cui lv",
+  "hex": "#006E5F",
+  "rgb": [
+   0,
+   110,
+   95
+  ],
+  "cmyk": [
+   100,
+   0,
+   14,
+   57
+  ],
+  "luma": 86,
+  "pinyin_compact": "cuilv",
+  "pinyin_tone": "cùilv̀",
+  "name_en": "Jade Green",
+  "gloss_en": "The deep, pure green of jade.",
+  "category": "green"
+ },
+ {
+  "name": "湖緑",
+  "name_s": "湖绿",
+  "name_t": "湖綠",
+  "pinyin": "hú lv̀",
+  "pinyin_plain": "hu lv",
+  "hex": "#46817E",
+  "rgb": [
+   70,
+   129,
+   126
+  ],
+  "cmyk": [
+   46,
+   0,
+   2,
+   49
+  ],
+  "luma": 116,
+  "pinyin_compact": "hulv",
+  "pinyin_tone": "húlv̀",
+  "name_en": "Lake Green",
+  "gloss_en": "The clear green of a still lake.",
+  "category": "green"
+ },
+ {
+  "name": "粗孔雀緑",
+  "name_s": "粗孔雀绿",
+  "name_t": "粗孔雀綠",
+  "pinyin": "cū kǒng què lv̀",
+  "pinyin_plain": "cu kong que lv",
+  "hex": "#168570",
+  "rgb": [
+   22,
+   133,
+   112
+  ],
+  "cmyk": [
+   83,
+   0,
+   16,
+   48
+  ],
+  "luma": 108,
+  "pinyin_compact": "cukongquelv",
+  "pinyin_tone": "cūkǒngquèlv̀",
+  "name_en": "Coarse Peacock Green",
+  "gloss_en": "A bold peacock green, rich and deep.",
+  "category": "green"
+ },
+ {
+  "name": "深緑宝石",
+  "name_s": "深绿宝石",
+  "name_t": "深綠寶石",
+  "pinyin": "shēn lv̀ bǎo shí",
+  "pinyin_plain": "shen lv bao shi",
+  "hex": "#2F8F6D",
+  "rgb": [
+   47,
+   143,
+   109
+  ],
+  "cmyk": [
+   67,
+   0,
+   24,
+   44
+  ],
+  "luma": 120,
+  "pinyin_compact": "shenlvbaoshi",
+  "pinyin_tone": "shēnlv̀bǎoshí",
+  "name_en": "Deep Emerald",
+  "gloss_en": "The rich green of an emerald.",
+  "category": "green"
+ },
+ {
+  "name": "灰緑",
+  "name_s": "灰绿",
+  "name_t": "灰綠",
+  "pinyin": "hūi lv̀",
+  "pinyin_plain": "hui lv",
+  "hex": "#5C8987",
+  "rgb": [
+   92,
+   137,
+   135
+  ],
+  "cmyk": [
+   33,
+   0,
+   1,
+   46
+  ],
+  "luma": 127,
+  "pinyin_compact": "huilv",
+  "pinyin_tone": "hūilv̀",
+  "name_en": "Gray Green",
+  "gloss_en": "A muted gray-green, calm and cool.",
+  "category": "green"
+ },
+ {
+  "name": "冬緑",
+  "name_s": "冬绿",
+  "name_t": "冬綠",
+  "pinyin": "dōng lv̀",
+  "pinyin_plain": "dong lv",
+  "hex": "#68927D",
+  "rgb": [
+   104,
+   146,
+   125
+  ],
+  "cmyk": [
+   29,
+   0,
+   14,
+   43
+  ],
+  "luma": 136,
+  "pinyin_compact": "donglv",
+  "pinyin_tone": "dōnglv̀",
+  "name_en": "Winter Green",
+  "gloss_en": "A subdued green of winter foliage.",
+  "category": "green"
+ },
+ {
+  "name": "巴黎緑",
+  "name_s": "巴黎绿",
+  "name_t": "巴黎綠",
+  "pinyin": "bā lí lv̀",
+  "pinyin_plain": "ba li lv",
+  "hex": "#00B483",
+  "rgb": [
+   0,
+   180,
+   131
+  ],
+  "cmyk": [
+   100,
+   0,
+   27,
+   29
+  ],
+  "luma": 138,
+  "pinyin_compact": "balilv",
+  "pinyin_tone": "bālílv̀",
+  "name_en": "Paris Green",
+  "gloss_en": "The brilliant historical pigment known as Paris green.",
+  "category": "green"
+ },
+ {
+  "name": "果緑",
+  "name_s": "果绿",
+  "name_t": "果綠",
+  "pinyin": "guǒ lv̀",
+  "pinyin_plain": "guo lv",
+  "hex": "#8AC28E",
+  "rgb": [
+   138,
+   194,
+   142
+  ],
+  "cmyk": [
+   29,
+   0,
+   27,
+   24
+  ],
+  "luma": 178,
+  "pinyin_compact": "guolv",
+  "pinyin_tone": "guǒlv̀",
+  "name_en": "Fruit Green",
+  "gloss_en": "The fresh green of young fruit.",
+  "category": "green"
+ },
+ {
+  "name": "玉緑",
+  "name_s": "玉绿",
+  "name_t": "玉綠",
+  "pinyin": "yù lv̀",
+  "pinyin_plain": "yu lv",
+  "hex": "#88D5B9",
+  "rgb": [
+   136,
+   213,
+   185
+  ],
+  "cmyk": [
+   36,
+   0,
+   13,
+   16
+  ],
+  "luma": 195,
+  "pinyin_compact": "yulv",
+  "pinyin_tone": "yùlv̀",
+  "name_en": "Luminous Jade Green",
+  "gloss_en": "The luminous pale green of jade.",
+  "category": "green"
+ },
+ {
+  "name": "果灰",
+  "name_s": "果灰",
+  "name_t": "果灰",
+  "pinyin": "guǒ hūi",
+  "pinyin_plain": "guo hui",
+  "hex": "#88AEA3",
+  "rgb": [
+   136,
+   174,
+   163
+  ],
+  "cmyk": [
+   22,
+   0,
+   6,
+   32
+  ],
+  "luma": 165,
+  "pinyin_compact": "guohui",
+  "pinyin_tone": "guǒhūi",
+  "name_en": "Fruit Gray",
+  "gloss_en": "A soft gray-green like shadowed fruit.",
+  "category": "green"
+ },
+ {
+  "name": "碧玉石",
+  "name_s": "碧玉石",
+  "name_t": "碧玉石",
+  "pinyin": "bì yù shí",
+  "pinyin_plain": "bi yu shi",
+  "hex": "#569597",
+  "rgb": [
+   86,
+   149,
+   151
+  ],
+  "cmyk": [
+   43,
+   1,
+   0,
+   41
+  ],
+  "luma": 136,
+  "pinyin_compact": "biyushi",
+  "pinyin_tone": "bìyùshí",
+  "name_en": "Jasper",
+  "gloss_en": "The cool green-blue of a jasper stone.",
+  "category": "green"
+ },
+ {
+  "name": "浅松緑",
+  "name_s": "浅松绿",
+  "name_t": "淺松綠",
+  "pinyin": "qiǎn sōng lv̀",
+  "pinyin_plain": "qian song lv",
+  "hex": "#84C0BE",
+  "rgb": [
+   132,
+   192,
+   190
+  ],
+  "cmyk": [
+   31,
+   0,
+   1,
+   25
+  ],
+  "luma": 179,
+  "pinyin_compact": "qiansonglv",
+  "pinyin_tone": "qiǎnsōnglv̀",
+  "name_en": "Light Pine Green",
+  "gloss_en": "A light, cool green of pine needles.",
+  "category": "green"
+ },
+ {
+  "name": "深松緑",
+  "name_s": "深松绿",
+  "name_t": "深松綠",
+  "pinyin": "shēn sōng lv̀",
+  "pinyin_plain": "shen song lv",
+  "hex": "#67B4B0",
+  "rgb": [
+   103,
+   180,
+   176
+  ],
+  "cmyk": [
+   43,
+   0,
+   2,
+   29
+  ],
+  "luma": 163,
+  "pinyin_compact": "shensonglv",
+  "pinyin_tone": "shēnsōnglv̀",
+  "name_en": "Deep Pine Green",
+  "gloss_en": "A deeper blue-green of pine.",
+  "category": "green"
+ },
+ {
+  "name": "浅鮮緑",
+  "name_s": "浅鲜绿",
+  "name_t": "淺鮮綠",
+  "pinyin": "qiǎn xiān lv̀",
+  "pinyin_plain": "qian xian lv",
+  "hex": "#A9E1D3",
+  "rgb": [
+   169,
+   225,
+   211
+  ],
+  "cmyk": [
+   25,
+   0,
+   6,
+   12
+  ],
+  "luma": 212,
+  "pinyin_compact": "qianxianlv",
+  "pinyin_tone": "qiǎnxiānlv̀",
+  "name_en": "Light Fresh Green",
+  "gloss_en": "A pale, bright mint green.",
+  "category": "green"
+ },
+ {
+  "name": "三緑",
+  "name_s": "三绿",
+  "name_t": "三綠",
+  "pinyin": "sān lv̀",
+  "pinyin_plain": "san lv",
+  "hex": "#90CAAF",
+  "rgb": [
+   144,
+   202,
+   175
+  ],
+  "cmyk": [
+   29,
+   0,
+   13,
+   21
+  ],
+  "luma": 188,
+  "pinyin_compact": "sanlv",
+  "pinyin_tone": "sānlv̀",
+  "name_en": "Third Green",
+  "gloss_en": "A classic malachite green pigment grade.",
+  "category": "green"
+ },
+ {
+  "name": "枝緑",
+  "name_s": "枝绿",
+  "name_t": "枝綠",
+  "pinyin": "zhī lv̀",
+  "pinyin_plain": "zhi lv",
+  "hex": "#BADED1",
+  "rgb": [
+   186,
+   222,
+   209
+  ],
+  "cmyk": [
+   16,
+   0,
+   6,
+   13
+  ],
+  "luma": 213,
+  "pinyin_compact": "zhilv",
+  "pinyin_tone": "zhīlv̀",
+  "name_en": "Branch Green",
+  "gloss_en": "The pale green of a young branch.",
+  "category": "green"
+ },
+ {
+  "name": "淡灰緑",
+  "name_s": "淡灰绿",
+  "name_t": "淡灰綠",
+  "pinyin": "dàn hūi lv̀",
+  "pinyin_plain": "dan hui lv",
+  "hex": "#AEC4B7",
+  "rgb": [
+   174,
+   196,
+   183
+  ],
+  "cmyk": [
+   11,
+   0,
+   7,
+   23
+  ],
+  "luma": 190,
+  "pinyin_compact": "danhuilv",
+  "pinyin_tone": "dànhūilv̀",
+  "name_en": "Light Gray Green",
+  "gloss_en": "A soft, pale gray-green.",
+  "category": "green"
+ },
+ {
+  "name": "水黄",
+  "name_s": "水黄",
+  "name_t": "水黃",
+  "pinyin": "shǔi huáng",
+  "pinyin_plain": "shui huang",
+  "hex": "#BED2B6",
+  "rgb": [
+   190,
+   210,
+   182
+  ],
+  "cmyk": [
+   10,
+   0,
+   13,
+   18
+  ],
+  "luma": 204,
+  "pinyin_compact": "shuihuang",
+  "pinyin_tone": "shǔihuáng",
+  "name_en": "Water Yellow",
+  "gloss_en": "A pale yellow-green like sunlit water.",
+  "category": "green"
+ },
+ {
+  "name": "淡緑",
+  "name_s": "淡绿",
+  "name_t": "淡綠",
+  "pinyin": "dàn lv̀",
+  "pinyin_plain": "dan lv",
+  "hex": "#B8D6C2",
+  "rgb": [
+   184,
+   214,
+   194
+  ],
+  "cmyk": [
+   14,
+   0,
+   9,
+   16
+  ],
+  "luma": 206,
+  "pinyin_compact": "danlv",
+  "pinyin_tone": "dànlv̀",
+  "name_en": "Light Green",
+  "gloss_en": "A gentle, pale green.",
+  "category": "green"
+ },
+ {
+  "name": "鴨蛋青",
+  "name_s": "鸭蛋青",
+  "name_t": "鴨蛋青",
+  "pinyin": "yā dàn qīng",
+  "pinyin_plain": "ya dan qing",
+  "hex": "#D1E3DB",
+  "rgb": [
+   209,
+   227,
+   219
+  ],
+  "cmyk": [
+   8,
+   0,
+   4,
+   11
+  ],
+  "luma": 223,
+  "pinyin_compact": "yadanqing",
+  "pinyin_tone": "yādànqīng",
+  "name_en": "Duck Egg Blue",
+  "gloss_en": "The pale blue-green of a duck's eggshell.",
+  "category": "green"
+ },
+ {
+  "name": "浅水緑",
+  "name_s": "浅水绿",
+  "name_t": "淺水綠",
+  "pinyin": "qiǎn shǔi lv̀",
+  "pinyin_plain": "qian shui lv",
+  "hex": "#BBE2D6",
+  "rgb": [
+   187,
+   226,
+   214
+  ],
+  "cmyk": [
+   17,
+   0,
+   5,
+   11
+  ],
+  "luma": 217,
+  "pinyin_compact": "qianshuilv",
+  "pinyin_tone": "qiǎnshǔilv̀",
+  "name_en": "Light Water Green",
+  "gloss_en": "A light, clear water green.",
+  "category": "green"
+ },
+ {
+  "name": "浅青瓷釉色",
+  "name_s": "浅青瓷釉色",
+  "name_t": "淺青瓷釉色",
+  "pinyin": "qiǎn qīng cí yòu sè",
+  "pinyin_plain": "qian qing ci you se",
+  "hex": "#CADDD5",
+  "rgb": [
+   202,
+   221,
+   213
+  ],
+  "cmyk": [
+   9,
+   0,
+   4,
+   13
+  ],
+  "luma": 216,
+  "pinyin_compact": "qianqingciyouse",
+  "pinyin_tone": "qiǎnqīngcíyòusè",
+  "name_en": "Light Celadon",
+  "gloss_en": "A pale celadon glaze, soft and cool.",
+  "category": "green"
+ },
+ {
+  "name": "龍泉青瓷釉色",
+  "name_s": "龙泉青瓷釉色",
+  "name_t": "龍泉青瓷釉色",
+  "pinyin": "lóng quán qīng cí yòu sè",
+  "pinyin_plain": "long quan qing ci you se",
+  "hex": "#B1C5B4",
+  "rgb": [
+   177,
+   197,
+   180
+  ],
+  "cmyk": [
+   10,
+   0,
+   9,
+   23
+  ],
+  "luma": 192,
+  "pinyin_compact": "longquanqingciyouse",
+  "pinyin_tone": "lóngquánqīngcíyòusè",
+  "name_en": "Longquan Celadon",
+  "gloss_en": "The jade-green glaze of the Longquan kilns.",
+  "category": "green"
+ },
+ {
+  "name": "春緑",
+  "name_s": "春绿",
+  "name_t": "春綠",
+  "pinyin": "chūn lv̀",
+  "pinyin_plain": "chun lv",
+  "hex": "#E3EFD1",
+  "rgb": [
+   227,
+   239,
+   209
+  ],
+  "cmyk": [
+   5,
+   0,
+   13,
+   6
+  ],
+  "luma": 234,
+  "pinyin_compact": "chunlv",
+  "pinyin_tone": "chūnlv̀",
+  "name_en": "Spring Green",
+  "gloss_en": "The very pale green of early spring.",
+  "category": "green"
+ },
+ {
+  "name": "月白色",
+  "name_s": "月白色",
+  "name_t": "月白色",
+  "pinyin": "yuè bái sè",
+  "pinyin_plain": "yue bai se",
+  "hex": "#D1E2DE",
+  "rgb": [
+   209,
+   226,
+   222
+  ],
+  "cmyk": [
+   8,
+   0,
+   2,
+   11
+  ],
+  "luma": 222,
+  "pinyin_compact": "yuebaise",
+  "pinyin_tone": "yuèbáisè",
+  "name_en": "Moon White",
+  "gloss_en": "Not white, but the cool pale blue of moonlight.",
+  "category": "green"
+ },
+ {
+  "name": "銹緑",
+  "name_s": "锈绿",
+  "name_t": "鏽綠",
+  "pinyin": "xìu lv̀",
+  "pinyin_plain": "xiu lv",
+  "hex": "#B8C8B7",
+  "rgb": [
+   184,
+   200,
+   183
+  ],
+  "cmyk": [
+   8,
+   0,
+   8,
+   22
+  ],
+  "luma": 195,
+  "pinyin_compact": "xiulv",
+  "pinyin_tone": "xìulv̀",
+  "name_en": "Rust Green",
+  "gloss_en": "A muted gray-green like weathered metal.",
+  "category": "green"
+ },
+ {
+  "name": "蝋白",
+  "name_s": "蝋白",
+  "name_t": "蝋白",
+  "pinyin": "là bái",
+  "pinyin_plain": "la bai",
+  "hex": "#E7E5D0",
+  "rgb": [
+   231,
+   229,
+   208
+  ],
+  "cmyk": [
+   0,
+   1,
+   10,
+   9
+  ],
+  "luma": 228,
+  "pinyin_compact": "labai",
+  "pinyin_tone": "làbái",
+  "name_en": "Wax White",
+  "gloss_en": "The soft ivory white of beeswax.",
+  "category": "white"
+ },
+ {
+  "name": "芦灰",
+  "name_s": "芦灰",
+  "name_t": "蘆灰",
+  "pinyin": "lú hūi",
+  "pinyin_plain": "lu hui",
+  "hex": "#A9B08F",
+  "rgb": [
+   169,
+   176,
+   143
+  ],
+  "cmyk": [
+   4,
+   0,
+   19,
+   31
+  ],
+  "luma": 172,
+  "pinyin_compact": "luhui",
+  "pinyin_tone": "lúhūi",
+  "name_en": "Reed Gray",
+  "gloss_en": "The pale gray-green of dried reeds.",
+  "category": "green"
+ },
+ {
+  "name": "蝦灰",
+  "name_s": "虾灰",
+  "name_t": "蝦灰",
+  "pinyin": "xiā hūi",
+  "pinyin_plain": "xia hui",
+  "hex": "#B7B99C",
+  "rgb": [
+   183,
+   185,
+   156
+  ],
+  "cmyk": [
+   1,
+   0,
+   16,
+   27
+  ],
+  "luma": 182,
+  "pinyin_compact": "xiahui",
+  "pinyin_tone": "xiāhūi",
+  "name_en": "Shrimp Gray",
+  "gloss_en": "A soft warm gray with a green cast.",
+  "category": "gray"
+ },
+ {
+  "name": "大理石色",
+  "name_s": "大理石色",
+  "name_t": "大理石色",
+  "pinyin": "dà lǐ shí sè",
+  "pinyin_plain": "da li shi se",
+  "hex": "#A2B2A9",
+  "rgb": [
+   162,
+   178,
+   169
+  ],
+  "cmyk": [
+   9,
+   0,
+   5,
+   30
+  ],
+  "luma": 174,
+  "pinyin_compact": "dalishise",
+  "pinyin_tone": "dàlǐshísè",
+  "name_en": "Marble",
+  "gloss_en": "The cool gray-green of polished marble.",
+  "category": "gray"
+ },
+ {
+  "name": "法国梧桐皮色",
+  "name_s": "法国梧桐皮色",
+  "name_t": "法國梧桐皮色",
+  "pinyin": "fǎ guó wú tóng pí sè",
+  "pinyin_plain": "fa guo wu tong pi se",
+  "hex": "#919481",
+  "rgb": [
+   145,
+   148,
+   129
+  ],
+  "cmyk": [
+   2,
+   0,
+   13,
+   42
+  ],
+  "luma": 146,
+  "pinyin_compact": "faguowutongpise",
+  "pinyin_tone": "fǎguówútóngpísè",
+  "name_en": "Plane Tree Bark",
+  "gloss_en": "The muted gray-green of a plane tree's bark.",
+  "category": "gray"
+ },
+ {
+  "name": "中条蝦緑",
+  "name_s": "中条虾绿",
+  "name_t": "中條蝦綠",
+  "pinyin": "zhōng tiáo xiā lv̀",
+  "pinyin_plain": "zhong tiao xia lv",
+  "hex": "#7F877A",
+  "rgb": [
+   127,
+   135,
+   122
+  ],
+  "cmyk": [
+   6,
+   0,
+   10,
+   47
+  ],
+  "luma": 132,
+  "pinyin_compact": "zhongtiaoxialv",
+  "pinyin_tone": "zhōngtiáoxiālv̀",
+  "name_en": "Medium Shrimp Green",
+  "gloss_en": "A muted, mid-tone shrimp green.",
+  "category": "green"
+ },
+ {
+  "name": "灰米",
+  "name_s": "灰米",
+  "name_t": "灰米",
+  "pinyin": "hūi mǐ",
+  "pinyin_plain": "hui mi",
+  "hex": "#B6B196",
+  "rgb": [
+   182,
+   177,
+   150
+  ],
+  "cmyk": [
+   0,
+   3,
+   18,
+   29
+  ],
+  "luma": 176,
+  "pinyin_compact": "huimi",
+  "pinyin_tone": "hūimǐ",
+  "name_en": "Gray Rice",
+  "gloss_en": "A soft gray with a warm sandy tone.",
+  "category": "gray"
+ },
+ {
+  "name": "松緑色",
+  "name_s": "松绿色",
+  "name_t": "松綠色",
+  "pinyin": "sōng lv̀ sè",
+  "pinyin_plain": "song lv se",
+  "hex": "#BEC5B5",
+  "rgb": [
+   190,
+   197,
+   181
+  ],
+  "cmyk": [
+   4,
+   0,
+   8,
+   23
+  ],
+  "luma": 194,
+  "pinyin_compact": "songlvse",
+  "pinyin_tone": "sōnglv̀sè",
+  "name_en": "Pine Green",
+  "gloss_en": "The soft, pale green of pine boughs.",
+  "category": "green"
+ },
+ {
+  "name": "暗灰",
+  "name_s": "暗灰",
+  "name_t": "暗灰",
+  "pinyin": "àn hūi",
+  "pinyin_plain": "an hui",
+  "hex": "#647372",
+  "rgb": [
+   100,
+   115,
+   114
+  ],
+  "cmyk": [
+   13,
+   0,
+   1,
+   55
+  ],
+  "luma": 112,
+  "pinyin_compact": "anhui",
+  "pinyin_tone": "ànhūi",
+  "name_en": "Dark Gray",
+  "gloss_en": "A deep, cool gray.",
+  "category": "gray"
+ },
+ {
+  "name": "卡其緑",
+  "name_s": "卡其绿",
+  "name_t": "卡其綠",
+  "pinyin": "qiǎ qí lv̀",
+  "pinyin_plain": "qia qi lv",
+  "hex": "#647370",
+  "rgb": [
+   100,
+   115,
+   112
+  ],
+  "cmyk": [
+   13,
+   0,
+   3,
+   55
+  ],
+  "luma": 112,
+  "pinyin_compact": "qiaqilv",
+  "pinyin_tone": "qiǎqílv̀",
+  "name_en": "Khaki Green",
+  "gloss_en": "The muted olive-green of khaki.",
+  "category": "gray"
+ },
+ {
+  "name": "蟹青",
+  "name_s": "蟹青",
+  "name_t": "蟹青",
+  "pinyin": "xiè qīng",
+  "pinyin_plain": "xie qing",
+  "hex": "#7A988E",
+  "rgb": [
+   122,
+   152,
+   142
+  ],
+  "cmyk": [
+   20,
+   0,
+   7,
+   40
+  ],
+  "luma": 145,
+  "pinyin_compact": "xieqing",
+  "pinyin_tone": "xièqīng",
+  "name_en": "Crab Blue-Green",
+  "gloss_en": "The muted blue-green of a crab shell.",
+  "category": "green"
+ },
+ {
+  "name": "青蝦色",
+  "name_s": "青虾色",
+  "name_t": "青蝦色",
+  "pinyin": "qīng xiā sè",
+  "pinyin_plain": "qing xia se",
+  "hex": "#7A988B",
+  "rgb": [
+   122,
+   152,
+   139
+  ],
+  "cmyk": [
+   20,
+   0,
+   9,
+   40
+  ],
+  "luma": 145,
+  "pinyin_compact": "qingxiase",
+  "pinyin_tone": "qīngxiāsè",
+  "name_en": "Green Shrimp",
+  "gloss_en": "The soft blue-green of a green shrimp.",
+  "category": "green"
+ },
+ {
+  "name": "玉石藍",
+  "name_s": "玉石蓝",
+  "name_t": "玉石藍",
+  "pinyin": "yù shí lán",
+  "pinyin_plain": "yu shi lan",
+  "hex": "#507883",
+  "rgb": [
+   80,
+   120,
+   131
+  ],
+  "cmyk": [
+   39,
+   8,
+   0,
+   49
+  ],
+  "luma": 112,
+  "pinyin_compact": "yushilan",
+  "pinyin_tone": "yùshílán",
+  "name_en": "Jade Blue",
+  "gloss_en": "The cool blue of a blue jade stone.",
+  "category": "blue"
+ },
+ {
+  "name": "橄欖灰",
+  "name_s": "橄榄灰",
+  "name_t": "橄欖灰",
+  "pinyin": "gǎn lǎn hūi",
+  "pinyin_plain": "gan lan hui",
+  "hex": "#7C9283",
+  "rgb": [
+   124,
+   146,
+   131
+  ],
+  "cmyk": [
+   15,
+   0,
+   10,
+   43
+  ],
+  "luma": 140,
+  "pinyin_compact": "ganlanhui",
+  "pinyin_tone": "gǎnlǎnhūi",
+  "name_en": "Olive Gray",
+  "gloss_en": "A muted gray-green of olives.",
+  "category": "green"
+ },
+ {
+  "name": "老緑",
+  "name_s": "老绿",
+  "name_t": "老綠",
+  "pinyin": "lǎo lv̀",
+  "pinyin_plain": "lao lv",
+  "hex": "#3D6E53",
+  "rgb": [
+   61,
+   110,
+   83
+  ],
+  "cmyk": [
+   45,
+   0,
+   25,
+   57
+  ],
+  "luma": 98,
+  "pinyin_compact": "laolv",
+  "pinyin_tone": "lǎolv̀",
+  "name_en": "Old Green",
+  "gloss_en": "A deep, mature green of aged foliage.",
+  "category": "green"
+ },
+ {
+  "name": "墨緑",
+  "name_s": "墨绿",
+  "name_t": "墨綠",
+  "pinyin": "mò lv̀",
+  "pinyin_plain": "mo lv",
+  "hex": "#3F5B50",
+  "rgb": [
+   63,
+   91,
+   80
+  ],
+  "cmyk": [
+   31,
+   0,
+   12,
+   64
+  ],
+  "luma": 84,
+  "pinyin_compact": "molv",
+  "pinyin_tone": "mòlv̀",
+  "name_en": "Ink Green",
+  "gloss_en": "The dark green of diluted ink.",
+  "category": "green"
+ },
+ {
+  "name": "焦茶色",
+  "name_s": "焦茶色",
+  "name_t": "焦茶色",
+  "pinyin": "jiāo chá sè",
+  "pinyin_plain": "jiao cha se",
+  "hex": "#5C5A46",
+  "rgb": [
+   92,
+   90,
+   70
+  ],
+  "cmyk": [
+   0,
+   2,
+   24,
+   64
+  ],
+  "luma": 89,
+  "pinyin_compact": "jiaochase",
+  "pinyin_tone": "jiāochásè",
+  "name_en": "Burnt Tea",
+  "gloss_en": "The dark, scorched brown of strong tea.",
+  "category": "brown"
+ },
+ {
+  "name": "茶緑",
+  "name_s": "茶绿",
+  "name_t": "茶綠",
+  "pinyin": "chá lv̀",
+  "pinyin_plain": "cha lv",
+  "hex": "#5C614F",
+  "rgb": [
+   92,
+   97,
+   79
+  ],
+  "cmyk": [
+   5,
+   0,
+   19,
+   62
+  ],
+  "luma": 95,
+  "pinyin_compact": "chalv",
+  "pinyin_tone": "chálv̀",
+  "name_en": "Tea Green",
+  "gloss_en": "The deep green of tea leaves.",
+  "category": "green"
+ },
+ {
+  "name": "鉄緑",
+  "name_s": "鉄绿",
+  "name_t": "鉄綠",
+  "pinyin": "tiě lv̀",
+  "pinyin_plain": "tie lv",
+  "hex": "#5E6042",
+  "rgb": [
+   94,
+   96,
+   66
+  ],
+  "cmyk": [
+   2,
+   0,
+   31,
+   62
+  ],
+  "luma": 93,
+  "pinyin_compact": "tielv",
+  "pinyin_tone": "tiělv̀",
+  "name_en": "Iron Green",
+  "gloss_en": "A dark olive-green like oxidized iron.",
+  "category": "green"
+ },
+ {
+  "name": "油緑",
+  "name_s": "油绿",
+  "name_t": "油綠",
+  "pinyin": "yóu lv̀",
+  "pinyin_plain": "you lv",
+  "hex": "#45554A",
+  "rgb": [
+   69,
+   85,
+   74
+  ],
+  "cmyk": [
+   19,
+   0,
+   13,
+   67
+  ],
+  "luma": 81,
+  "pinyin_compact": "youlv",
+  "pinyin_tone": "yóulv̀",
+  "name_en": "Oily Green",
+  "gloss_en": "A deep, rich green with an oily sheen.",
+  "category": "green"
+ },
+ {
+  "name": "草灰色",
+  "name_s": "草灰色",
+  "name_t": "草灰色",
+  "pinyin": "cǎo hūi sè",
+  "pinyin_plain": "cao hui se",
+  "hex": "#675B46",
+  "rgb": [
+   103,
+   91,
+   70
+  ],
+  "cmyk": [
+   0,
+   12,
+   32,
+   60
+  ],
+  "luma": 92,
+  "pinyin_compact": "caohuise",
+  "pinyin_tone": "cǎohūisè",
+  "name_en": "Grass Gray",
+  "gloss_en": "A dark, earthy gray-brown of withered grass.",
+  "category": "gray"
+ },
+ {
+  "name": "暗苔緑",
+  "name_s": "暗苔绿",
+  "name_t": "暗苔綠",
+  "pinyin": "àn tái lv̀",
+  "pinyin_plain": "an tai lv",
+  "hex": "#4A6F5D",
+  "rgb": [
+   74,
+   111,
+   93
+  ],
+  "cmyk": [
+   33,
+   0,
+   16,
+   56
+  ],
+  "luma": 102,
+  "pinyin_compact": "antailv",
+  "pinyin_tone": "àntáilv̀",
+  "name_en": "Dark Moss Green",
+  "gloss_en": "The deep green of moss in shadow.",
+  "category": "green"
+ },
+ {
+  "name": "毛緑",
+  "name_s": "毛绿",
+  "name_t": "毛綠",
+  "pinyin": "máo lv̀",
+  "pinyin_plain": "mao lv",
+  "hex": "#155461",
+  "rgb": [
+   21,
+   84,
+   97
+  ],
+  "cmyk": [
+   78,
+   13,
+   0,
+   62
+  ],
+  "luma": 72,
+  "pinyin_compact": "maolv",
+  "pinyin_tone": "máolv̀",
+  "name_en": "Wool Green",
+  "gloss_en": "A deep teal-green like dyed wool.",
+  "category": "green"
+ },
+ {
+  "name": "深灰",
+  "name_s": "深灰",
+  "name_t": "深灰",
+  "pinyin": "shēn hūi",
+  "pinyin_plain": "shen hui",
+  "hex": "#576768",
+  "rgb": [
+   87,
+   103,
+   104
+  ],
+  "cmyk": [
+   16,
+   1,
+   0,
+   59
+  ],
+  "luma": 100,
+  "pinyin_compact": "shenhui",
+  "pinyin_tone": "shēnhūi",
+  "name_en": "Deep Gray",
+  "gloss_en": "A dark, cool gray.",
+  "category": "gray"
+ },
+ {
+  "name": "鵲灰",
+  "name_s": "鹊灰",
+  "name_t": "鵲灰",
+  "pinyin": "què hūi",
+  "pinyin_plain": "que hui",
+  "hex": "#455667",
+  "rgb": [
+   69,
+   86,
+   103
+  ],
+  "cmyk": [
+   33,
+   17,
+   0,
+   60
+  ],
+  "luma": 84,
+  "pinyin_compact": "quehui",
+  "pinyin_tone": "quèhūi",
+  "name_en": "Magpie Gray",
+  "gloss_en": "The blue-gray of a magpie's feathers.",
+  "category": "gray"
+ },
+ {
+  "name": "深瓦灰",
+  "name_s": "深瓦灰",
+  "name_t": "深瓦灰",
+  "pinyin": "shēn wǎ hūi",
+  "pinyin_plain": "shen wa hui",
+  "hex": "#637179",
+  "rgb": [
+   99,
+   113,
+   121
+  ],
+  "cmyk": [
+   18,
+   7,
+   0,
+   53
+  ],
+  "luma": 111,
+  "pinyin_compact": "shenwahui",
+  "pinyin_tone": "shēnwǎhūi",
+  "name_en": "Deep Tile Gray",
+  "gloss_en": "The cool gray of an old roof tile.",
+  "category": "gray"
+ },
+ {
+  "name": "苔灰",
+  "name_s": "苔灰",
+  "name_t": "苔灰",
+  "pinyin": "tái hūi",
+  "pinyin_plain": "tai hui",
+  "hex": "#58665E",
+  "rgb": [
+   88,
+   102,
+   94
+  ],
+  "cmyk": [
+   14,
+   0,
+   8,
+   60
+  ],
+  "luma": 98,
+  "pinyin_compact": "taihui",
+  "pinyin_tone": "táihūi",
+  "name_en": "Moss Gray",
+  "gloss_en": "A muted gray-green of moss.",
+  "category": "gray"
+ },
+ {
+  "name": "蟹藍",
+  "name_s": "蟹蓝",
+  "name_t": "蟹藍",
+  "pinyin": "xiè lán",
+  "pinyin_plain": "xie lan",
+  "hex": "#658A98",
+  "rgb": [
+   101,
+   138,
+   152
+  ],
+  "cmyk": [
+   34,
+   9,
+   0,
+   40
+  ],
+  "luma": 131,
+  "pinyin_compact": "xielan",
+  "pinyin_tone": "xièlán",
+  "name_en": "Crab Blue",
+  "gloss_en": "The muted blue of a crab shell.",
+  "category": "blue"
+ },
+ {
+  "name": "冬灰色",
+  "name_s": "冬灰色",
+  "name_t": "冬灰色",
+  "pinyin": "dōng hūi sè",
+  "pinyin_plain": "dong hui se",
+  "hex": "#6D817D",
+  "rgb": [
+   109,
+   129,
+   125
+  ],
+  "cmyk": [
+   16,
+   0,
+   3,
+   49
+  ],
+  "luma": 124,
+  "pinyin_compact": "donghuise",
+  "pinyin_tone": "dōnghūisè",
+  "name_en": "Winter Gray",
+  "gloss_en": "A cool, muted gray of winter light.",
+  "category": "gray"
+ },
+ {
+  "name": "雲灰",
+  "name_s": "云灰",
+  "name_t": "雲灰",
+  "pinyin": "yún hūi",
+  "pinyin_plain": "yun hui",
+  "hex": "#AAC2C4",
+  "rgb": [
+   170,
+   194,
+   196
+  ],
+  "cmyk": [
+   13,
+   1,
+   0,
+   23
+  ],
+  "luma": 189,
+  "pinyin_compact": "yunhui",
+  "pinyin_tone": "yúnhūi",
+  "name_en": "Cloud Gray",
+  "gloss_en": "The pale blue-gray of a cloudy sky.",
+  "category": "gray"
+ },
+ {
+  "name": "鴿灰",
+  "name_s": "鸽灰",
+  "name_t": "鴿灰",
+  "pinyin": "gē hūi",
+  "pinyin_plain": "ge hui",
+  "hex": "#95B1BA",
+  "rgb": [
+   149,
+   177,
+   186
+  ],
+  "cmyk": [
+   20,
+   5,
+   0,
+   27
+  ],
+  "luma": 172,
+  "pinyin_compact": "gehui",
+  "pinyin_tone": "gēhūi",
+  "name_en": "Pigeon Gray",
+  "gloss_en": "The soft blue-gray of a pigeon's feathers.",
+  "category": "gray"
+ },
+ {
+  "name": "藍灰色",
+  "name_s": "蓝灰色",
+  "name_t": "藍灰色",
+  "pinyin": "lán hūi sè",
+  "pinyin_plain": "lan hui se",
+  "hex": "#8AA4A8",
+  "rgb": [
+   138,
+   164,
+   168
+  ],
+  "cmyk": [
+   18,
+   2,
+   0,
+   34
+  ],
+  "luma": 159,
+  "pinyin_compact": "lanhuise",
+  "pinyin_tone": "lánhūisè",
+  "name_en": "Blue Gray",
+  "gloss_en": "A balanced, cool blue-gray.",
+  "category": "gray"
+ },
+ {
+  "name": "水貂灰",
+  "name_s": "水貂灰",
+  "name_t": "水貂灰",
+  "pinyin": "shǔi diāo hūi",
+  "pinyin_plain": "shui diao hui",
+  "hex": "#949C97",
+  "rgb": [
+   148,
+   156,
+   151
+  ],
+  "cmyk": [
+   5,
+   0,
+   3,
+   39
+  ],
+  "luma": 154,
+  "pinyin_compact": "shuidiaohui",
+  "pinyin_tone": "shǔidiāohūi",
+  "name_en": "Mink Gray",
+  "gloss_en": "The soft gray of a mink coat.",
+  "category": "gray"
+ },
+ {
+  "name": "春藍",
+  "name_s": "春蓝",
+  "name_t": "春藍",
+  "pinyin": "chūn lán",
+  "pinyin_plain": "chun lan",
+  "hex": "#7BA1A8",
+  "rgb": [
+   123,
+   161,
+   168
+  ],
+  "cmyk": [
+   27,
+   4,
+   0,
+   34
+  ],
+  "luma": 153,
+  "pinyin_compact": "chunlan",
+  "pinyin_tone": "chūnlán",
+  "name_en": "Spring Blue",
+  "gloss_en": "The gentle blue of a spring sky.",
+  "category": "blue"
+ },
+ {
+  "name": "灰藍",
+  "name_s": "灰蓝",
+  "name_t": "灰藍",
+  "pinyin": "hūi lán",
+  "pinyin_plain": "hui lan",
+  "hex": "#5D828A",
+  "rgb": [
+   93,
+   130,
+   138
+  ],
+  "cmyk": [
+   33,
+   6,
+   0,
+   46
+  ],
+  "luma": 123,
+  "pinyin_compact": "huilan",
+  "pinyin_tone": "hūilán",
+  "name_en": "Gray Blue",
+  "gloss_en": "A muted, cool blue-gray.",
+  "category": "blue"
+ },
+ {
+  "name": "湖藍灰",
+  "name_s": "湖蓝灰",
+  "name_t": "湖藍灰",
+  "pinyin": "hú lán hūi",
+  "pinyin_plain": "hu lan hui",
+  "hex": "#59808E",
+  "rgb": [
+   89,
+   128,
+   142
+  ],
+  "cmyk": [
+   37,
+   10,
+   0,
+   44
+  ],
+  "luma": 121,
+  "pinyin_compact": "hulanhui",
+  "pinyin_tone": "húlánhūi",
+  "name_en": "Lake Blue Gray",
+  "gloss_en": "The blue-gray of a still lake.",
+  "category": "blue"
+ },
+ {
+  "name": "竹月色",
+  "name_s": "竹月色",
+  "name_t": "竹月色",
+  "pinyin": "zhú yuè sè",
+  "pinyin_plain": "zhu yue se",
+  "hex": "#5E90B8",
+  "rgb": [
+   94,
+   144,
+   184
+  ],
+  "cmyk": [
+   49,
+   22,
+   0,
+   28
+  ],
+  "luma": 136,
+  "pinyin_compact": "zhuyuese",
+  "pinyin_tone": "zhúyuèsè",
+  "name_en": "Bamboo Moon",
+  "gloss_en": "The cool blue of moonlight on bamboo.",
+  "category": "blue"
+ },
+ {
+  "name": "鈷藍",
+  "name_s": "钴蓝",
+  "name_t": "鈷藍",
+  "pinyin": "gǔ lán",
+  "pinyin_plain": "gu lan",
+  "hex": "#6493AF",
+  "rgb": [
+   100,
+   147,
+   175
+  ],
+  "cmyk": [
+   43,
+   16,
+   0,
+   31
+  ],
+  "luma": 139,
+  "pinyin_compact": "gulan",
+  "pinyin_tone": "gǔlán",
+  "name_en": "Cobalt Blue",
+  "gloss_en": "The muted blue of the cobalt pigment.",
+  "category": "blue"
+ },
+ {
+  "name": "品緑",
+  "name_s": "品绿",
+  "name_t": "品綠",
+  "pinyin": "pǐn lv̀",
+  "pinyin_plain": "pin lv",
+  "hex": "#00828B",
+  "rgb": [
+   0,
+   130,
+   139
+  ],
+  "cmyk": [
+   100,
+   6,
+   0,
+   45
+  ],
+  "luma": 103,
+  "pinyin_compact": "pinlv",
+  "pinyin_tone": "pǐnlv̀",
+  "name_en": "Peacock Green",
+  "gloss_en": "A vivid blue-green, bright as a peacock's feather.",
+  "category": "green"
+ },
+ {
+  "name": "深竹月",
+  "name_s": "深竹月",
+  "name_t": "深竹月",
+  "pinyin": "shēn zhú yuè",
+  "pinyin_plain": "shen zhu yue",
+  "hex": "#2578B5",
+  "rgb": [
+   37,
+   120,
+   181
+  ],
+  "cmyk": [
+   80,
+   34,
+   0,
+   29
+  ],
+  "luma": 107,
+  "pinyin_compact": "shenzhuyue",
+  "pinyin_tone": "shēnzhúyuè",
+  "name_en": "Deep Bamboo Moon",
+  "gloss_en": "A deeper blue of moonlit bamboo.",
+  "category": "blue"
+ },
+ {
+  "name": "琉璃藍",
+  "name_s": "琉璃蓝",
+  "name_t": "琉璃藍",
+  "pinyin": "líu lí lán",
+  "pinyin_plain": "liu li lan",
+  "hex": "#1A638A",
+  "rgb": [
+   26,
+   99,
+   138
+  ],
+  "cmyk": [
+   81,
+   28,
+   0,
+   46
+  ],
+  "luma": 86,
+  "pinyin_compact": "liulilan",
+  "pinyin_tone": "líulílán",
+  "name_en": "Glaze Blue",
+  "gloss_en": "The deep blue of a glazed ceramic.",
+  "category": "blue"
+ },
+ {
+  "name": "毛月色",
+  "name_s": "毛月色",
+  "name_t": "毛月色",
+  "pinyin": "máo yuè sè",
+  "pinyin_plain": "mao yue se",
+  "hex": "#3A89B0",
+  "rgb": [
+   58,
+   137,
+   176
+  ],
+  "cmyk": [
+   67,
+   22,
+   0,
+   31
+  ],
+  "luma": 123,
+  "pinyin_compact": "maoyuese",
+  "pinyin_tone": "máoyuèsè",
+  "name_en": "Wool Moon",
+  "gloss_en": "The soft blue of moonlight on wool.",
+  "category": "blue"
+ },
+ {
+  "name": "柏坊灰藍",
+  "name_s": "柏坊灰蓝",
+  "name_t": "柏坊灰藍",
+  "pinyin": "bǎi fāng hūi lán",
+  "pinyin_plain": "bai fang hui lan",
+  "hex": "#4E1892",
+  "rgb": [
+   78,
+   24,
+   146
+  ],
+  "cmyk": [
+   47,
+   84,
+   0,
+   43
+  ],
+  "luma": 44,
+  "pinyin_compact": "baifanghuilan",
+  "pinyin_tone": "bǎifānghūilán",
+  "name_en": "Baifang Gray Blue",
+  "gloss_en": "A deep, unusual violet-blue from the dye tradition.",
+  "category": "blue"
+ },
+ {
+  "name": "浅土藍",
+  "name_s": "浅土蓝",
+  "name_t": "淺土藍",
+  "pinyin": "qiǎn tǔ lán",
+  "pinyin_plain": "qian tu lan",
+  "hex": "#1F5574",
+  "rgb": [
+   31,
+   85,
+   116
+  ],
+  "cmyk": [
+   73,
+   27,
+   0,
+   55
+  ],
+  "luma": 76,
+  "pinyin_compact": "qiantulan",
+  "pinyin_tone": "qiǎntǔlán",
+  "name_en": "Light Earth Blue",
+  "gloss_en": "A muted, earthy blue.",
+  "category": "blue"
+ },
+ {
+  "name": "北京毛藍",
+  "name_s": "北京毛蓝",
+  "name_t": "北京毛藍",
+  "pinyin": "běi jīng máo lán",
+  "pinyin_plain": "bei jing mao lan",
+  "hex": "#276893",
+  "rgb": [
+   39,
+   104,
+   147
+  ],
+  "cmyk": [
+   73,
+   29,
+   0,
+   42
+  ],
+  "luma": 93,
+  "pinyin_compact": "beijingmaolan",
+  "pinyin_tone": "běijīngmáolán",
+  "name_en": "Beijing Wool Blue",
+  "gloss_en": "The classic indigo-blue of Beijing dyed wool.",
+  "category": "blue"
+ },
+ {
+  "name": "絨藍",
+  "name_s": "绒蓝",
+  "name_t": "絨藍",
+  "pinyin": "róng lán",
+  "pinyin_plain": "rong lan",
+  "hex": "#31678D",
+  "rgb": [
+   49,
+   103,
+   141
+  ],
+  "cmyk": [
+   65,
+   27,
+   0,
+   45
+  ],
+  "luma": 94,
+  "pinyin_compact": "ronglan",
+  "pinyin_tone": "rónglán",
+  "name_en": "Velvet Blue",
+  "gloss_en": "The soft, deep blue of velvet.",
+  "category": "blue"
+ },
+ {
+  "name": "浅海昌藍",
+  "name_s": "浅海昌蓝",
+  "name_t": "淺海昌藍",
+  "pinyin": "qiǎn hǎi chāng lán",
+  "pinyin_plain": "qian hai chang lan",
+  "hex": "#3C5E91",
+  "rgb": [
+   60,
+   94,
+   145
+  ],
+  "cmyk": [
+   59,
+   35,
+   0,
+   43
+  ],
+  "luma": 90,
+  "pinyin_compact": "qianhaichanglan",
+  "pinyin_tone": "qiǎnhǎichānglán",
+  "name_en": "Light Haichang Blue",
+  "gloss_en": "A lighter shade of the classic Haichang blue.",
+  "category": "blue"
+ },
+ {
+  "name": "海藍",
+  "name_s": "海蓝",
+  "name_t": "海藍",
+  "pinyin": "hǎi lán",
+  "pinyin_plain": "hai lan",
+  "hex": "#17507D",
+  "rgb": [
+   23,
+   80,
+   125
+  ],
+  "cmyk": [
+   82,
+   36,
+   0,
+   51
+  ],
+  "luma": 71,
+  "pinyin_compact": "hailan",
+  "pinyin_tone": "hǎilán",
+  "name_en": "Sea Blue",
+  "gloss_en": "The deep blue of the open sea.",
+  "category": "blue"
+ },
+ {
+  "name": "深毛月色",
+  "name_s": "深毛月色",
+  "name_t": "深毛月色",
+  "pinyin": "shēn máo yuè sè",
+  "pinyin_plain": "shen mao yue se",
+  "hex": "#2B5F8E",
+  "rgb": [
+   43,
+   95,
+   142
+  ],
+  "cmyk": [
+   70,
+   33,
+   0,
+   44
+  ],
+  "luma": 87,
+  "pinyin_compact": "shenmaoyuese",
+  "pinyin_tone": "shēnmáoyuèsè",
+  "name_en": "Deep Wool Moon",
+  "gloss_en": "A deeper, darker moonlit wool blue.",
+  "category": "blue"
+ },
+ {
+  "name": "深毛藍",
+  "name_s": "深毛蓝",
+  "name_t": "深毛藍",
+  "pinyin": "shēn máo lán",
+  "pinyin_plain": "shen mao lan",
+  "hex": "#244462",
+  "rgb": [
+   36,
+   68,
+   98
+  ],
+  "cmyk": [
+   63,
+   31,
+   0,
+   62
+  ],
+  "luma": 63,
+  "pinyin_compact": "shenmaolan",
+  "pinyin_tone": "shēnmáolán",
+  "name_en": "Deep Wool Blue",
+  "gloss_en": "The dark blue of heavily dyed wool.",
+  "category": "blue"
+ },
+ {
+  "name": "深藍",
+  "name_s": "深蓝",
+  "name_t": "深藍",
+  "pinyin": "shēn lán",
+  "pinyin_plain": "shen lan",
+  "hex": "#213D62",
+  "rgb": [
+   33,
+   61,
+   98
+  ],
+  "cmyk": [
+   66,
+   38,
+   0,
+   62
+  ],
+  "luma": 58,
+  "pinyin_compact": "shenlan",
+  "pinyin_tone": "shēnlán",
+  "name_en": "Deep Blue",
+  "gloss_en": "A deep, weighty blue.",
+  "category": "blue"
+ },
+ {
+  "name": "靛藍",
+  "name_s": "靛蓝",
+  "name_t": "靛藍",
+  "pinyin": "diàn lán",
+  "pinyin_plain": "dian lan",
+  "hex": "#293150",
+  "rgb": [
+   41,
+   49,
+   80
+  ],
+  "cmyk": [
+   49,
+   39,
+   0,
+   69
+  ],
+  "luma": 50,
+  "pinyin_compact": "dianlan",
+  "pinyin_tone": "diànlán",
+  "name_en": "Indigo",
+  "gloss_en": "The deep blue-black of the indigo dye vat.",
+  "category": "blue"
+ },
+ {
+  "name": "労働布色",
+  "name_s": "労働布色",
+  "name_t": "労働布色",
+  "pinyin": "láo dòng bù sè",
+  "pinyin_plain": "lao dong bu se",
+  "hex": "#25446B",
+  "rgb": [
+   37,
+   68,
+   107
+  ],
+  "cmyk": [
+   65,
+   36,
+   0,
+   58
+  ],
+  "luma": 64,
+  "pinyin_compact": "laodongbuse",
+  "pinyin_tone": "láodòngbùsè",
+  "name_en": "Labor Cloth",
+  "gloss_en": "The sturdy indigo of working cloth.",
+  "category": "blue"
+ },
+ {
+  "name": "黛藍",
+  "name_s": "黛蓝",
+  "name_t": "黛藍",
+  "pinyin": "dài lán",
+  "pinyin_plain": "dai lan",
+  "hex": "#304758",
+  "rgb": [
+   48,
+   71,
+   88
+  ],
+  "cmyk": [
+   45,
+   19,
+   0,
+   65
+  ],
+  "luma": 67,
+  "pinyin_compact": "dailan",
+  "pinyin_tone": "dàilán",
+  "name_en": "Indigo Blue",
+  "gloss_en": "Distant mountains at dusk — the blue-black of an eyebrow pencil.",
+  "category": "blue"
+ },
+ {
+  "name": "蔵藍",
+  "name_s": "蔵蓝",
+  "name_t": "蔵藍",
+  "pinyin": "zāng lán",
+  "pinyin_plain": "zang lan",
+  "hex": "#25386B",
+  "rgb": [
+   37,
+   56,
+   107
+  ],
+  "cmyk": [
+   65,
+   48,
+   0,
+   58
+  ],
+  "luma": 56,
+  "pinyin_compact": "zanglan",
+  "pinyin_tone": "zānglán",
+  "name_en": "Tibetan Blue",
+  "gloss_en": "A deep blue from Tibetan dye traditions.",
+  "category": "blue"
+ },
+ {
+  "name": "鮮藍",
+  "name_s": "鲜蓝",
+  "name_t": "鮮藍",
+  "pinyin": "xiān lán",
+  "pinyin_plain": "xian lan",
+  "hex": "#004DB5",
+  "rgb": [
+   0,
+   77,
+   181
+  ],
+  "cmyk": [
+   100,
+   57,
+   0,
+   29
+  ],
+  "luma": 68,
+  "pinyin_compact": "xianlan",
+  "pinyin_tone": "xiānlán",
+  "name_en": "Vivid Blue",
+  "gloss_en": "A bright, saturated blue.",
+  "category": "blue"
+ },
+ {
+  "name": "孔雀藍",
+  "name_s": "孔雀蓝",
+  "name_t": "孔雀藍",
+  "pinyin": "kǒng què lán",
+  "pinyin_plain": "kong que lan",
+  "hex": "#0041A5",
+  "rgb": [
+   0,
+   65,
+   165
+  ],
+  "cmyk": [
+   100,
+   61,
+   0,
+   35
+  ],
+  "luma": 58,
+  "pinyin_compact": "kongquelan",
+  "pinyin_tone": "kǒngquèlán",
+  "name_en": "Peacock Blue",
+  "gloss_en": "The vivid blue of a peacock's feather.",
+  "category": "blue"
+ },
+ {
+  "name": "群青",
+  "name_s": "群青",
+  "name_t": "群青",
+  "pinyin": "qún qīng",
+  "pinyin_plain": "qun qing",
+  "hex": "#084495",
+  "rgb": [
+   8,
+   68,
+   149
+  ],
+  "cmyk": [
+   95,
+   54,
+   0,
+   42
+  ],
+  "luma": 61,
+  "pinyin_compact": "qunqing",
+  "pinyin_tone": "qúnqīng",
+  "name_en": "Ultramarine",
+  "gloss_en": "The deep, pure blue of the ultramarine pigment.",
+  "category": "blue"
+ },
+ {
+  "name": "宝石藍",
+  "name_s": "宝石蓝",
+  "name_t": "寶石藍",
+  "pinyin": "bǎo shí lán",
+  "pinyin_plain": "bao shi lan",
+  "hex": "#1F3696",
+  "rgb": [
+   31,
+   54,
+   150
+  ],
+  "cmyk": [
+   79,
+   64,
+   0,
+   41
+  ],
+  "luma": 56,
+  "pinyin_compact": "baoshilan",
+  "pinyin_tone": "bǎoshílán",
+  "name_en": "Sapphire Blue",
+  "gloss_en": "The rich blue of a sapphire gemstone.",
+  "category": "blue"
+ },
+ {
+  "name": "紺青",
+  "name_s": "绀青",
+  "name_t": "紺青",
+  "pinyin": "gàn qīng",
+  "pinyin_plain": "gan qing",
+  "hex": "#3F486C",
+  "rgb": [
+   63,
+   72,
+   108
+  ],
+  "cmyk": [
+   42,
+   33,
+   0,
+   58
+  ],
+  "luma": 73,
+  "pinyin_compact": "ganqing",
+  "pinyin_tone": "gànqīng",
+  "name_en": "Deep Indigo",
+  "gloss_en": "A dark blue-violet, the color of temple robes.",
+  "category": "blue"
+ },
+ {
+  "name": "鈦鉄",
+  "name_s": "钛鉄",
+  "name_t": "鈦鉄",
+  "pinyin": "tài tiě",
+  "pinyin_plain": "tai tie",
+  "hex": "#282E55",
+  "rgb": [
+   40,
+   46,
+   85
+  ],
+  "cmyk": [
+   53,
+   46,
+   0,
+   67
+  ],
+  "luma": 48,
+  "pinyin_compact": "taitie",
+  "pinyin_tone": "tàitiě",
+  "name_en": "Titanium Iron",
+  "gloss_en": "A dark blue-gray like iron under a night sky.",
+  "category": "blue"
+ },
+ {
+  "name": "蔵黒藍",
+  "name_s": "蔵黒蓝",
+  "name_t": "蔵黒藍",
+  "pinyin": "zāng hēi lán",
+  "pinyin_plain": "zang hei lan",
+  "hex": "#37344C",
+  "rgb": [
+   55,
+   52,
+   76
+  ],
+  "cmyk": [
+   28,
+   32,
+   0,
+   70
+  ],
+  "luma": 54,
+  "pinyin_compact": "zangheilan",
+  "pinyin_tone": "zānghēilán",
+  "name_en": "Tibetan Black Blue",
+  "gloss_en": "A near-black blue with a violet cast.",
+  "category": "blue"
+ },
+ {
+  "name": "灯草灰",
+  "name_s": "灯草灰",
+  "name_t": "燈草灰",
+  "pinyin": "dēng cǎo hūi",
+  "pinyin_plain": "deng cao hui",
+  "hex": "#363532",
+  "rgb": [
+   54,
+   53,
+   50
+  ],
+  "cmyk": [
+   0,
+   2,
+   7,
+   79
+  ],
+  "luma": 53,
+  "pinyin_compact": "dengcaohui",
+  "pinyin_tone": "dēngcǎohūi",
+  "name_en": "Rush Gray",
+  "gloss_en": "The dark gray of a burnt lamp wick.",
+  "category": "gray"
+ },
+ {
+  "name": "元青",
+  "name_s": "元青",
+  "name_t": "元青",
+  "pinyin": "yuán qīng",
+  "pinyin_plain": "yuan qing",
+  "hex": "#3E3C3D",
+  "rgb": [
+   62,
+   60,
+   61
+  ],
+  "cmyk": [
+   0,
+   3,
+   2,
+   76
+  ],
+  "luma": 60,
+  "pinyin_compact": "yuanqing",
+  "pinyin_tone": "yuánqīng",
+  "name_en": "Yuan Black",
+  "gloss_en": "A historic near-black, once a common dark dye.",
+  "category": "black"
+ },
+ {
+  "name": "粗晶皀",
+  "name_s": "粗晶皀",
+  "name_t": "粗晶皀",
+  "pinyin": "cū jīng bī",
+  "pinyin_plain": "cu jing bi",
+  "hex": "#43454A",
+  "rgb": [
+   67,
+   69,
+   74
+  ],
+  "cmyk": [
+   9,
+   7,
+   0,
+   71
+  ],
+  "luma": 69,
+  "pinyin_compact": "cujingbi",
+  "pinyin_tone": "cūjīngbī",
+  "name_en": "Coarse Crystal Gray",
+  "gloss_en": "A dark gray with a faint crystalline sheen.",
+  "category": "gray"
+ },
+ {
+  "name": "紅皀",
+  "name_s": "红皀",
+  "name_t": "紅皀",
+  "pinyin": "hóng bī",
+  "pinyin_plain": "hong bi",
+  "hex": "#4F5355",
+  "rgb": [
+   79,
+   83,
+   85
+  ],
+  "cmyk": [
+   7,
+   2,
+   0,
+   67
+  ],
+  "luma": 82,
+  "pinyin_compact": "hongbi",
+  "pinyin_tone": "hóngbī",
+  "name_en": "Red-tinted Gray",
+  "gloss_en": "A dark gray with a faint reddish tone.",
+  "category": "gray"
+ },
+ {
+  "name": "鉄青",
+  "name_s": "鉄青",
+  "name_t": "鉄青",
+  "pinyin": "tiě qīng",
+  "pinyin_plain": "tie qing",
+  "hex": "#404A57",
+  "rgb": [
+   64,
+   74,
+   87
+  ],
+  "cmyk": [
+   26,
+   15,
+   0,
+   66
+  ],
+  "luma": 73,
+  "pinyin_compact": "tieqing",
+  "pinyin_tone": "tiěqīng",
+  "name_en": "Iron Blue-Green",
+  "gloss_en": "The dark blue-gray of weathered iron.",
+  "category": "gray"
+ },
+ {
+  "name": "鉄灰",
+  "name_s": "鉄灰",
+  "name_t": "鉄灰",
+  "pinyin": "tiě hūi",
+  "pinyin_plain": "tie hui",
+  "hex": "#37444B",
+  "rgb": [
+   55,
+   68,
+   75
+  ],
+  "cmyk": [
+   27,
+   9,
+   0,
+   71
+  ],
+  "luma": 66,
+  "pinyin_compact": "tiehui",
+  "pinyin_tone": "tiěhūi",
+  "name_en": "Iron Gray",
+  "gloss_en": "The cool dark gray of iron.",
+  "category": "gray"
+ },
+ {
+  "name": "青金色",
+  "name_s": "青金色",
+  "name_t": "青金色",
+  "pinyin": "qīng jīn sè",
+  "pinyin_plain": "qing jin se",
+  "hex": "#687FA5",
+  "rgb": [
+   104,
+   127,
+   165
+  ],
+  "cmyk": [
+   37,
+   23,
+   0,
+   35
+  ],
+  "luma": 125,
+  "pinyin_compact": "qingjinse",
+  "pinyin_tone": "qīngjīnsè",
+  "name_en": "Blue Gold",
+  "gloss_en": "A muted steel-blue with a metallic cast.",
+  "category": "blue"
+ },
+ {
+  "name": "銀藍",
+  "name_s": "银蓝",
+  "name_t": "銀藍",
+  "pinyin": "yín lán",
+  "pinyin_plain": "yin lan",
+  "hex": "#B5C1CF",
+  "rgb": [
+   181,
+   193,
+   207
+  ],
+  "cmyk": [
+   13,
+   7,
+   0,
+   19
+  ],
+  "luma": 191,
+  "pinyin_compact": "yinlan",
+  "pinyin_tone": "yínlán",
+  "name_en": "Silver Blue",
+  "gloss_en": "A pale blue with a silvery sheen.",
+  "category": "blue"
+ },
+ {
+  "name": "雪灰",
+  "name_s": "雪灰",
+  "name_t": "雪灰",
+  "pinyin": "xuě hūi",
+  "pinyin_plain": "xue hui",
+  "hex": "#CAD0D3",
+  "rgb": [
+   202,
+   208,
+   211
+  ],
+  "cmyk": [
+   4,
+   1,
+   0,
+   17
+  ],
+  "luma": 207,
+  "pinyin_compact": "xuehui",
+  "pinyin_tone": "xuěhūi",
+  "name_en": "Snow Gray",
+  "gloss_en": "The pale, cool gray of snow in shadow.",
+  "category": "gray"
+ },
+ {
+  "name": "淡藕合",
+  "name_s": "淡藕合",
+  "name_t": "淡藕合",
+  "pinyin": "dàn ǒu hé",
+  "pinyin_plain": "dan ou he",
+  "hex": "#D5CCD3",
+  "rgb": [
+   213,
+   204,
+   211
+  ],
+  "cmyk": [
+   0,
+   4,
+   1,
+   16
+  ],
+  "luma": 206,
+  "pinyin_compact": "danouhe",
+  "pinyin_tone": "dànǒuhé",
+  "name_en": "Light Lotus Root",
+  "gloss_en": "A pale mauve-pink like a lotus root.",
+  "category": "purple"
+ },
+ {
+  "name": "浅藤紫",
+  "name_s": "浅藤紫",
+  "name_t": "淺藤紫",
+  "pinyin": "qiǎn téng zǐ",
+  "pinyin_plain": "qian teng zi",
+  "hex": "#C4C3CB",
+  "rgb": [
+   196,
+   195,
+   203
+  ],
+  "cmyk": [
+   3,
+   4,
+   0,
+   20
+  ],
+  "luma": 196,
+  "pinyin_compact": "qiantengzi",
+  "pinyin_tone": "qiǎnténgzǐ",
+  "name_en": "Light Wisteria",
+  "gloss_en": "A pale gray-violet of wisteria blooms.",
+  "category": "purple"
+ },
+ {
+  "name": "蓮灰",
+  "name_s": "莲灰",
+  "name_t": "蓮灰",
+  "pinyin": "lián hūi",
+  "pinyin_plain": "lian hui",
+  "hex": "#A8A6B9",
+  "rgb": [
+   168,
+   166,
+   185
+  ],
+  "cmyk": [
+   9,
+   10,
+   0,
+   27
+  ],
+  "luma": 168,
+  "pinyin_compact": "lianhui",
+  "pinyin_tone": "liánhūi",
+  "name_en": "Lotus Gray",
+  "gloss_en": "A soft gray with a violet cast.",
+  "category": "purple"
+ },
+ {
+  "name": "雪青灰",
+  "name_s": "雪青灰",
+  "name_t": "雪青灰",
+  "pinyin": "xuě qīng hūi",
+  "pinyin_plain": "xue qing hui",
+  "hex": "#9198AE",
+  "rgb": [
+   145,
+   152,
+   174
+  ],
+  "cmyk": [
+   17,
+   13,
+   0,
+   32
+  ],
+  "luma": 152,
+  "pinyin_compact": "xueqinghui",
+  "pinyin_tone": "xuěqīnghūi",
+  "name_en": "Snow Blue Gray",
+  "gloss_en": "A cool blue-gray like snow at dusk.",
+  "category": "gray"
+ },
+ {
+  "name": "雪藍",
+  "name_s": "雪蓝",
+  "name_t": "雪藍",
+  "pinyin": "xuě lán",
+  "pinyin_plain": "xue lan",
+  "hex": "#7991D1",
+  "rgb": [
+   121,
+   145,
+   209
+  ],
+  "cmyk": [
+   42,
+   31,
+   0,
+   18
+  ],
+  "luma": 145,
+  "pinyin_compact": "xuelan",
+  "pinyin_tone": "xuělán",
+  "name_en": "Snow Blue",
+  "gloss_en": "A soft blue like snow reflecting the sky.",
+  "category": "blue"
+ },
+ {
+  "name": "紫藤灰",
+  "name_s": "紫藤灰",
+  "name_t": "紫藤灰",
+  "pinyin": "zǐ téng hūi",
+  "pinyin_plain": "zi teng hui",
+  "hex": "#857E95",
+  "rgb": [
+   133,
+   126,
+   149
+  ],
+  "cmyk": [
+   11,
+   15,
+   0,
+   42
+  ],
+  "luma": 129,
+  "pinyin_compact": "zitenghui",
+  "pinyin_tone": "zǐténghūi",
+  "name_en": "Wisteria Gray",
+  "gloss_en": "The muted gray-purple of wisteria.",
+  "category": "purple"
+ },
+ {
+  "name": "鳳仙紫",
+  "name_s": "凤仙紫",
+  "name_t": "鳳仙紫",
+  "pinyin": "fèng xiān zǐ",
+  "pinyin_plain": "feng xian zi",
+  "hex": "#8B658B",
+  "rgb": [
+   139,
+   101,
+   139
+  ],
+  "cmyk": [
+   0,
+   27,
+   0,
+   45
+  ],
+  "luma": 112,
+  "pinyin_compact": "fengxianzi",
+  "pinyin_tone": "fèngxiānzǐ",
+  "name_en": "Balsam Violet",
+  "gloss_en": "The deep violet of balsam flowers.",
+  "category": "purple"
+ },
+ {
+  "name": "青灰色",
+  "name_s": "青灰色",
+  "name_t": "青灰色",
+  "pinyin": "qīng hūi sè",
+  "pinyin_plain": "qing hui se",
+  "hex": "#575A5D",
+  "rgb": [
+   87,
+   90,
+   93
+  ],
+  "cmyk": [
+   6,
+   3,
+   0,
+   64
+  ],
+  "luma": 90,
+  "pinyin_compact": "qinghuise",
+  "pinyin_tone": "qīnghūisè",
+  "name_en": "Slate Blue Gray",
+  "gloss_en": "A neutral blue-gray with the coolness of slate.",
+  "category": "gray"
+ },
+ {
+  "name": "承徳皀",
+  "name_s": "承徳皀",
+  "name_t": "承徳皀",
+  "pinyin": "chéng dé bī",
+  "pinyin_plain": "cheng de bi",
+  "hex": "#5A5C5B",
+  "rgb": [
+   90,
+   92,
+   91
+  ],
+  "cmyk": [
+   2,
+   0,
+   1,
+   64
+  ],
+  "luma": 92,
+  "pinyin_compact": "chengdebi",
+  "pinyin_tone": "chéngdébī",
+  "name_en": "Chengde Gray Dark",
+  "gloss_en": "A dark neutral gray from the Chengde palette.",
+  "category": "gray"
+ },
+ {
+  "name": "承徳灰",
+  "name_s": "承徳灰",
+  "name_t": "承徳灰",
+  "pinyin": "chéng dé hūi",
+  "pinyin_plain": "cheng de hui",
+  "hex": "#757570",
+  "rgb": [
+   117,
+   117,
+   112
+  ],
+  "cmyk": [
+   0,
+   0,
+   4,
+   54
+  ],
+  "luma": 117,
+  "pinyin_compact": "chengdehui",
+  "pinyin_tone": "chéngdéhūi",
+  "name_en": "Chengde Gray",
+  "gloss_en": "A mid-tone warm gray from Chengde.",
+  "category": "gray"
+ },
+ {
+  "name": "庭院瓦灰色",
+  "name_s": "庭院瓦灰色",
+  "name_t": "庭院瓦灰色",
+  "pinyin": "tíng yuàn wǎ hūi sè",
+  "pinyin_plain": "ting yuan wa hui se",
+  "hex": "#817C6E",
+  "rgb": [
+   129,
+   124,
+   110
+  ],
+  "cmyk": [
+   0,
+   4,
+   15,
+   49
+  ],
+  "luma": 124,
+  "pinyin_compact": "tingyuanwahuise",
+  "pinyin_tone": "tíngyuànwǎhūisè",
+  "name_en": "Courtyard Tile",
+  "gloss_en": "The gray-brown of an old courtyard roof tile.",
+  "category": "gray"
+ },
+ {
+  "name": "相思灰",
+  "name_s": "相思灰",
+  "name_t": "相思灰",
+  "pinyin": "xiāng sī hūi",
+  "pinyin_plain": "xiang si hui",
+  "hex": "#625C52",
+  "rgb": [
+   98,
+   92,
+   82
+  ],
+  "cmyk": [
+   0,
+   6,
+   16,
+   62
+  ],
+  "luma": 93,
+  "pinyin_compact": "xiangsihui",
+  "pinyin_tone": "xiāngsīhūi",
+  "name_en": "Lovesickness Gray",
+  "gloss_en": "A warm, melancholy gray-brown.",
+  "category": "gray"
+ },
+ {
+  "name": "銀鼠灰",
+  "name_s": "银鼠灰",
+  "name_t": "銀鼠灰",
+  "pinyin": "yín shǔ hūi",
+  "pinyin_plain": "yin shu hui",
+  "hex": "#71727A",
+  "rgb": [
+   113,
+   114,
+   122
+  ],
+  "cmyk": [
+   7,
+   7,
+   0,
+   52
+  ],
+  "luma": 114,
+  "pinyin_compact": "yinshuhui",
+  "pinyin_tone": "yínshǔhūi",
+  "name_en": "Silver Mink Gray",
+  "gloss_en": "The soft gray of a silver mink.",
+  "category": "gray"
+ },
+ {
+  "name": "花青",
+  "name_s": "花青",
+  "name_t": "花青",
+  "pinyin": "huā qīng",
+  "pinyin_plain": "hua qing",
+  "hex": "#546B83",
+  "rgb": [
+   84,
+   107,
+   131
+  ],
+  "cmyk": [
+   36,
+   18,
+   0,
+   49
+  ],
+  "luma": 104,
+  "pinyin_compact": "huaqing",
+  "pinyin_tone": "huāqīng",
+  "name_en": "Flower Blue",
+  "gloss_en": "The deep blue of the traditional flower-blue pigment.",
+  "category": "blue"
+ },
+ {
+  "name": "正灰",
+  "name_s": "正灰",
+  "name_t": "正灰",
+  "pinyin": "zhèng hūi",
+  "pinyin_plain": "zheng hui",
+  "hex": "#93A2A9",
+  "rgb": [
+   147,
+   162,
+   169
+  ],
+  "cmyk": [
+   13,
+   4,
+   0,
+   34
+  ],
+  "luma": 159,
+  "pinyin_compact": "zhenghui",
+  "pinyin_tone": "zhènghūi",
+  "name_en": "True Gray",
+  "gloss_en": "A clear, neutral blue-gray.",
+  "category": "gray"
+ },
+ {
+  "name": "織綿灰",
+  "name_s": "织绵灰",
+  "name_t": "織綿灰",
+  "pinyin": "zhī mián hūi",
+  "pinyin_plain": "zhi mian hui",
+  "hex": "#748A8D",
+  "rgb": [
+   116,
+   138,
+   141
+  ],
+  "cmyk": [
+   18,
+   2,
+   0,
+   45
+  ],
+  "luma": 134,
+  "pinyin_compact": "zhimianhui",
+  "pinyin_tone": "zhīmiánhūi",
+  "name_en": "Brocade Gray",
+  "gloss_en": "A muted gray from woven brocade.",
+  "category": "gray"
+ },
+ {
+  "name": "石板灰",
+  "name_s": "石板灰",
+  "name_t": "石板灰",
+  "pinyin": "shí bǎn hūi",
+  "pinyin_plain": "shi ban hui",
+  "hex": "#6B7C87",
+  "rgb": [
+   107,
+   124,
+   135
+  ],
+  "cmyk": [
+   21,
+   8,
+   0,
+   47
+  ],
+  "luma": 121,
+  "pinyin_compact": "shibanhui",
+  "pinyin_tone": "shíbǎnhūi",
+  "name_en": "Slate Gray",
+  "gloss_en": "The cool gray of a slate stone.",
+  "category": "gray"
+ },
+ {
+  "name": "銀白色",
+  "name_s": "银白色",
+  "name_t": "銀白色",
+  "pinyin": "yín bái sè",
+  "pinyin_plain": "yin bai se",
+  "hex": "#EBE5D5",
+  "rgb": [
+   235,
+   229,
+   213
+  ],
+  "cmyk": [
+   0,
+   3,
+   9,
+   8
+  ],
+  "luma": 229,
+  "pinyin_compact": "yinbaise",
+  "pinyin_tone": "yínbáisè",
+  "name_en": "Silver White",
+  "gloss_en": "A soft, warm white with a silvery cast.",
+  "category": "white"
+ },
+ {
+  "name": "羅藍灰",
+  "name_s": "罗蓝灰",
+  "name_t": "羅藍灰",
+  "pinyin": "luó lán hūi",
+  "pinyin_plain": "luo lan hui",
+  "hex": "#4F506D",
+  "rgb": [
+   79,
+   80,
+   109
+  ],
+  "cmyk": [
+   28,
+   27,
+   0,
+   57
+  ],
+  "luma": 82,
+  "pinyin_compact": "luolanhui",
+  "pinyin_tone": "luólánhūi",
+  "name_en": "Luo Blue Gray",
+  "gloss_en": "A deep violet-gray from the luo dye tradition.",
+  "category": "purple"
+ },
+ {
+  "name": "丁香紫",
+  "name_s": "丁香紫",
+  "name_t": "丁香紫",
+  "pinyin": "dīng xiāng zǐ",
+  "pinyin_plain": "ding xiang zi",
+  "hex": "#695776",
+  "rgb": [
+   105,
+   87,
+   118
+  ],
+  "cmyk": [
+   11,
+   26,
+   0,
+   54
+  ],
+  "luma": 93,
+  "pinyin_compact": "dingxiangzi",
+  "pinyin_tone": "dīngxiāngzǐ",
+  "name_en": "Lilac Purple",
+  "gloss_en": "The soft purple of a lilac cluster.",
+  "category": "purple"
+ },
+ {
+  "name": "百草霜",
+  "name_s": "百草霜",
+  "name_t": "百草霜",
+  "pinyin": "bǎi cǎo shuāng",
+  "pinyin_plain": "bai cao shuang",
+  "hex": "#303030",
+  "rgb": [
+   48,
+   48,
+   48
+  ],
+  "cmyk": [
+   0,
+   0,
+   0,
+   81
+  ],
+  "luma": 48,
+  "pinyin_compact": "baicaoshuang",
+  "pinyin_tone": "bǎicǎoshuāng",
+  "name_en": "Hundred-Herb Soot",
+  "gloss_en": "The deep black gathered from burning herbs.",
+  "category": "black"
+ },
+ {
+  "name": "油煙墨",
+  "name_s": "油烟墨",
+  "name_t": "油煙墨",
+  "pinyin": "yóu yān mò",
+  "pinyin_plain": "you yan mo",
+  "hex": "#3F3F3C",
+  "rgb": [
+   63,
+   63,
+   60
+  ],
+  "cmyk": [
+   0,
+   0,
+   5,
+   75
+  ],
+  "luma": 63,
+  "pinyin_compact": "youyanmo",
+  "pinyin_tone": "yóuyānmò",
+  "name_en": "Lampblack Ink",
+  "gloss_en": "The rich black of soot-based ink.",
+  "category": "black"
+ },
+ {
+  "name": "沙青",
+  "name_s": "沙青",
+  "name_t": "沙青",
+  "pinyin": "shā qīng",
+  "pinyin_plain": "sha qing",
+  "hex": "#2B5E7D",
+  "rgb": [
+   43,
+   94,
+   125
+  ],
+  "cmyk": [
+   66,
+   25,
+   0,
+   51
+  ],
+  "luma": 85,
+  "pinyin_compact": "shaqing",
+  "pinyin_tone": "shāqīng",
+  "name_en": "Sand Blue",
+  "gloss_en": "The muted blue of a sand-colored mineral.",
+  "category": "blue"
+ },
+ {
+  "name": "沙緑",
+  "name_s": "沙绿",
+  "name_t": "沙綠",
+  "pinyin": "shā lv̀",
+  "pinyin_plain": "sha lv",
+  "hex": "#005B5A",
+  "rgb": [
+   0,
+   91,
+   90
+  ],
+  "cmyk": [
+   100,
+   0,
+   1,
+   64
+  ],
+  "luma": 72,
+  "pinyin_compact": "shalv",
+  "pinyin_tone": "shālv̀",
+  "name_en": "Sand Green",
+  "gloss_en": "The deep green-blue of a sand-colored mineral.",
+  "category": "green"
+ },
+ {
+  "name": "大赤金",
+  "name_s": "大赤金",
+  "name_t": "大赤金",
+  "pinyin": "dà chì jīn",
+  "pinyin_plain": "da chi jin",
+  "hex": "#6D7358",
+  "rgb": [
+   109,
+   115,
+   88
+  ],
+  "cmyk": [
+   5,
+   0,
+   23,
+   55
+  ],
+  "luma": 112,
+  "pinyin_compact": "dachijin",
+  "pinyin_tone": "dàchìjīn",
+  "name_en": "Great Red Gold",
+  "gloss_en": "A muted olive-gold of aged gold leaf.",
+  "category": "gold"
+ },
+ {
+  "name": "庫金",
+  "name_s": "库金",
+  "name_t": "庫金",
+  "pinyin": "kù jīn",
+  "pinyin_plain": "ku jin",
+  "hex": "#85794F",
+  "rgb": [
+   133,
+   121,
+   79
+  ],
+  "cmyk": [
+   0,
+   9,
+   41,
+   48
+  ],
+  "luma": 121,
+  "pinyin_compact": "kujin",
+  "pinyin_tone": "kùjīn",
+  "name_en": "Treasury Gold",
+  "gloss_en": "The deep, muted gold of stored gold leaf.",
+  "category": "gold"
+ },
+ {
+  "name": "銀箔",
+  "name_s": "银箔",
+  "name_t": "銀箔",
+  "pinyin": "yín bó",
+  "pinyin_plain": "yin bo",
+  "hex": "#585A57",
+  "rgb": [
+   88,
+   90,
+   87
+  ],
+  "cmyk": [
+   2,
+   0,
+   3,
+   65
+  ],
+  "luma": 89,
+  "pinyin_compact": "yinbo",
+  "pinyin_tone": "yínbó",
+  "name_en": "Silver Leaf",
+  "gloss_en": "The cool gray of tarnished silver leaf.",
+  "category": "gold"
+ },
+ {
+  "name": "選金",
+  "name_s": "选金",
+  "name_t": "選金",
+  "pinyin": "xuǎn jīn",
+  "pinyin_plain": "xuan jin",
+  "hex": "#796F54",
+  "rgb": [
+   121,
+   111,
+   84
+  ],
+  "cmyk": [
+   0,
+   8,
+   31,
+   53
+  ],
+  "luma": 111,
+  "pinyin_compact": "xuanjin",
+  "pinyin_tone": "xuǎnjīn",
+  "name_en": "Selected Gold",
+  "gloss_en": "A refined, muted gold tone.",
+  "category": "gold"
+ },
+ {
+  "name": "獣皮色",
+  "name_s": "獣皮色",
+  "name_t": "獣皮色",
+  "pinyin": "獣 pí sè",
+  "pinyin_plain": "獣 pi se",
+  "hex": "#B9986D",
+  "rgb": [
+   185,
+   152,
+   109
+  ],
+  "cmyk": [
+   0,
+   18,
+   41,
+   27
+  ],
+  "luma": 156,
+  "pinyin_compact": "獣pise",
+  "pinyin_tone": "獣písè",
+  "name_en": "Beast Skin",
+  "gloss_en": "The warm tan of an animal hide.",
+  "category": "brown"
+ },
+ {
+  "name": "橙色",
+  "name_s": "橙色",
+  "name_t": "橙色",
+  "pinyin": "chéng sè",
+  "pinyin_plain": "cheng se",
+  "hex": "#E67A2A",
+  "rgb": [
+   230,
+   122,
+   42
+  ],
+  "cmyk": [
+   0,
+   47,
+   82,
+   10
+  ],
+  "luma": 139,
+  "pinyin_compact": "chengse",
+  "pinyin_tone": "chéngsè",
+  "name_en": "Orange",
+  "gloss_en": "A clear, bright orange.",
+  "category": "orange"
+ },
+ {
+  "name": "蝶粉",
+  "name_s": "蝶粉",
+  "name_t": "蝶粉",
+  "pinyin": "dié fěn",
+  "pinyin_plain": "die fen",
+  "hex": "#F5C19B",
+  "rgb": [
+   245,
+   193,
+   155
+  ],
+  "cmyk": [
+   0,
+   21,
+   37,
+   4
+  ],
+  "luma": 201,
+  "pinyin_compact": "diefen",
+  "pinyin_tone": "diéfěn",
+  "name_en": "Butterfly Pink",
+  "gloss_en": "The soft peach-pink of a butterfly's wing.",
+  "category": "pink"
+ },
+ {
+  "name": "果肉色",
+  "name_s": "果肉色",
+  "name_t": "果肉色",
+  "pinyin": "guǒ ròu sè",
+  "pinyin_plain": "guo rou se",
+  "hex": "#F5CEBE",
+  "rgb": [
+   245,
+   206,
+   190
+  ],
+  "cmyk": [
+   0,
+   16,
+   22,
+   4
+  ],
+  "luma": 213,
+  "pinyin_compact": "guorouse",
+  "pinyin_tone": "guǒròusè",
+  "name_en": "Fruit Flesh",
+  "gloss_en": "The pale peach of ripe fruit flesh.",
+  "category": "orange"
+ },
+ {
+  "name": "紙棕",
+  "name_s": "纸棕",
+  "name_t": "紙棕",
+  "pinyin": "zhǐ zōng",
+  "pinyin_plain": "zhi zong",
+  "hex": "#BCA590",
+  "rgb": [
+   188,
+   165,
+   144
+  ],
+  "cmyk": [
+   0,
+   12,
+   23,
+   26
+  ],
+  "luma": 168,
+  "pinyin_compact": "zhizong",
+  "pinyin_tone": "zhǐzōng",
+  "name_en": "Paper Brown",
+  "gloss_en": "The warm tan of aged paper.",
+  "category": "brown"
+ },
+ {
+  "name": "奶棕",
+  "name_s": "奶棕",
+  "name_t": "奶棕",
+  "pinyin": "nǎi zōng",
+  "pinyin_plain": "nai zong",
+  "hex": "#C1A299",
+  "rgb": [
+   193,
+   162,
+   153
+  ],
+  "cmyk": [
+   0,
+   16,
+   21,
+   24
+  ],
+  "luma": 168,
+  "pinyin_compact": "naizong",
+  "pinyin_tone": "nǎizōng",
+  "name_en": "Milk Brown",
+  "gloss_en": "A soft, creamy brown.",
+  "category": "brown"
+ },
+ {
+  "name": "紅灰",
+  "name_s": "红灰",
+  "name_t": "紅灰",
+  "pinyin": "hóng hūi",
+  "pinyin_plain": "hong hui",
+  "hex": "#82878C",
+  "rgb": [
+   130,
+   135,
+   140
+  ],
+  "cmyk": [
+   7,
+   4,
+   0,
+   45
+  ],
+  "luma": 134,
+  "pinyin_compact": "honghui",
+  "pinyin_tone": "hónghūi",
+  "name_en": "Red Gray",
+  "gloss_en": "A neutral gray with a faint reddish warmth.",
+  "category": "gray"
+ },
+ {
+  "name": "閃蝶紫",
+  "name_s": "闪蝶紫",
+  "name_t": "閃蝶紫",
+  "pinyin": "shǎn dié zǐ",
+  "pinyin_plain": "shan die zi",
+  "hex": "#8C90B9",
+  "rgb": [
+   140,
+   144,
+   185
+  ],
+  "cmyk": [
+   24,
+   22,
+   0,
+   27
+  ],
+  "luma": 146,
+  "pinyin_compact": "shandiezi",
+  "pinyin_tone": "shǎndiézǐ",
+  "name_en": "Morpho Violet",
+  "gloss_en": "The iridescent violet of a morpho butterfly.",
+  "category": "purple"
+ },
+ {
+  "name": "黄灰",
+  "name_s": "黄灰",
+  "name_t": "黃灰",
+  "pinyin": "huáng hūi",
+  "pinyin_plain": "huang hui",
+  "hex": "#B0B7AC",
+  "rgb": [
+   176,
+   183,
+   172
+  ],
+  "cmyk": [
+   4,
+   0,
+   6,
+   28
+  ],
+  "luma": 181,
+  "pinyin_compact": "huanghui",
+  "pinyin_tone": "huánghūi",
+  "name_en": "Yellow Gray",
+  "gloss_en": "A soft gray with a faint yellow-green cast.",
+  "category": "gray"
+ },
+ {
+  "name": "奶緑",
+  "name_s": "奶绿",
+  "name_t": "奶綠",
+  "pinyin": "nǎi lv̀",
+  "pinyin_plain": "nai lv",
+  "hex": "#AFC8BA",
+  "rgb": [
+   175,
+   200,
+   186
+  ],
+  "cmyk": [
+   12,
+   0,
+   7,
+   22
+  ],
+  "luma": 194,
+  "pinyin_compact": "nailv",
+  "pinyin_tone": "nǎilv̀",
+  "name_en": "Milk Green",
+  "gloss_en": "A soft, pale green like milk with a hint of green.",
+  "category": "green"
+ }
+]

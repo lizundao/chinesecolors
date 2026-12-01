@@ -1,0 +1,313 @@
+---
+import { getCollection } from 'astro:content';
+import colors from '../data/colors.json';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { slugify, textColor } from '../lib/colors';
+
+const stories = await getCollection('stories');
+const storyByColor = new Map(stories.map(s => [s.data.color.toUpperCase(), s]));
+
+const CAT_LABELS: Record<string, string> = {
+  red: 'Red', orange: 'Orange', yellow: 'Yellow', green: 'Green',
+  blue: 'Blue', purple: 'Purple', pink: 'Pink', brown: 'Brown',
+  gray: 'Gray', white: 'White', black: 'Black', gold: 'Gold',
+};
+
+// 静态色名索引，给搜索引擎和 AI 爬虫读
+---
+
+<BaseLayout
+  title="Chinese Colors — 320 traditional colors, their names and stories"
+  description="Explore 320 traditional Chinese colors with their Chinese names, pinyin, English meanings, hex values and the stories behind them."
+>
+  <script type="application/ld+json" is:inline set:html={JSON.stringify({
+    '@context': 'https://schema.org',
+    '@type': 'Dataset',
+    name: 'Chinese Colors',
+    description: '320 traditional Chinese colors with names, pinyin, English meanings and color values',
+    license: 'https://creativecommons.org/licenses/by-sa/4.0/',
+    numberOfItems: colors.length,
+  })}></script>
+
+  <style>
+    .hero{padding:46px 0 28px;max-width:760px}
+    .hero h1{font-size:38px;line-height:1.25;margin:0 0 14px;font-weight:400}
+    .hero p{font-size:15px;opacity:.78;margin:0}
+    .toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:14px 0 22px;position:relative;z-index:2}
+    .search{flex:1;min-width:220px;padding:10px 14px;border:1px solid rgba(128,128,128,.4);background:var(--bg);color:var(--fg);border-radius:4px;outline:none}
+    .search:focus{border-color:var(--rouge)}
+    .filter select{padding:10px 14px;border:1px solid rgba(128,128,128,.4);background:var(--bg);color:var(--fg);border-radius:4px;outline:none}
+    .count{font-size:12px;opacity:.6;margin-left:auto}
+    /* 纸感色签：上半部大面积本色预览（HEX 印在色块上），下半部纸感信息区 */
+    .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px;padding-bottom:30px;transition:opacity .3s}
+    :global(body.focused) .grid{opacity:1}
+    .card{
+      position:relative;min-height:360px;padding:0;border-radius:4px;overflow:hidden;
+      background:#f5f2ea;color:#1c1c1c;display:flex;flex-direction:column;cursor:pointer;
+      box-shadow:inset 0 0 0 1px rgba(28,28,28,.16);
+      transition:transform .2s,box-shadow .2s;
+    }
+    .card:hover{transform:translateY(-3px);box-shadow:inset 0 0 0 1px rgba(28,28,28,.16),0 8px 22px rgba(0,0,0,.16)}
+    :global(body.focused) .card:hover{transform:none;box-shadow:inset 0 0 0 1px rgba(28,28,28,.16)}
+    /* 选中态用印章红描边，不再整卡染色——否则本色预览块会融进背景 */
+    .card.active{outline:3px solid var(--rouge);outline-offset:2px;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+    .swatch-preview{height:170px;flex:none;position:relative;background:var(--swatch);display:flex;align-items:flex-end;padding:10px 11px}
+    .pv-hex{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:.4px;font-size:11px;font-weight:600;color:var(--fg);opacity:.92}
+    /* 英文名是主角（面向非中文用户）；中文竖排名只作侧边印章式装饰 */
+    .card-body{flex:1;display:flex;flex-direction:row;align-items:center;justify-content:center;gap:9px;padding:18px 11px 12px;overflow:hidden}
+    .card-main{flex:1;min-width:0;text-align:center}
+    .card-en-main{font-size:19px;line-height:1.22;overflow-wrap:break-word}
+    .card-pinyin{font-size:10px;opacity:.62;margin-top:9px;letter-spacing:.2px}
+    .vert-cn{writing-mode:vertical-rl;text-orientation:upright;font-size:16px;letter-spacing:2px;opacity:.8;flex:none;max-height:118px;overflow:hidden}
+    .card-foot{display:flex;flex-direction:row;justify-content:space-between;align-items:center;margin:0 11px;border-top:1px solid rgba(28,28,28,.16);padding-top:9px;padding-bottom:12px}
+    .card-cat-label{font-size:9px;text-transform:uppercase;letter-spacing:.7px;opacity:.6}
+    .story-flag{font-size:10px;border-bottom:1px solid currentColor;padding-bottom:1px;cursor:pointer;opacity:.9}
+    /* 聚焦信息固定为视口侧栏：点击卡片不滚回顶部，滚动时面板始终跟随，可连续点选不同颜色 */
+    .focus-panel{
+      position:fixed;right:28px;top:50%;transform:translateY(-50%);
+      width:380px;max-height:calc(100vh - 56px);overflow-y:auto;
+      padding:22px;background:#f5f2ea;color:#1c1c1c;border-radius:10px;
+      box-shadow:0 14px 44px rgba(0,0,0,.34),0 0 0 1px rgba(0,0,0,.14);
+      z-index:100;animation:panelIn .25s ease;
+    }
+    @keyframes panelIn{from{opacity:0}to{opacity:1}}
+    .focus-inner{display:flex;flex-direction:column;gap:16px}
+    .focus-swatch{width:100%;height:86px;border-radius:6px;outline:1px solid rgba(0,0,0,.18);flex:none;position:relative}
+    .focus-swatch .sw-hex{position:absolute;right:10px;bottom:7px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12px;font-weight:600;opacity:.95}
+    .focus-body h2{font-size:26px;margin:0 0 2px;font-weight:400}
+    .focus-pinyin{font-size:12px;opacity:.65;margin:0 0 10px}
+    .focus-en{font-size:16px;font-style:italic;margin:0 0 8px}
+    .focus-gloss{font-size:14px;opacity:.85;margin:0 0 14px;line-height:1.55}
+    .facts{display:flex;gap:14px 22px;flex-wrap:wrap;font-size:12px;margin-bottom:16px}
+    .facts div span{display:block;opacity:.55;margin-bottom:2px;text-transform:uppercase;letter-spacing:.4px;font-size:10px}
+    .facts div b{font-family:ui-monospace,Menlo,Consolas,monospace;font-weight:400}
+    .facts b.copyable{cursor:pointer;border-bottom:1px dashed rgba(0,0,0,.4)}
+    .facts b.copyable:hover{opacity:.6}
+    .story-link{display:inline-block;padding:8px 14px;border:1px solid #1c1c1c;border-radius:4px;font-size:13px;margin-right:8px;color:#1c1c1c}
+    .story-link[hidden]{display:none}
+    .story-link:hover{background:#1c1c1c;color:#f5f2ea}
+    .close-btn{padding:8px 14px;border:1px solid #1c1c1c;border-radius:4px;background:transparent;color:#1c1c1c;font-size:13px}
+    .seo-index{margin:40px 0 20px;font-size:12px;opacity:.7}
+    .seo-index summary{cursor:pointer;padding:8px 0}
+    .seo-index ul{columns:4;list-style:none;padding:0;margin:10px 0}
+    .seo-index li{padding:2px 0;break-inside:avoid}
+    /* 窄屏聚焦浮层：压缩成一个短条，不再占半屏；色值改 2×2；释义限两行 */
+    @media(max-width:900px){
+      .focus-panel{left:16px;right:16px;top:auto;bottom:16px;width:auto;transform:none;max-height:42vh;padding:14px 16px}
+      .focus-inner{gap:9px}
+      .focus-swatch{height:38px}
+      .focus-swatch .sw-hex{font-size:11px;bottom:5px}
+      .focus-body h2{font-size:21px;margin:0}
+      .focus-pinyin{font-size:11px;margin:0 0 5px}
+      .focus-en{font-size:14px;margin:0 0 5px}
+      .focus-gloss{font-size:12px;margin:0;line-height:1.5;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+      .facts{display:grid;grid-template-columns:repeat(2,1fr);gap:8px 16px;margin-bottom:10px}
+      .story-link,.close-btn{padding:7px 12px;font-size:12px}
+    }
+    /* 手机端工具栏：搜索独占一行；色卡改紧凑两列，去掉释义 */
+    @media(max-width:640px){
+      .seo-index ul{columns:2}
+      .hero h1{font-size:30px}
+      .toolbar{gap:8px}
+      .search{flex:1 1 100%;min-width:0}
+      .filter{flex:1}
+      .filter select{width:100%}
+      .count{margin-left:0}
+      .grid{grid-template-columns:repeat(2,1fr);gap:9px}
+      .card{min-height:242px}
+      .swatch-preview{height:96px;padding:8px 9px}
+      .pv-hex{font-size:10px}
+      .card-body{padding:14px 9px 10px;gap:6px}
+      .card-en-main{font-size:16px}
+      .card-pinyin{font-size:9px;margin-top:7px}
+      .vert-cn{font-size:14px;letter-spacing:1px;max-height:96px}
+      .card-foot{margin:0 9px;padding-bottom:10px}
+      .story-flag{font-size:9px}
+    }
+  </style>
+
+  <section class="hero">
+    <h1 class="serif">Every color has a name.<br>Every name has a story.</h1>
+    <p>Chinese traditional colors are not just codes — they are drawn from flowers, minerals, weather and poetry. Click any color to see its full name, values and meaning. Stories are written one by one and linked here as they are finished.</p>
+  </section>
+
+  <div class="toolbar">
+    <input id="search" class="search" type="text" placeholder="Search name, pinyin, hex, English…" autocomplete="off">
+    <div class="filter">
+      <select id="category">
+        <option value="">All colors</option>
+        {Object.entries(CAT_LABELS).map(([k, v]) => <option value={k}>{v}</option>)}
+      </select>
+    </div>
+    <span class="count" id="count">{colors.length} colors</span>
+  </div>
+
+  <div class="focus-panel" id="focus-panel" hidden>
+    <div class="focus-inner">
+      <div class="focus-swatch" id="f-swatch"><span class="sw-hex" id="f-swhex"></span></div>
+      <div class="focus-body">
+        <h2 class="serif" id="f-name"></h2>
+        <p class="focus-pinyin" id="f-pinyin"></p>
+        <p class="focus-en" id="f-en"></p>
+        <p class="focus-gloss" id="f-gloss"></p>
+        <div class="facts">
+          <div><span>HEX</span><b class="copyable" id="f-hex" title="Click to copy"></b></div>
+          <div><span>RGB</span><b class="copyable" id="f-rgb" title="Click to copy"></b></div>
+          <div><span>CMYK</span><b class="copyable" id="f-cmyk" title="Click to copy"></b></div>
+          <div><span>Family</span><b id="f-cat"></b></div>
+        </div>
+        <a class="story-link" id="f-story" href="#" hidden></a>
+        <button class="close-btn" id="close">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <main class="grid" id="grid">
+    {colors.map((c, i) => {
+      const story = storyByColor.get(c.hex.toUpperCase());
+      const fg = textColor(c.rgb);
+      return (
+        <div class="card" data-idx={i} data-color={c.hex} data-fg={fg}
+             data-name={c.name_s} data-name-t={c.name_t} data-en={c.name_en}
+             data-pinyin={c.pinyin_tone} data-gloss={c.gloss_en}
+             data-rgb={c.rgb.join(', ')} data-cmyk={c.cmyk.join(', ')}
+             data-cat={c.category} data-luma={c.luma}
+             data-page={`/colors/${slugify(c.name_en)}/`}
+             data-hasstory={story ? '1' : '0'}
+             style={`--swatch:${c.hex};--fg:${fg}`}>
+          <div class="swatch-preview"><span class="pv-hex">{c.hex}</span></div>
+          <div class="card-body">
+            <div class="card-main">
+              <div class="card-en-main serif">{c.name_en}</div>
+              <div class="card-pinyin">{c.pinyin_tone}</div>
+            </div>
+            <b class="vert-cn serif" title={c.name_s}>{c.name_t}</b>
+          </div>
+          <div class="card-foot">
+            <span class="card-cat-label">{CAT_LABELS[c.category] || c.category}</span>
+            {story && <a class="story-flag" href={`/colors/${slugify(c.name_en)}/`}>Story →</a>}
+          </div>
+        </div>
+      );
+    })}
+  </main>
+
+  <details class="seo-index">
+    <summary>All 320 colors — name, English, hex</summary>
+    <ul>
+      {colors.map(c => <li>{c.name_s} · {c.name_en} · {c.hex}</li>)}
+    </ul>
+  </details>
+
+  <script define:vars={{ CAT_LABELS }}>
+    const grid = document.getElementById('grid');
+    const search = document.getElementById('search');
+    const category = document.getElementById('category');
+    const count = document.getElementById('count');
+    const panel = document.getElementById('focus-panel');
+    const cards = Array.from(document.querySelectorAll('.card'));
+    let active = null;
+
+    // 动态底色：只从有色彩感的颜色里挑（luma 55–190，避开近白/近黑），
+    // 前景色沿用卡片的 WCAG 对比色。每 8 秒平滑换一色；聚焦某张卡片时暂停，关闭后继续。
+    const bgPool = cards.filter(c => {
+      const l = parseFloat(c.dataset.luma);
+      return l >= 55 && l <= 190;
+    });
+    function setRandomBg() {
+      const seed = (bgPool.length ? bgPool : cards)[Math.floor(Math.random() * (bgPool.length || cards.length))];
+      document.documentElement.style.setProperty('--bg', seed.dataset.color);
+      document.documentElement.style.setProperty('--fg', seed.dataset.fg);
+    }
+    setRandomBg();
+    setInterval(() => { if (!active) setRandomBg(); }, 8000);
+
+    async function copyText(text, el) {
+      try {
+        if (navigator.clipboard && window.isSecureContext) await navigator.clipboard.writeText(text);
+        else {
+          const ta = document.createElement('textarea');
+          ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+          document.body.appendChild(ta); ta.select(); document.execCommand('copy'); ta.remove();
+        }
+        const old = el.textContent;
+        el.textContent = 'copied ✓';
+        setTimeout(() => { el.textContent = old; }, 900);
+      } catch (e) { /* ignore */ }
+    }
+
+    function applyFilter() {
+      const q = search.value.trim().toLowerCase();
+      const cat = category.value;
+      let n = 0;
+      cards.forEach(card => {
+        const hay = [card.dataset.name, card.dataset.nameT, card.dataset.en,
+                     card.dataset.pinyin, card.dataset.color, card.dataset.gloss]
+                    .join(' ').toLowerCase();
+        const show = (!cat || card.dataset.cat === cat) && (!q || hay.includes(q));
+        card.style.display = show ? '' : 'none';
+        if (show) n++;
+      });
+      count.textContent = n + ' colors';
+    }
+
+    function focus(card) {
+      const d = card.dataset;
+      active = card;
+      const fg = d.fg;
+      document.documentElement.style.setProperty('--bg', d.color);
+      document.documentElement.style.setProperty('--fg', fg);
+      document.body.classList.add('focused');
+      cards.forEach(c => c.classList.toggle('active', c === card));
+
+      const swatch = document.getElementById('f-swatch');
+      swatch.style.background = d.color;
+      swatch.style.color = fg;
+      document.getElementById('f-swhex').textContent = d.color;
+      document.getElementById('f-name').textContent = d.name;
+      document.getElementById('f-pinyin').textContent = d.nameT + ' · ' + d.pinyin;
+      document.getElementById('f-en').textContent = d.en;
+      document.getElementById('f-gloss').textContent = d.gloss;
+      document.getElementById('f-hex').textContent = d.color;
+      document.getElementById('f-rgb').textContent = d.rgb;
+      document.getElementById('f-cmyk').textContent = d.cmyk;
+      document.getElementById('f-cat').textContent = CAT_LABELS[d.cat] || d.cat;
+
+      const sl = document.getElementById('f-story');
+      // 只有真正存在独立详情页的颜色才显示入口
+      if (d.hasstory === '1') {
+        sl.href = d.page;
+        sl.textContent = 'Explore the story →';
+        sl.hidden = false;
+      } else {
+        sl.hidden = true;
+        sl.removeAttribute('href');
+      }
+
+      panel.hidden = false;
+    }
+
+    function clearFocus() {
+      active = null;
+      // 不恢复固定色：动态换色定时器会在下一个周期接管，背景保持当前色平滑过渡
+      document.body.classList.remove('focused');
+      cards.forEach(c => c.classList.remove('active'));
+      panel.hidden = true;
+    }
+
+    cards.forEach(card => {
+      card.addEventListener('click', e => {
+        if (e.target.closest('.story-flag')) return;
+        focus(card);
+      });
+    });
+    ['f-hex', 'f-rgb', 'f-cmyk'].forEach(id => {
+      const el = document.getElementById(id);
+      el.addEventListener('click', () => copyText(el.textContent, el));
+    });
+    search.addEventListener('input', applyFilter);
+    category.addEventListener('change', applyFilter);
+    document.getElementById('close').addEventListener('click', clearFocus);
+    document.addEventListener('keydown', e => { if (e.key === 'Escape' && active) clearFocus(); });
+  </script>
+</BaseLayout>
